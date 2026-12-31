@@ -15,13 +15,27 @@ and 129 variants across 69 landmark rules.
    working copy instead, run `git clone --depth 1 https://github.com/alexey-va/overworld.git codex`.
 2. Build [Iris Studio](https://github.com/alexey-va/iris-studio) with the RusCrafting
    engine. Its custom terrain and hydrology rules require the matching engine.
-   This pack was checked against [Iris 1708b6d](https://github.com/alexey-va/Iris/commit/1708b6d1bb9057f3425317aa1e65ef231b28032c).
+   Set `IRIS_HOME` to the [tested Iris checkout](https://github.com/alexey-va/Iris/commit/7f7c691a566f43bdef86a561c2e7c91b2e68014b)
+   when building Studio. Generate the engine and schema from that same checkout.
 3. Open the `codex` folder containing `dimensions/codex.json` in Studio.
    Select the `codex` dimension. Seed `1337` is a useful starting point.
 
 For a new server world, the pack file should be at
 `plugins/Iris/packs/codex/dimensions/codex.json`. Use a fresh folder.
 Overlaying a previous version can leave retired caves and objects in the pack.
+
+## Places to preview
+
+On seed `1337`, visit these X and Z coordinates in the Codex dimension.
+
+| Landscape | X | Z | What to look for |
+|---|---:|---:|---|
+| Basalt delta | −6904 | 285 | Follow the channel west into the sea. The banks open at different points. |
+| White terraces | 3888 | 8000 | Short limestone faces between grassy benches. |
+| Grey terraces | 9152 | −7168 | Stone and andesite along the meadow edges. |
+
+The generator chooses the rock palette for each terrace site. Other seeds move
+the sites and reshape the coast.
 
 ## Base and compatibility
 
