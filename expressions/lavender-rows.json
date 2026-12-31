@@ -1,3 +1,45 @@
 {
-  "expression": "if(cos(.645*(x-.26*y+5.8*sin(y/68)+2.4*sin(y/34+x/121)))>-.48,0,1)"
+  "variables": [
+    {
+      "name": "gap",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "seed": 600201,
+        "zoom": 0.69
+      }
+    },
+    {
+      "name": "rim",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "seed": 600202,
+        "zoom": 0.18
+      }
+    },
+    {
+      "name": "swell",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "seed": 600203,
+        "zoom": 1.12
+      }
+    },
+    {
+      "name": "fold",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "seed": 600204,
+        "zoom": 0.39
+      }
+    },
+    {
+      "name": "seedling",
+      "styleValue": {
+        "style": "STATIC",
+        "seed": 600205,
+        "zoom": 1
+      }
+    }
+  ],
+  "expression": "if(gap+.19*(rim-.5)>.635,1,if(cos(.395*(x-.26*y+5.8*sin(y/68)+2.4*sin(y/34+x/121)+26*(swell-.5)+5.6*(fold-.5)))>-.23+1.84*(gap+.19*(rim-.5)-.5)+.58*(seedling-.5),seedling,1))"
 }

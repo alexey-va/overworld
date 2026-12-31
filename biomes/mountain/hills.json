@@ -28,7 +28,7 @@
       "max": 14
     },
     {
-      "generator": "mountain/pine-ravines",
+      "generator": "mountain/heath-canyons",
       "min": 0,
       "max": 76
     }
@@ -36,10 +36,45 @@
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     "snippet/biome-palette/grass/top-1-1-flat3-3",
-    "snippet/biome-palette/gravel/cyan-terracotta-2-4-steep4",
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "slopeCondition": {
+        "minimumSlope": 4
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cyan_terracotta",
+          "weight": 1
+        }
+      ]
+    },
     "snippet/biome-palette/stone/cobble-2-4-steep4",
     "snippet/biome-palette/grass/top-1-1-flat4",
-    "snippet/biome-palette/soil/dirt-3-3-flat3"
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "slopeCondition": {
+        "maximumSlope": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    }
   ],
   "proceduralObjects": {
     "recipes": [

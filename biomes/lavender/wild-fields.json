@@ -66,7 +66,7 @@
   ],
   "decorators": [
     {
-      "chance": 0.5,
+      "chance": 0.9,
       "style": {
         "expression": "lavender-rows",
         "seed": 600199,
@@ -84,6 +84,46 @@
         {
           "block": "minecraft:lilac",
           "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.5,
+      "style": {
+        "expression": "lavender-glades",
+        "seed": 600207,
+        "zoom": 1
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "seed": 600208,
+        "zoom": 0.625,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.19,
+          "multiplier": 4
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:dandelion"
+        },
+        {
+          "block": "minecraft:orange_tulip"
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
         }
       ]
     }

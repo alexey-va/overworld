@@ -8617,23 +8617,27 @@
             "bands": [
               {
                 "until": 0.17,
-                "biome": "terraces/stone-walls"
+                "biome": "white-ridges/rib"
               },
               {
                 "until": 0.33,
-                "biome": "terraces/scree"
+                "biome": "white-ridges/scree"
               },
               {
                 "until": 0.55,
-                "biome": "terraces/grass-ledges"
+                "biome": "white-ridges/meadow"
               },
               {
                 "until": 0.75,
-                "biome": "terraces/blooming-slope"
+                "biome": "white-ridges/hollow"
+              },
+              {
+                "until": 0.87,
+                "biome": "white-ridges/spruce"
               },
               {
                 "until": 0.93,
-                "biome": "terraces/pine-spurs"
+                "biome": "white-ridges/larch"
               }
             ]
           }
@@ -8655,23 +8659,27 @@
             "bands": [
               {
                 "until": 0.17,
-                "biome": "terraces/stone-walls"
+                "biome": "white-ridges/rib"
               },
               {
                 "until": 0.33,
-                "biome": "terraces/scree"
+                "biome": "white-ridges/scree"
               },
               {
                 "until": 0.55,
-                "biome": "terraces/grass-ledges"
+                "biome": "white-ridges/meadow"
               },
               {
                 "until": 0.75,
-                "biome": "terraces/blooming-slope"
+                "biome": "white-ridges/hollow"
+              },
+              {
+                "until": 0.87,
+                "biome": "white-ridges/spruce"
               },
               {
                 "until": 0.93,
-                "biome": "terraces/pine-spurs"
+                "biome": "white-ridges/larch"
               }
             ]
           }
