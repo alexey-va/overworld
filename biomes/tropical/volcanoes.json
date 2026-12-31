@@ -214,7 +214,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -224,7 +225,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-walled-towns",
@@ -234,7 +236,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 238,
       "separation": 102,
-      "salt": 7308
+      "salt": 7308,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sparse-ruins",
@@ -251,7 +254,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 22,
       "separation": 9,
-      "salt": 7411
+      "salt": 7411,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "decorators": [

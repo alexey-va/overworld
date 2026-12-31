@@ -1,7 +1,7 @@
 {
   "name": "Plains",
   "color": "#42A616",
-  "rarity": 2,
+  "rarity": 3,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
   "customDerivitives": [

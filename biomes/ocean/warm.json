@@ -336,5 +336,8 @@
     "zoom": 1,
     "exponent": 1.3
   },
-  "childShrinkFactor": 1
+  "childShrinkFactor": 1,
+  "entitySpawners": [
+    "codex/water/tropical-fish"
+  ]
 }

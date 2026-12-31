@@ -1,0 +1,693 @@
+{
+  "name": "Fjord · Spruce Ledges",
+  "color": "#D79024",
+  "rarity": 1,
+  "derivative": "minecraft:old_growth_spruce_taiga",
+  "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.31
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.23
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.23
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 8,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.1
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 6,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.77
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 10,
+      "maxHeight": 10,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.06
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.1
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 21,
+      "maxHeight": 21,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.77
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.06
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 13,
+      "maxHeight": 13,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.1
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.77
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 23,
+      "maxHeight": 23,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.06
+      },
+      "zoom": 1.12
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.13,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 7,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:bush"
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 4.3
+      }
+    },
+    {
+      "chance": 0.1,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 5,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 4.3
+      }
+    },
+    {
+      "chance": 0.034,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 4,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:cornflower"
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 4.3
+      }
+    },
+    {
+      "chance": 0.151,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 4.3
+      }
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "trees/spruce/generic2",
+        "trees/spruce/xmasbaby1",
+        "trees/spruce/xmasbaby3",
+        "vanilla/trees/spruce_2",
+        "trees/spruce/xmasbaby3"
+      ],
+      "chance": 1,
+      "density": 8,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": 0,
+          "max": 270
+        }
+      },
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:podzol",
+        "minecraft:coarse_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 3.68
+      }
+    },
+    {
+      "place": [
+        "trees/birch/smallgeneric11",
+        "trees/birch/smallgeneric2",
+        "trees/birch/smallgeneric3"
+      ],
+      "chance": 0.94,
+      "density": 4,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": 0,
+          "max": 270
+        }
+      },
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:podzol",
+        "minecraft:coarse_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 4.14
+      }
+    },
+    {
+      "place": [
+        "clutter/sshrubb1",
+        "trees/birch/smallgeneric5",
+        "clutter/sshrubb1"
+      ],
+      "chance": 0.7,
+      "density": 2,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": 0,
+          "max": 270
+        }
+      },
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:podzol",
+        "minecraft:coarse_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.47
+      }
+    }
+  ]
+}

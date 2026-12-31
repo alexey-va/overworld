@@ -27,9 +27,14 @@
   ],
   "generators": [
     {
-      "min": 19,
-      "max": 55,
-      "generator": "dales"
+      "generator": "smooth-dunes",
+      "min": 9,
+      "max": 23
+    },
+    {
+      "generator": "plain-cliffs",
+      "min": 0,
+      "max": 4
     }
   ],
   "wall": {
@@ -65,12 +70,8 @@
   "decorators": [
     "snippet/decorator/pebbles/blackstone-warped-c0-009",
     {
-      "chance": 0.231,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.7
-      },
-      "patchFill": 0.25,
+      "chance": 0.0333333333,
+      "zoom": 0.3,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -78,12 +79,8 @@
       ]
     },
     {
-      "chance": 0.28,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.05
-      },
-      "patchFill": 0.15,
+      "chance": 0.11,
+      "zoom": 0.3,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -91,30 +88,18 @@
       ]
     },
     {
-      "chance": 0.236,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.15
-      },
-      "patchFill": 0.2,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.0103,
+      "chance": 0.03,
+      "stackMax": 7,
+      "zoom": 0.3,
       "palette": [
         {
           "block": "minecraft:twisting_vines_plant"
         }
       ],
-      "stackMin": 2,
-      "stackMax": 5
+      "stackMin": 3
     }
   ],
-  "childShrinkFactor": 2.4,
+  "childShrinkFactor": 1.85,
   "slab": {
     "palette": [
       {
@@ -134,73 +119,230 @@
       }
     ]
   },
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-nowhere-crack448",
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/mushroom/warped-trumpet"
-        ],
-        "chance": 0.62,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30139,
+    "amplitude": 10,
+    "horizontalScale": 128,
+    "verticalScale": 40,
+    "densityStyle": {
+      "style": "NOWHERE"
+    },
+    "crackDepth": 0,
+    "crackWidth": 2.25,
+    "crackScale": 448,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.24,
+    "slopeFade": 0.36,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
+  "objects": [
+    {
+      "chance": 0.14,
+      "density": 2,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/brown-block-to-warped-hyphae",
+        "snippet/object-block-replacer/mushroom/red-block-to-warped-wart",
+        "snippet/object-block-replacer/mushroom/stem-to-blackstone"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/mushroom/warped-corkscrew"
-        ],
-        "chance": 0.6,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/mushroom/warped-split-boulder"
-        ],
-        "chance": 0.05,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/mushroom/warped-boulder-nest"
-        ],
-        "chance": 0.03,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
+      "place": [
+        "trees/mushroom/mushclut1",
+        "trees/mushroom/mushclut2",
+        "trees/mushroom/mushclut3",
+        "trees/mushroom/mushclut4",
+        "trees/mushroom/mushclut5",
+        "trees/mushroom/mushclut6",
+        "trees/mushroom/mushclut7",
+        "trees/mushroom/mushclut8",
+        "trees/mushroom/mushclut9",
+        "trees/mushroom/mushclut10"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
       }
-    ]
-  }
+    },
+    {
+      "chance": 0.14,
+      "density": 2,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/red-block-to-warped-hyphae",
+        "snippet/object-block-replacer/mushroom/brown-block-to-warped-wart",
+        "snippet/object-block-replacer/mushroom/stem-to-blackstone"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/mushclut1",
+        "trees/mushroom/mushclut2",
+        "trees/mushroom/mushclut3",
+        "trees/mushroom/mushclut4",
+        "trees/mushroom/mushclut5",
+        "trees/mushroom/mushclut6",
+        "trees/mushroom/mushclut7",
+        "trees/mushroom/mushclut8",
+        "trees/mushroom/mushclut9",
+        "trees/mushroom/mushclut10"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.3333333333,
+      "density": 2,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/brown-block-to-warped-hyphae",
+        "snippet/object-block-replacer/mushroom/red-block-to-warped-wart",
+        "snippet/object-block-replacer/mushroom/stem-to-blackstone"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/redgeneric1",
+        "trees/mushroom/redgeneric2",
+        "trees/mushroom/browngeneric1",
+        "trees/mushroom/browngeneric2",
+        "trees/mushroom/redgeneric3",
+        "trees/mushroom/redgeneric4",
+        "trees/mushroom/redgeneric5",
+        "trees/mushroom/redgeneric6",
+        "trees/mushroom/redgeneric7",
+        "trees/mushroom/redgeneric8",
+        "trees/mushroom/redgeneric9",
+        "trees/mushroom/redgeneric10"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.3333333333,
+      "density": 2,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/red-block-to-warped-hyphae",
+        "snippet/object-block-replacer/mushroom/brown-block-to-warped-wart",
+        "snippet/object-block-replacer/mushroom/stem-to-blackstone"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/redgeneric1",
+        "trees/mushroom/redgeneric2",
+        "trees/mushroom/browngeneric1",
+        "trees/mushroom/browngeneric2",
+        "trees/mushroom/redgeneric3",
+        "trees/mushroom/redgeneric4",
+        "trees/mushroom/redgeneric5",
+        "trees/mushroom/redgeneric6",
+        "trees/mushroom/redgeneric7",
+        "trees/mushroom/redgeneric8",
+        "trees/mushroom/redgeneric9",
+        "trees/mushroom/redgeneric10"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.0666666667,
+      "density": 1,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/red-block-to-warped-hyphae",
+        "snippet/object-block-replacer/mushroom/brown-block-to-warped-wart",
+        "snippet/object-block-replacer/mushroom/stem-to-blackstone"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/smolshroom1",
+        "trees/mushroom/smolshroom2",
+        "trees/mushroom/smolshroom3",
+        "trees/mushroom/smolshroom4",
+        "trees/mushroom/smolshroom5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.0666666667,
+      "density": 1,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/brown-block-to-warped-hyphae",
+        "snippet/object-block-replacer/mushroom/red-block-to-warped-wart",
+        "snippet/object-block-replacer/mushroom/stem-to-blackstone"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/smolshroom1",
+        "trees/mushroom/smolshroom2",
+        "trees/mushroom/smolshroom3",
+        "trees/mushroom/smolshroom4",
+        "trees/mushroom/smolshroom5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    }
+  ]
 }

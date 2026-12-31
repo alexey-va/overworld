@@ -3,7 +3,7 @@
     "enabled": true,
     "verticalRange": {
       "min": 12,
-      "max": 620
+      "max": 556
     },
     "baseDensityStyle": {
       "style": "SIMPLEX",
@@ -61,7 +61,7 @@
         "threshold": 0.02,
         "verticalRange": {
           "min": 20,
-          "max": 620
+          "max": 556
         },
         "invert": false
       },
@@ -74,7 +74,7 @@
         "threshold": 0.14,
         "verticalRange": {
           "min": 40,
-          "max": 620
+          "max": 556
         },
         "invert": false
       },
@@ -87,7 +87,7 @@
         "threshold": 0.09,
         "verticalRange": {
           "min": 12,
-          "max": 260
+          "max": 196
         },
         "invert": true
       }

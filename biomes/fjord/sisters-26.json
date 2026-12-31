@@ -1,0 +1,253 @@
+{
+  "name": "Fjord · Waterfall 26",
+  "color": "#D7903F",
+  "rarity": 1,
+  "derivative": "minecraft:river",
+  "vanillaDerivative": "minecraft:river",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 26,
+      "maxHeight": 26,
+      "palette": [
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 8
+          }
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 0
+          }
+        }
+      ]
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 4.4
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 8,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.1
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 6,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.75
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 10,
+      "maxHeight": 10,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 4.4
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.1
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 21,
+      "maxHeight": 21,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.75
+      },
+      "zoom": 1.62
+    }
+  ]
+}

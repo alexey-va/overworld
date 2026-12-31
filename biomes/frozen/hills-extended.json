@@ -20,14 +20,9 @@
   ],
   "generators": [
     {
-      "generator": "steppe",
-      "max": 46,
-      "min": 24
-    },
-    {
-      "generator": "old-hills",
-      "min": 0,
-      "max": 104
+      "generator": "mountain",
+      "max": 89,
+      "min": 44
     }
   ],
   "wall": {
@@ -126,7 +121,26 @@
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp24-simplex-crack448",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30133,
+    "amplitude": 26,
+    "horizontalScale": 176,
+    "verticalScale": 52,
+    "densityStyle": {
+      "style": "SIMPLEX"
+    },
+    "crackDepth": 4,
+    "crackWidth": 2.25,
+    "crackScale": 416,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.22,
+    "slopeFade": 0.36,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
   "proceduralObjects": {
     "recipes": [
       {

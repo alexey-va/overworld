@@ -1,0 +1,272 @@
+{
+  "name": "Вайтомо",
+  "derivative": "minecraft:deep_dark",
+  "vanillaDerivative": "minecraft:deep_dark",
+  "customDerivitives": [
+    {
+      "id": "sculk_cathedral",
+      "temperature": 0.45,
+      "humidity": 0.8,
+      "downfallType": "none",
+      "fogColor": "#102A31",
+      "skyColor": "#10171A",
+      "waterColor": "#247F88",
+      "waterFogColor": "#0C293C",
+      "grassColor": "#447D78",
+      "foliageColor": "#43867E",
+      "ambientParticle": {
+        "particle": "minecraft:sculk_soul",
+        "rarity": 80
+      }
+    }
+  ],
+  "caveMinDepthBelowSurface": 16,
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 0.205,
+      "seed": 457201
+    },
+    "zoom": 1,
+    "palette": [
+      {
+        "block": "minecraft:blue_terracotta",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:deepslate",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:cyan_terracotta",
+        "weight": 5
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.135,
+        "seed": 457202
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:moss_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:cobbled_deepslate",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:cyan_terracotta",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.22,
+        "seed": 457203
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:cyan_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:blue_terracotta",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:blackstone",
+          "weight": 4
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "partOf": "CEILING",
+      "chance": 0.365,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.165,
+        "seed": 457204
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:sculk_vein",
+          "weight": 7,
+          "data": {
+            "up": true
+          }
+        },
+        {
+          "block": "minecraft:glow_lichen",
+          "weight": 4,
+          "data": {
+            "up": true
+          }
+        }
+      ],
+      "variance": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 457205
+      }
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.044,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 457206
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "weight": 1,
+          "data": {
+            "up": true
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.088,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 457207
+      },
+      "stackMin": 1,
+      "stackMax": 3,
+      "absoluteMaxStack": 3,
+      "palette": [
+        {
+          "block": "minecraft:pale_hanging_moss",
+          "weight": 1,
+          "data": {
+            "tip": false
+          }
+        }
+      ],
+      "heightVariance": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 457208
+      },
+      "topThreshold": 1,
+      "topPalette": [
+        {
+          "block": "minecraft:pale_hanging_moss",
+          "weight": 1,
+          "data": {
+            "tip": true
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "NONE",
+      "chance": 0.015,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 457209
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush",
+          "weight": 1
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:moss_block",
+        "weight": 1
+      }
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.015,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 457209
+      },
+      "stackMin": 2,
+      "stackMax": 5,
+      "absoluteMaxStack": 5,
+      "palette": [
+        {
+          "block": "minecraft:cave_vines_plant",
+          "weight": 1,
+          "data": {
+            "berries": false
+          }
+        }
+      ],
+      "heightVariance": {
+        "style": "STATIC"
+      },
+      "topPalette": [
+        {
+          "block": "minecraft:cave_vines",
+          "weight": 1,
+          "data": {
+            "berries": true
+          }
+        }
+      ]
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/waitomo"
+  ]
+}

@@ -23,14 +23,18 @@
     }
   ],
   "children": [
-    "savanna/acacia-denmyre",
     "savanna/cliff-extended"
   ],
   "generators": [
     {
-      "min": 10,
-      "max": 70,
-      "generator": "mesa"
+      "min": 35,
+      "max": 65,
+      "generator": "plain-cliffs"
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 62
     }
   ],
   "biomeStyle": {

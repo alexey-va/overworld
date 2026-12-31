@@ -1,6 +1,6 @@
 {
-  "minHeight": 96,
-  "maxHeight": 1088,
+  "minHeight": 32,
+  "maxHeight": 1024,
   "heightDistribution": "TRIANGLE",
   "surfaceClearance": 0,
   "minPerChunk": 200,

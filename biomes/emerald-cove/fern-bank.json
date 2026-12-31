@@ -1,0 +1,186 @@
+{
+  "name": "Emerald Cove · Fern Bank",
+  "color": "#75A64C",
+  "rarity": 1,
+  "derivative": "minecraft:jungle",
+  "vanillaDerivative": "minecraft:jungle",
+  "customDerivitives": [
+    {
+      "id": "rc_emerald_cove_fern_bank",
+      "temperature": 0.93,
+      "humidity": 0.87,
+      "downfallType": "rain",
+      "skyColor": "#81BDED",
+      "fogColor": "#C6E4E6",
+      "waterColor": "#39C7BD",
+      "waterFogColor": "#116962",
+      "grassColor": "#69AE43",
+      "foliageColor": "#428D34"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 20,
+      "max": 21
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 22,
+      "maxHeight": 22,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "palette": [
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.056,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:azalea"
+        },
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.43,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/tree-fern",
+          "procedural/trees/tropical/jackfruit-tree",
+          "procedural/trees/tropical/mango-tree"
+        ],
+        "chance": 0.96,
+        "density": 4,
+        "carvingSupport": "SURFACE_ONLY",
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block",
+          "minecraft:podzol",
+          "minecraft:coarse_dirt"
+        ],
+        "groundFilterFootprint": true,
+        "surfaceSupportDepth": 3,
+        "slopeCondition": {
+          "maximumSlope": 1.45
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
+}

@@ -69,207 +69,47 @@
       ]
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/golden-chain-tree"
-        ],
-        "chance": 0.045,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/undergrowth/savanna/hay-stooks"
-        ],
-        "chance": 0.025,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/meadow/outcrop"
-        ],
-        "chance": 0.03
-      }
-    ]
-  },
   "decorators": [
     {
-      "chance": 0.296,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.1
-      },
-      "patchFill": 0.35,
+      "chance": 0.51,
       "palette": [
         {
           "block": "minecraft:dandelion",
-          "weight": 4
-        }
-      ]
-    },
-    {
-      "chance": 0.274,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.9
-      },
-      "patchFill": 0.35,
-      "palette": [
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 1,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 1,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 1,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 1,
-            "facing": "west"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 2,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 2,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 2,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 2,
-            "facing": "west"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 3,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 3,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 3,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 3,
-            "facing": "west"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 4,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 4,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 4,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:wildflowers",
-          "data": {
-            "flower_amount": 4,
-            "facing": "west"
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.199,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.7
-      },
-      "palette": [
-        {
-          "block": "minecraft:sunflower"
-        }
-      ]
-    },
-    {
-      "chance": 0.401,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.1
-      },
-      "patchFill": 0.45,
-      "palette": [
-        {
-          "block": "minecraft:short_grass",
           "weight": 8
         },
         {
-          "block": "minecraft:tall_dry_grass"
+          "block": "minecraft:sunflower",
+          "weight": 1
+        }
+      ],
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 610005
+      },
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.48,
+        "seed": 610027
+      }
+    },
+    {
+      "chance": 0.13,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 610044
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
         }
       ]
-    },
-    "snippet/decorator/flowers/golden-dandelion-c0-0008"
+    }
+  ],
+  "objects": [
+    "snippet/object-placer/clutter/camp-paint-c0-009",
+    "snippet/object-placer/clutter/obelisk-genericpeak-statue-c0-004",
+    "snippet/object-placer/clutter/pumpkins-melons-paint-c0-004"
   ]
 }

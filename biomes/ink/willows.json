@@ -1,0 +1,415 @@
+{
+  "name": "Ink Isles Willows",
+  "color": "#E1B00C",
+  "rarity": 7,
+  "derivative": "minecraft:jungle",
+  "vanillaDerivative": "minecraft:jungle",
+  "generators": [
+    {
+      "generator": "plain",
+      "min": 3,
+      "max": 8
+    },
+    {
+      "generator": "fields/poppies-hollows",
+      "min": 0,
+      "max": 2
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "zoom": 0.81
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "zoom": 0.81
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:basalt",
+          "data": {
+            "axis": "y"
+          }
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.81
+    },
+    {
+      "minHeight": 24,
+      "maxHeight": 24,
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:deepslate",
+          "data": {
+            "axis": "y"
+          }
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.78
+      },
+      "zoom": 0.81
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_ink_isles",
+      "temperature": 0.75,
+      "humidity": 0.71,
+      "downfallType": "rain",
+      "grassColor": "#97BA9D",
+      "foliageColor": "#386447",
+      "waterColor": "#496DA5",
+      "waterFogColor": "#36577E",
+      "skyColor": "#97AFE4",
+      "fogColor": "#D0DBEF"
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.224,
+      "patchFill": 0.86,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.2
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.44,
+        "seed": 622056
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.31,
+        "seed": 622057
+      },
+      "palette": [
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:blue_orchid"
+        }
+      ],
+      "headroom": {
+        "min": 256
+      }
+    },
+    {
+      "chance": 0.025,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.075,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:leaf_litter",
+          "data": {
+            "segment_amount": 1,
+            "facing": "north"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.24,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    }
+  ],
+  "children": [
+    "ink/orchids",
+    "ink/ferns"
+  ],
+  "childStyle": {
+    "style": "SIMPLEX",
+    "zoom": 3.008
+  },
+  "childShrinkFactor": 1.1,
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/young-curtain-willow",
+          "procedural/trees/estranged/weeping-willow"
+        ],
+        "chance": 0.79,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block",
+          "minecraft:podzol",
+          "minecraft:coarse_dirt"
+        ],
+        "groundFilterFootprint": true,
+        "surfaceSupportDepth": 3,
+        "slopeCondition": {
+          "maximumSlope": 1.45
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "objects": [
+    {
+      "place": [
+        "trees/ink/willow-1",
+        "trees/ink/willow-2",
+        "trees/ink/willow-3"
+      ],
+      "chance": 1,
+      "density": 1,
+      "carvingSupport": "SURFACE_ONLY",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:podzol",
+        "minecraft:coarse_dirt"
+      ],
+      "groundFilterFootprint": true,
+      "surfaceSupportDepth": 3,
+      "slopeCondition": {
+        "maximumSlope": 1.45
+      },
+      "mirror": "RANDOM",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "mode": "CENTER_STILT",
+      "stiltSettings": {
+        "yMax": 3
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "place": [
+        "clutter/sbush1",
+        "clutter/sbush2",
+        "clutter/sbush3"
+      ],
+      "chance": 0.35,
+      "density": 1,
+      "carvingSupport": "SURFACE_ONLY",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:podzol",
+        "minecraft:coarse_dirt"
+      ],
+      "groundFilterFootprint": true,
+      "surfaceSupportDepth": 3,
+      "slopeCondition": {
+        "maximumSlope": 1.45
+      },
+      "mirror": "RANDOM",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "mode": "PAINT"
+    }
+  ]
+}

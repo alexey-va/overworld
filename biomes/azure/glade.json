@@ -1,0 +1,227 @@
+{
+  "name": "Azure Glade",
+  "color": "#78CCF2",
+  "rarity": 1,
+  "derivative": "minecraft:windswept_hills",
+  "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "customDerivitives": [
+    {
+      "grassColor": "#4E83CF",
+      "foliageColor": "#2F99DC",
+      "id": "tunmagforest",
+      "waterColor": "#5C3BEF",
+      "waterFogColor": "#7A768F",
+      "fogColor": "#686090"
+    }
+  ],
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.56
+      },
+      "zoom": 1.8
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.35
+      },
+      "zoom": 1.8
+    },
+    {
+      "minHeight": 16,
+      "maxHeight": 16,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.55
+      },
+      "zoom": 2.05
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:stone"
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.058,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        }
+      ]
+    },
+    {
+      "chance": 0.011,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "variance": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter",
+    {
+      "chance": 0.184,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "variance": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    }
+  ]
+}

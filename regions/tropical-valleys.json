@@ -1,0 +1,76 @@
+{
+  "name": "Tropical Valleys",
+  "color": "#54EA2C",
+  "rarity": 4,
+  "hydrologyPolicy": {
+    "rainfall": 1.77,
+    "pondDensity": 2.5
+  },
+  "landBiomes": [
+    "tropical/rainforest-island",
+    "valley/flower-banks",
+    "tropical/rainforest",
+    "tropical/volcanic-plains",
+    "tropical/rainforest-hills",
+    "tropical/wilds",
+    "tropical/plains",
+    "tropical/bamboo-forest",
+    "tropical/mountain",
+    "tropical/rainforest-wicked",
+    "tropical/rainforest",
+    "tropical/mountain-extreme",
+    "tropical/mountain-plains",
+    "tropical/plains-hills",
+    "tropical/rainforest-island"
+  ],
+  "caveBiomes": [
+    "carving/jungle",
+    "carving/moss",
+    "carving/waitomo",
+    "carving/sand-hollows",
+    "carving/understory",
+    "carving/drip",
+    "carving/prism-reef",
+    "carving/moss",
+    "carving/sulfur",
+    "carving/vault-inverted",
+    "carving/vault-lost"
+  ],
+  "shoreBiomes": [
+    "tropical/island-beach",
+    "tropical/beach",
+    "tropical/beach-bamboo",
+    "tropical/beach-charred"
+  ],
+  "seaBiomeZoom": 4,
+  "seaBiomes": [
+    "tropical/submerged-volcanic",
+    "tropical/sea/ocean",
+    "ocean/dark-depth-ocean",
+    "ocean/rich-oceans",
+    "vanilla/deep_lukewarm_ocean"
+  ],
+  "landBiomeZoom": 5.5,
+  "shoreHeightMin": 1.25,
+  "shoreHeightMax": 4.0,
+  "shoreHeightZoom": 2.14,
+  "loot": {
+    "mode": "FALLBACK",
+    "multiplier": 0.5,
+    "tables": [
+      "tropical/food",
+      "ocean/clutter"
+    ]
+  },
+  "caveBiomeZoom": 3.4,
+  "objects": [
+    "snippet/object-placer/rapids/lava",
+    "snippet/object-placer/river-arches/x",
+    "snippet/object-placer/river-arches/z",
+    "snippet/object-placer/river-arches/d",
+    "snippet/object-placer/river-arches/a"
+  ],
+  "caves": [
+    "noise/regions/tropical-valleys"
+  ]
+}

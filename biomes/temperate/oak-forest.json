@@ -23,14 +23,14 @@
   ],
   "generators": [
     {
-      "generator": "woodland",
-      "max": 29,
-      "min": 7
+      "generator": "smooth-dunes",
+      "min": 13,
+      "max": 29
     },
     {
       "generator": "rare-hills",
-      "max": 44,
-      "min": 0
+      "min": 0,
+      "max": 7
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite-cobble-mossy",
@@ -65,7 +65,27 @@
     "snippet/decorator/mushrooms/red-mushroom-scatter-c0-006",
     "snippet/decorator/shrubs/bush"
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30103,
+    "amplitude": 10,
+    "horizontalScale": 256,
+    "verticalScale": 30,
+    "densityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 1.67
+    },
+    "crackDepth": 0,
+    "crackWidth": 2,
+    "crackScale": 416,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.18,
+    "slopeFade": 0.32,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
   "structures": [
     {
       "placementId": "generated-sites",
@@ -79,7 +99,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -91,7 +112,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-hamlets",
@@ -102,7 +124,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -114,7 +137,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {
@@ -204,5 +228,6 @@
         }
       }
     ]
-  }
+  },
+  "childShrinkFactor": 1.2
 }

@@ -1,0 +1,131 @@
+{
+  "name": "Crimson Strand",
+  "color": "#A4503D",
+  "rarity": 1,
+  "derivative": "minecraft:crimson_forest",
+  "vanillaDerivative": "minecraft:mushroom_fields",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:terracotta"
+        },
+        {
+          "block": "minecraft:red_sandstone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.85
+      },
+      "zoom": 0.94
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.85
+      },
+      "zoom": 0.94
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.85
+      },
+      "zoom": 0.94
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:granite"
+      },
+      {
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "block": "minecraft:terracotta"
+      },
+      {
+        "block": "minecraft:red_sandstone"
+      }
+    ],
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 0.85
+    },
+    "zoom": 0.94
+  },
+  "customDerivitives": [
+    {
+      "id": "codex_crimson_channel",
+      "waterColor": "#ED101A",
+      "foliageColor": "#BD1925",
+      "waterFogColor": "#C21018",
+      "grassColor": "#D31620",
+      "fogColor": "#C41A1A"
+    }
+  ]
+}

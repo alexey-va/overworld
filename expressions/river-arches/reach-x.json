@@ -1,0 +1,21 @@
+{
+  "functions": [
+    {
+      "name": "waterrole",
+      "engineStreamValue": "WATER_ROLE"
+    },
+    {
+      "name": "waterhead",
+      "engineStreamValue": "WATER_HEAD"
+    },
+    {
+      "name": "riverbed",
+      "engineStreamValue": "HEIGHT"
+    },
+    {
+      "name": "surfacetop",
+      "engineStreamValue": "HEIGHT_OR_FLUID"
+    }
+  ],
+  "expression": "if(abs((x+y)%32)<0.5,if(abs(waterrole(x+8,y+8)-1)<0.5,if(abs(waterrole(x+8,y+1)-1)<0.5,if(abs(waterrole(x+8,y+15)-1)<0.5,if(abs(waterrole(x+4,y+8)-1)<0.5,if(abs(waterrole(x+12,y+8)-1)<0.5,if(abs(waterrole(x-5,y+8)-1)>0.5,if(abs(waterrole(x+21,y+8)-1)>0.5,if(abs(waterhead(x+8,y+1)-waterhead(x+8,y+8))<1.5,if(abs(waterhead(x+8,y+15)-waterhead(x+8,y+8))<1.5,if(abs(riverbed(x-5,y+8)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(riverbed(x+21,y+8)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(surfacetop(x-5,y+8)-riverbed(x-5,y+8))<0.7,if(abs(surfacetop(x+21,y+8)-riverbed(x+21,y+8))<0.7,1,0),0),0),0),0),0),0),0),0),0),0),0),0),0)"
+}

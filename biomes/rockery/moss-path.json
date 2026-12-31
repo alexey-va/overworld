@@ -1,0 +1,184 @@
+{
+  "name": "Verdant Grassland",
+  "color": "#18BB07",
+  "rarity": 1,
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67,
+      "slopeCondition": {
+        "maximumSlope": 3.3
+      }
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67,
+      "slopeCondition": {
+        "maximumSlope": 3.3
+      }
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.045,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ]
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:stone"
+      }
+    ]
+  },
+  "customDerivitives": [
+    {
+      "id": "travertine_gardens",
+      "temperature": 0.6,
+      "humidity": 0.8,
+      "downfallType": "none",
+      "skyColor": "#A0B8B3",
+      "fogColor": "#A7B69A",
+      "waterColor": "#4AA6A4",
+      "waterFogColor": "#284D45",
+      "grassColor": "#6D9445",
+      "foliageColor": "#80A152",
+      "ambientParticle": {
+        "particle": "minecraft:spore_blossom_air",
+        "rarity": 60
+      },
+      "spawns": []
+    }
+  ]
+}

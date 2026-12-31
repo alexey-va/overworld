@@ -89,7 +89,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "decorators": [

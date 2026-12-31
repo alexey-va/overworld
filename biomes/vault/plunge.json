@@ -1,0 +1,103 @@
+{
+  "name": "Rainwell Plunge",
+  "color": "#DA1005",
+  "rarity": 1,
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 6,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 0
+          }
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ]
+}

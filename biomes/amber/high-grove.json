@@ -1,0 +1,435 @@
+{
+  "name": "Amber High Grove",
+  "color": "#E6AE32",
+  "rarity": 1,
+  "derivative": "minecraft:taiga",
+  "vanillaDerivative": "minecraft:dark_forest",
+  "generators": [
+    {
+      "generator": "ochre-lake",
+      "min": -14,
+      "max": 124
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:orange_terracotta"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:terracotta"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "expression": "ochre-shallows",
+        "seed": 234853
+      },
+      "zoom": 1
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63,
+      "slopeCondition": {
+        "maximumSlope": 2.45
+      }
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:terracotta"
+        },
+        {
+          "block": "minecraft:sandstone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63
+    }
+  ],
+  "decorators": [
+    {
+      "partOf": "SHORE_LINE",
+      "chance": 0.25,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:sugar_cane"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ]
+    },
+    {
+      "chance": 0.065,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/shrubs/bush",
+    {
+      "chance": 0.028,
+      "palette": [
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 1,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 3,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "south"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "west"
+          }
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ]
+    },
+    "snippet/decorator/grass/short-c0-6",
+    {
+      "partOf": "SEA_FLOOR",
+      "chance": 0.271,
+      "patchFill": 0.51,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.53,
+        "seed": 372581
+      },
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:seagrass"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "chance": 1,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "edit": [
+        "snippet/object-block-replacer/leaves/birch-spruce-to-jungle-acacia-oak-dark-oak"
+      ],
+      "place": [
+        "trees/autumn-grove/tredwoodsmol1",
+        "trees/autumn-grove/tredwoodsmol2",
+        "trees/autumn-grove/tredwoodsmol3",
+        "trees/autumn-grove/tredwoodsmol2",
+        "trees/autumn-grove/tredwoodsmol1",
+        "trees/autumn-grove/tredwoodsmol3",
+        "trees/autumn-grove/tredwoodsmol1",
+        "trees/autumn-grove/tredwoodsmol5",
+        "trees/autumn-grove/tredwoodsmol4"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      },
+      "mode": "CENTER_STILT",
+      "density": 1,
+      "carvingSupport": "SURFACE_ONLY",
+      "groundWhitelist": [
+        "minecraft:grass_block"
+      ]
+    },
+    {
+      "mode": "PAINT",
+      "place": [
+        "clutter/sbush1",
+        "clutter/sbush2",
+        "clutter/sbush3"
+      ],
+      "chance": 0.69,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": -360,
+          "max": 360
+        }
+      },
+      "density": 2,
+      "groundWhitelist": [
+        "minecraft:grass_block"
+      ]
+    },
+    "snippet/object-placer/clutter/boulder-c0-06"
+  ],
+  "customDerivitives": [
+    {
+      "grassColor": "#bf6724",
+      "id": "rc_amber_tundra_autumn_yellow",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#ebc107",
+      "waterColor": "#4CB3B1",
+      "waterFogColor": "#2D7587",
+      "fogColor": "#FFE1B8",
+      "skyColor": "#FFCEA0",
+      "spawns": [
+        {
+          "type": "minecraft:salmon",
+          "group": "WATER_AMBIENT",
+          "minCount": 1,
+          "maxCount": 5,
+          "weight": 5
+        }
+      ]
+    }
+  ],
+  "entitySpawners": [
+    "codex/water/salmon"
+  ]
+}

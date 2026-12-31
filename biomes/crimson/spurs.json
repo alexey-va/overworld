@@ -1,0 +1,184 @@
+{
+  "name": "Crimson Spurs",
+  "color": "#4E2D32",
+  "rarity": 1,
+  "derivative": "minecraft:taiga",
+  "vanillaDerivative": "minecraft:dark_forest",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:brown_terracotta"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:brown_terracotta"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.3
+      },
+      "zoom": 0.67
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:brown_terracotta"
+      },
+      {
+        "block": "minecraft:blackstone"
+      },
+      {
+        "block": "minecraft:netherrack"
+      },
+      {
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "block": "minecraft:netherrack"
+      },
+      {
+        "block": "minecraft:brown_terracotta"
+      },
+      {
+        "block": "minecraft:red_terracotta"
+      }
+    ]
+  },
+  "customDerivitives": [
+    {
+      "id": "codex_crimson_upland",
+      "grassColor": "#bf4d24",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#bf2811",
+      "waterColor": "#C41A1A",
+      "waterFogColor": "#C41A1A",
+      "fogColor": "#8091C6"
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/taiga/erratic"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/creeping-pine"
+        ],
+        "chance": 0.17
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.55
+      }
+    ]
+  }
+}

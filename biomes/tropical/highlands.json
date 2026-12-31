@@ -20,14 +20,14 @@
   ],
   "generators": [
     {
-      "min": 18,
-      "max": 40,
-      "generator": "jungle"
+      "generator": "mountain",
+      "min": 43,
+      "max": 73
     },
     {
-      "generator": "ranges",
+      "generator": "terraces/stone-shelves",
       "min": 0,
-      "max": 260
+      "max": 60
     }
   ],
   "biomeStyle": {
@@ -138,7 +138,7 @@
   "terrain3D": {
     "enabled": true,
     "seed": 30109,
-    "amplitude": 32,
+    "amplitude": 15,
     "horizontalScale": 144,
     "verticalScale": 48,
     "densityStyle": {

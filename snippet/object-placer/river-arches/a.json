@@ -1,0 +1,40 @@
+{
+  "place": [
+    "rocks/river-arches/a-1",
+    "rocks/river-arches/a-2"
+  ],
+  "mode": "CENTER_HEIGHT",
+  "onwater": true,
+  "chance": 1.0,
+  "densityStyle": {
+    "min": 0,
+    "max": 1,
+    "style": {
+      "style": "FLAT",
+      "expression": "river-arches/reach-a",
+      "zoom": 1,
+      "seed": 680213
+    }
+  },
+  "heightmap": {
+    "seed": 673222,
+    "style": {
+      "style": "FLAT",
+      "expression": "river-arches/cross-a",
+      "zoom": 1,
+      "seed": 673242
+    }
+  },
+  "clamp": {
+    "minimumHeight": 64
+  },
+  "groundWhitelist": [
+    "minecraft:water"
+  ],
+  "rotation": {
+    "enabled": false
+  },
+  "translate": {
+    "y": -5
+  }
+}

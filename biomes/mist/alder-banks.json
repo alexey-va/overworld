@@ -1,0 +1,217 @@
+{
+  "name": "Mist Willow Glade",
+  "color": "#49604F",
+  "rarity": 3,
+  "derivative": "minecraft:swamp",
+  "vanillaDerivative": "minecraft:swamp",
+  "customDerivitives": [
+    {
+      "id": "mist_storm_fen",
+      "skyColor": "#293E3B",
+      "fogColor": "#3E7377",
+      "waterColor": "#091C20",
+      "waterFogColor": "#061819",
+      "grassColor": "#395442",
+      "foliageColor": "#2D493E"
+    }
+  ],
+  "generators": [
+    {
+      "generator": "plain",
+      "min": 3,
+      "max": 6
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:andesite"
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.53
+      },
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:mud"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "decorators": [
+    {
+      "chance": 0.304,
+      "patchFill": 0.86,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.22
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.56,
+        "seed": 622032
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.34,
+        "seed": 622033
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:allium"
+        }
+      ],
+      "headroom": {
+        "min": 256
+      }
+    },
+    {
+      "chance": 0.26,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/shore-alder",
+          "procedural/trees/swamp/young-curtain-willow"
+        ],
+        "chance": 0.84,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block",
+          "minecraft:podzol",
+          "minecraft:coarse_dirt"
+        ],
+        "groundFilterFootprint": true,
+        "surfaceSupportDepth": 3,
+        "slopeCondition": {
+          "maximumSlope": 1.45
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
+}

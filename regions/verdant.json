@@ -1,0 +1,83 @@
+{
+  "name": "Verdant Spires",
+  "color": "#4F8B71",
+  "rarity": 2,
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK",
+    "shoreBiomeWidth": 0,
+    "decorators": []
+  },
+  "landBiomes": [
+    "verdant/bank",
+    "verdant/brook",
+    "verdant/crags",
+    "verdant/fins",
+    "verdant/ford",
+    "verdant/grassland",
+    "verdant/grove",
+    "verdant/pool",
+    "verdant/scree",
+    "verdant/spring",
+    "verdant/tops",
+    "verdant/waterfall",
+    "verdant/bamboo",
+    "verdant/ledge-348-178",
+    "verdant/ledge-349-177",
+    "verdant/ledge-346-178",
+    "verdant/ledge-344-180",
+    "verdant/ledge-350-182",
+    "verdant/ledge-351-179",
+    "verdant/ledge-345-183",
+    "verdant/ledge-342-181",
+    "verdant/ledge-345-177",
+    "verdant/ledge-346-179",
+    "verdant/ledge-349-180",
+    "verdant/ledge-344-174",
+    "verdant/ledge-340-182",
+    "verdant/pool-6",
+    "verdant/pool-10",
+    "verdant/pool-15"
+  ],
+  "caveBiomes": [
+    "carving/rocky-cavebiome",
+    "carving/deep",
+    "carving/drip",
+    "carving/understory",
+    "carving/chalk-gardens",
+    "carving/moss",
+    "carving/sulfur",
+    "carving/vault-lost"
+  ],
+  "shoreBiomes": [
+    "temperate/shore/beach",
+    "temperate/shore/oak-beach",
+    "ocean/shore/beach"
+  ],
+  "seaBiomeZoom": 6,
+  "seaBiomes": [
+    "ocean/deep",
+    "ocean/dark-depth-ocean",
+    "ocean/rich-oceans",
+    "temperate/sea/ocean",
+    "temperate/sea/ocean-deep",
+    "ocean/warm"
+  ],
+  "shoreBiomeZoom": 0.15,
+  "landBiomeZoom": 3.5,
+  "shoreHeightMin": 1,
+  "shoreHeightMax": 5.2,
+  "shoreHeightZoom": 1.14,
+  "loot": {
+    "mode": "FALLBACK",
+    "multiplier": 0.5,
+    "tables": [
+      "temperate/clutter",
+      "temperate/food"
+    ]
+  },
+  "caveBiomeZoom": 3.3,
+  "caves": [
+    "noise/shared/shallow/sealed-tunnels"
+  ]
+}

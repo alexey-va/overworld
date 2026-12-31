@@ -1,0 +1,90 @@
+{
+  "name": "Golden Delta · Hummocks",
+  "color": "#668C3D",
+  "rarity": 1,
+  "derivative": "minecraft:swamp",
+  "vanillaDerivative": "minecraft:swamp",
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "customDerivitives": [
+    {
+      "id": "rc_delta_hummocks",
+      "temperature": 0.78,
+      "humidity": 0.71,
+      "downfallType": "rain",
+      "skyColor": "#8DB5E8",
+      "fogColor": "#E9E1CE",
+      "waterColor": "#367BA0",
+      "waterFogColor": "#183E51",
+      "grassColor": "#71A148",
+      "foliageColor": "#8BB94C"
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.67
+      },
+      "palette": [
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.28
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    }
+  ]
+}

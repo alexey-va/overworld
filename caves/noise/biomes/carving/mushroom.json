@@ -3,16 +3,16 @@
     "enabled": true,
     "verticalRange": {
       "min": 6,
-      "max": 640
+      "max": 576
     },
     "baseDensityStyle": {
       "style": "SIMPLEX",
+      "zoom": 1.2024,
       "fracture": {
         "style": "IRIS",
         "zoom": 0.6,
         "multiplier": 25
-      },
-      "zoom": 1.2024
+      }
     },
     "detailDensityStyle": {
       "style": "FRACTAL_BILLOW_SIMPLEX",
@@ -26,24 +26,24 @@
     "detailWeight": 0.11,
     "warpStrength": 0.26,
     "densityThreshold": {
-      "min": -0.13,
-      "max": -0.05,
+      "min": -0.065,
+      "max": -0.025,
       "style": {
         "style": "SIMPLEX",
         "zoom": 0.72
       }
     },
-    "thresholdBias": 0.366,
+    "thresholdBias": 0.12,
     "sampleStep": 2,
-    "surfaceClearance": 6,
+    "surfaceClearance": 12,
     "allowSurfaceBreak": true,
     "surfaceBreakStyle": {
       "style": "SIMPLEX",
       "zoom": 0.86
     },
-    "surfaceBreakNoiseThreshold": 0.6,
-    "surfaceBreakDepth": 14,
-    "surfaceBreakThresholdBoost": 0.1,
+    "surfaceBreakNoiseThreshold": 0.65,
+    "surfaceBreakDepth": 6,
+    "surfaceBreakThresholdBoost": 0.02,
     "objectMinDepthBelowSurface": 14,
     "defaultObjectAnchor": "FLOOR",
     "defaultObjectPlaceMode": "ORGANIC_STILT",
@@ -63,25 +63,39 @@
         "threshold": 0.03,
         "verticalRange": {
           "min": 16,
-          "max": 620
+          "max": 556
         },
         "invert": false
       },
       {
         "style": {
-          "style": "CLOVER",
+          "style": "SIMPLEX",
           "zoom": 1.28
         },
         "weight": 0.04,
         "threshold": 0.15,
         "verticalRange": {
           "min": 30,
-          "max": 540
+          "max": 476
+        },
+        "invert": false
+      },
+      {
+        "style": {
+          "expression": "cave-crossings"
+        },
+        "weight": 1.13,
+        "threshold": 0,
+        "verticalRange": {
+          "min": 22,
+          "max": 192
         },
         "invert": false
       }
     ],
     "verticalEdgeFade": 24,
-    "verticalEdgeFadeStrength": 0.17
+    "verticalEdgeFadeStrength": 0.085,
+    "minCarveCells": 20,
+    "recoveryThresholdBoost": 0.035
   }
 }

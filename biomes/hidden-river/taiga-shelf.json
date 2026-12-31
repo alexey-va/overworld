@@ -1,0 +1,52 @@
+{
+  "name": "River Highlands · Sheltered Taiga",
+  "color": "#0DCADF",
+  "rarity": 1,
+  "derivative": "minecraft:old_growth_spruce_taiga",
+  "vanillaDerivative": "minecraft:taiga",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "zoom": 0.92,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-2-4",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "customDerivitives": [
+    {
+      "id": "tundra_taiga",
+      "temperature": 0.3,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#90B2D2",
+      "fogColor": "#B6CDDC",
+      "waterColor": "#548291",
+      "waterFogColor": "#1F3F49",
+      "grassColor": "#88A05D",
+      "foliageColor": "#64864E"
+    }
+  ]
+}

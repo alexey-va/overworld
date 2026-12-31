@@ -1,0 +1,347 @@
+{
+  "name": "Cloud Forest Grassland",
+  "color": "#90AE57",
+  "rarity": 10,
+  "derivative": "minecraft:bamboo_jungle",
+  "vanillaDerivative": "minecraft:bamboo_jungle",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 5
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.004,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.022,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:white_tulip"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        }
+      ]
+    },
+    {
+      "chance": 0.059,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.043,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/shrubs/bush",
+    "snippet/decorator/grass/moss-fern-c0-1",
+    "snippet/decorator/grass/short-c0-6"
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:stone"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "chance": 0.36,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mixed/amynormal1",
+        "trees/mixed/amynormal2",
+        "trees/mixed/amynormal3",
+        "trees/mixed/amynormal4",
+        "trees/mixed/amynormal5",
+        "trees/mixed/amynormal6",
+        "trees/mixed/amynormal8",
+        "trees/mixed/amynormal12"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "density": 2,
+      "carvingSupport": "SURFACE_ONLY",
+      "mode": "CENTER_STILT",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block"
+      ],
+      "stiltSettings": {
+        "yMax": 2,
+        "overStilt": 1,
+        "yRand": 0,
+        "exclude": [
+          "minecraft:oak_leaves",
+          "minecraft:jungle_leaves"
+        ]
+      },
+      "slopeCondition": {
+        "maximumSlope": 3.55
+      }
+    },
+    {
+      "chance": 0.14,
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:spruce_wood"
+              }
+            ]
+          }
+        }
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/bonsai/med-3",
+        "trees/bonsai/med-3",
+        "trees/bonsai/med-4",
+        "trees/bonsai/med-2"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "density": 1,
+      "carvingSupport": "SURFACE_ONLY",
+      "mode": "CENTER_STILT",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.82
+      }
+    },
+    {
+      "mode": "PAINT",
+      "place": [
+        "clutter/sbush1",
+        "clutter/sbush2",
+        "clutter/sbush3"
+      ],
+      "chance": 0.67,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": -360,
+          "max": 360
+        }
+      },
+      "density": 2,
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 4.22
+      }
+    },
+    "snippet/object-placer/clutter/boulder-c0-06"
+  ]
+}

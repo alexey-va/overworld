@@ -1,0 +1,194 @@
+{
+  "name": "River Meadows",
+  "color": "#98BC65",
+  "rarity": 4,
+  "derivative": "minecraft:meadow",
+  "vanillaDerivative": "minecraft:meadow",
+  "generators": [
+    {
+      "generator": "plain",
+      "min": 3,
+      "max": 10
+    },
+    {
+      "generator": "fields/poppies-hollows",
+      "min": 0,
+      "max": 3
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    {
+      "minHeight": 6,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    "snippet/object-placer/clutter/camp-paint-c0-009",
+    "snippet/object-placer/trees/oak-hoak-shoak-generic-c0-01",
+    "snippet/object-placer/trees/birch-antioch-b-c0-08-d2",
+    "snippet/object-placer/landmarks/shrub-patch",
+    "snippet/object-placer/clutter/boulder-c0-135",
+    "snippet/object-placer/clutter/sbush-paint-c0-6",
+    "snippet/object-placer/landmarks/bank-willows"
+  ],
+  "decorators": [
+    {
+      "chance": 0.318,
+      "patchFill": 0.6,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.15
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.64,
+        "seed": 622016
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.54,
+        "seed": 622017
+      },
+      "palette": [
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:pink_petals",
+          "data": {
+            "flower_amount": 4,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:white_tulip"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        }
+      ],
+      "headroom": {
+        "min": 256
+      }
+    },
+    {
+      "chance": 0.005,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/shrubs/bush",
+    "snippet/decorator/grass/short-c0-6",
+    "snippet/decorator/grass/moss-fern-c0-1"
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      }
+    ]
+  },
+  "children": [
+    "valley/lantern-flower-banks",
+    "valley/lantern-birches"
+  ],
+  "childStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4.63
+  },
+  "childShrinkFactor": 1.1,
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/young-cloud-cherry",
+          "procedural/trees/temperate/flowering-dogwood"
+        ],
+        "chance": 0.21,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "groundWhitelist": [
+          "minecraft:grass_block"
+        ],
+        "slopeCondition": {
+          "maximumSlope": 1.15
+        },
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
+}

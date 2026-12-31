@@ -1,0 +1,19 @@
+{
+  "seed": 336131,
+  "surfaceDetail": 1,
+  "exponent": 1,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_9",
+    "horizontalScale": 11
+  },
+  "composite": [
+    {
+      "seed": 336132,
+      "style": {
+        "style": "SIMPLEX",
+        "expression": "native-basalt-tide",
+        "seed": 773003
+      }
+    }
+  ]
+}

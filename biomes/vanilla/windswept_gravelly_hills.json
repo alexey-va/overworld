@@ -1,7 +1,7 @@
 {
   "name": "Windswept Gravelly Hills",
   "color": "#8F9C8A",
-  "rarity": 1,
+  "rarity": 11,
   "derivative": "minecraft:windswept_gravelly_hills",
   "vanillaDerivative": "minecraft:windswept_gravelly_hills",
   "children": [
@@ -9,9 +9,19 @@
   ],
   "generators": [
     {
-      "min": 14,
-      "max": 220,
-      "generator": "ridges"
+      "min": 4,
+      "max": 30,
+      "generator": "plain-cliffs"
+    },
+    {
+      "min": 93,
+      "max": 145,
+      "generator": "mountain"
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 68
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite",
@@ -132,12 +142,12 @@
   ],
   "terrain3D": {
     "enabled": true,
-    "seed": 30113,
-    "amplitude": 40,
-    "horizontalScale": 152,
-    "verticalScale": 48,
+    "seed": 812413,
+    "amplitude": 36,
+    "horizontalScale": 116,
+    "verticalScale": 236,
     "densityStyle": {
-      "style": "SIMPLEX"
+      "expression": "alpine-crest"
     },
     "crackDepth": 4,
     "crackWidth": 2.25,
@@ -145,10 +155,10 @@
     "crackStyle": {
       "style": "SIMPLEX"
     },
-    "minimumSlope": 0.2,
+    "minimumSlope": 0,
     "slopeFade": 0.8,
-    "fluidClearance": 8,
-    "fluidFade": 24
+    "fluidClearance": 36,
+    "fluidFade": 46
   },
   "structures": [
     {
@@ -159,7 +169,14 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
-  ]
+  ],
+  "childShrinkFactor": 1.2,
+  "childStyle": {
+    "style": "CELLULAR_IRIS",
+    "exponent": 4.459431618637297,
+    "zoom": 0.87
+  }
 }

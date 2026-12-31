@@ -1,0 +1,18 @@
+{
+  "surfaceDetail": 0,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_9",
+    "horizontalScale": 42
+  },
+  "seed": 550,
+  "composite": [
+    {
+      "seed": 560,
+      "style": {
+        "style": "FRACTAL_BILLOW_SIMPLEX",
+        "zoom": 0.9,
+        "octaves": 9
+      }
+    }
+  ]
+}

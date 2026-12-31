@@ -1,0 +1,114 @@
+{
+  "name": "Fuji Treeline",
+  "color": "#95A395",
+  "rarity": 1,
+  "derivative": "minecraft:snowy_taiga",
+  "vanillaDerivative": "minecraft:snowy_taiga",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 0,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:snow_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 6,
+      "maxHeight": 28,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "objects": [
+    {
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:dark_oak_fence"
+            },
+            {
+              "block": "minecraft:dark_oak_fence_gate"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:spruce_wood"
+              }
+            ]
+          }
+        },
+        "snippet/object-block-replacer/leaves/spruce-to-oak-dark-oak-perlin"
+      ],
+      "place": [
+        "trees/spruce/pine1",
+        "trees/spruce/pine2",
+        "trees/spruce/pine3",
+        "trees/spruce/pine4",
+        "trees/spruce/pine5",
+        "trees/spruce/pine6",
+        "trees/spruce/pine7",
+        "trees/spruce/pine8",
+        "trees/spruce/pine9"
+      ],
+      "chance": 0.24,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": 0,
+          "max": 270
+        }
+      },
+      "warp": {
+        "style": "IRIS",
+        "exponent": 1.2,
+        "zoom": 0.328
+      },
+      "snow": 0.1,
+      "density": 1
+    },
+    "snippet/object-placer/clutter/stoneclutt-c0-32",
+    "snippet/object-placer/clutter/stump-paint-c0-075-spruce"
+  ],
+  "decorators": [
+    "snippet/decorator/snow/patchy-layer-c1"
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "variants": 1,
+  "rootRole": "root",
+  "canopyRole": "furniture",
+  "rootExtension": 0,
+  "leafDecay": false,
+  "materials": [
+    {
+      "role": "root",
+      "block": "minecraft:oak_wood[axis=y]"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:azalea_leaves[distance=1,persistent=true,waterlogged=false]"
+    },
+    {
+      "role": "woodb",
+      "block": "minecraft:oak_log[axis=y]"
+    },
+    {
+      "role": "woodc",
+      "block": "minecraft:oak_wood[axis=y]"
+    }
+  ],
+  "parts": [
+    {
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "R",
+            "role": "root"
+          },
+          {
+            "symbol": "L",
+            "role": "furniture"
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:flowering_azalea_leaves[distance=1,persistent=true,waterlogged=false]"
+            }
+          },
+          {
+            "symbol": "B",
+            "role": "woodb"
+          },
+          {
+            "symbol": "C",
+            "role": "woodc"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              "",
+              "  R",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "  B",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "  LAL",
+              " LBLLL",
+              "  LLL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              " LLLLL",
+              " LLLLL",
+              "LLCLLLL",
+              " LLLLL",
+              " LLLLL"
+            ]
+          },
+          {
+            "rows": [
+              " LLLLL",
+              " LLLLL",
+              "LLLCLLL",
+              " LLLLL",
+              " LLLLL"
+            ]
+          },
+          {
+            "rows": [
+              "  ALL",
+              " LLLLL",
+              " LLLLL",
+              " LLLLL",
+              "  LLL"
+            ]
+          },
+          {
+            "rows": [
+              "   L",
+              " LLLLL",
+              " LLLLL",
+              " LLLLL",
+              "   L"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "  LLL",
+              "  LLL",
+              "  LLL",
+              ""
+            ]
+          }
+        ]
+      },
+      "joined": false,
+      "offset": {
+        "x": 1
+      }
+    }
+  ]
+}

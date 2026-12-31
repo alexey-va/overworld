@@ -1,0 +1,206 @@
+{
+  "name": "Wheat Fields",
+  "color": "#DDB443",
+  "rarity": 3,
+  "derivative": "minecraft:plains",
+  "vanillaDerivative": "minecraft:plains",
+  "generators": [
+    {
+      "generator": "plain",
+      "min": 9,
+      "max": 10
+    }
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX"
+  },
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      }
+    ]
+  },
+  "layers": [
+    {
+      "style": {
+        "expression": "wheat-paths",
+        "seed": 7828,
+        "zoom": 1
+      },
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:dirt_path"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    {
+      "minHeight": 6,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ],
+  "objects": [],
+  "decorators": [
+    {
+      "chance": 0.5,
+      "forceBlock": {
+        "block": "minecraft:farmland",
+        "data": {
+          "moisture": 0
+        }
+      },
+      "style": {
+        "expression": "wheat-paths",
+        "seed": 7828,
+        "zoom": 1
+      },
+      "palette": [
+        {
+          "data": {
+            "age": 7
+          },
+          "block": "minecraft:wheat"
+        }
+      ],
+      "forcePlace": false,
+      "slopeCondition": {
+        "maximumSlope": 1.7
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:farmland"
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "style": {
+        "expression": "wheat-uplands",
+        "seed": 731820,
+        "zoom": 1
+      },
+      "slopeCondition": {
+        "minimumSlope": 1.70001
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        }
+      ]
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.024,
+        "carvingSupport": "SURFACE_ONLY",
+        "slopeCondition": {
+          "maximumSlope": 1.6
+        },
+        "groundWhitelist": [
+          "minecraft:grass_block"
+        ],
+        "groundFilterFootprint": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 90,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/boulder-nest"
+        ],
+        "chance": 0.016,
+        "carvingSupport": "SURFACE_ONLY",
+        "slopeCondition": {
+          "maximumSlope": 1.6
+        },
+        "groundWhitelist": [
+          "minecraft:grass_block"
+        ],
+        "groundFilterFootprint": true,
+        "separation": 16
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.03,
+        "carvingSupport": "SURFACE_ONLY",
+        "slopeCondition": {
+          "maximumSlope": 1.6
+        },
+        "groundWhitelist": [
+          "minecraft:grass_block"
+        ],
+        "groundFilterFootprint": true,
+        "separation": 16
+      }
+    ]
+  }
+}

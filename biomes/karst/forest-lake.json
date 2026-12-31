@@ -1,0 +1,125 @@
+{
+  "name": "Бирюзовое озеро · 4 м",
+  "color": "#10AD04",
+  "rarity": 1,
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 0
+          }
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_karst_forest_water",
+      "temperature": 0.6,
+      "humidity": 0.8,
+      "downfallType": "none",
+      "skyColor": "#8EB7C9",
+      "fogColor": "#BDD7D1",
+      "waterColor": "#408D85",
+      "waterFogColor": "#1B4744",
+      "grassColor": "#76A667",
+      "foliageColor": "#80A152",
+      "ambientParticle": {
+        "particle": "minecraft:spore_blossom_air",
+        "rarity": 60
+      },
+      "spawns": []
+    }
+  ],
+  "entitySpawners": [
+    "codex/water/salmon"
+  ]
+}

@@ -20,7 +20,7 @@
   ],
   "caveMinDepthBelowSurface": 14,
   "caves": [
-    "noise/biomes/carving/sulfur-hollows",
+    "noise/biomes/carving/sulfur",
     "shapes/sulfur/galleries",
     "shapes/sulfur/hall"
   ],

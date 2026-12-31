@@ -1,0 +1,78 @@
+{
+  "name": "Kopje · Bank",
+  "color": "#A57655",
+  "rarity": 1,
+  "derivative": "minecraft:savanna",
+  "vanillaDerivative": "minecraft:savanna",
+  "customDerivitives": [
+    {
+      "id": "rc_kopje_bank",
+      "temperature": 1.45,
+      "humidity": 0.24,
+      "downfallType": "none",
+      "skyColor": "#92BCE1",
+      "fogColor": "#E2D6B2",
+      "waterColor": "#527F80",
+      "waterFogColor": "#294D48",
+      "grassColor": "#BABB58",
+      "foliageColor": "#97953B"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "generators": [
+    {
+      "generator": "prairie",
+      "min": 7,
+      "max": 16
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.68
+      },
+      "palette": [
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:mud"
+        }
+      ]
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 14,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.68
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ]
+}

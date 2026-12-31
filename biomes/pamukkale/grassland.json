@@ -1,0 +1,244 @@
+{
+  "name": "Pamukkale Grassland",
+  "color": "#D2A020",
+  "rarity": 1,
+  "derivative": "minecraft:flower_forest",
+  "vanillaDerivative": "minecraft:flower_forest",
+  "customDerivitives": [
+    {
+      "id": "codex_pamukkale_gardens",
+      "temperature": 0.7,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#7DBFF8",
+      "fogColor": "#D4EDF6",
+      "waterColor": "#46CFCF",
+      "waterFogColor": "#22798F"
+    }
+  ],
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:smooth_sandstone"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.023,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:orange_tulip"
+        },
+        {
+          "block": "minecraft:white_tulip"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        }
+      ]
+    },
+    {
+      "chance": 0.019,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.23,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    }
+  ]
+}

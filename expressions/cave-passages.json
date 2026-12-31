@@ -1,0 +1,29 @@
+{
+  "functions": [
+    {
+      "name": "vein",
+      "args": 3,
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 1.55
+      }
+    },
+    {
+      "name": "loft",
+      "args": 3,
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 2.7054
+      }
+    },
+    {
+      "name": "grade",
+      "args": 2,
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 3.1396
+      }
+    }
+  ],
+  "expression": "0.5 - 0.5*min(1,max(0,min(min((y-22)/14,(231-y)/20),max((loft(x,y+64,z) - 0.766)*14,min((0.195 - abs(sin((y+64)*0.05 + 1.65*(grade(x,z) - 0.5))))*9.5,(0.053 - abs(vein(x,y+64,z) - 0.5))*32)))))"
+}

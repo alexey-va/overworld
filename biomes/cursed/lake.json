@@ -1,0 +1,129 @@
+{
+  "name": "Cursed Lake",
+  "color": "#4F0C1C",
+  "rarity": 1,
+  "derivative": "minecraft:crimson_forest",
+  "vanillaDerivative": "minecraft:mushroom_fields",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 0
+          }
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 12,
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:cobbled_deepslate"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_cursed_lake",
+      "waterColor": "#DD0B1C",
+      "foliageColor": "#9F1228",
+      "waterFogColor": "#A30B1C",
+      "grassColor": "#B90E23",
+      "fogColor": "#333333",
+      "skyColor": "#333333",
+      "tags": [
+        "minecraft:allows_tropical_fish_spawns_at_any_height"
+      ],
+      "spawns": [
+        {
+          "type": "minecraft:tropical_fish",
+          "minCount": 8,
+          "maxCount": 8,
+          "weight": 25,
+          "group": "WATER_AMBIENT"
+        }
+      ]
+    }
+  ],
+  "entitySpawners": [
+    "codex/water/tropical-fish"
+  ]
+}

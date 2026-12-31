@@ -1,0 +1,436 @@
+{
+  "name": "Wild Cursed Hollow",
+  "color": "#514753",
+  "rarity": 3,
+  "derivative": "minecraft:swamp",
+  "vanillaDerivative": "minecraft:dark_forest",
+  "generators": [
+    {
+      "generator": "fields/peacock-hollows",
+      "min": 4,
+      "max": 15
+    },
+    {
+      "generator": "fields/sails-shoulder",
+      "min": 0,
+      "max": 3
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.37
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:cobbled_deepslate"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.046,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.022,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        },
+        {
+          "block": "minecraft:red_mushroom"
+        },
+        {
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.132,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter"
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:blackstone"
+      },
+      {
+        "block": "minecraft:deepslate"
+      },
+      {
+        "block": "minecraft:blackstone"
+      },
+      {
+        "block": "minecraft:smooth_basalt"
+      },
+      {
+        "block": "minecraft:blackstone"
+      },
+      {
+        "block": "minecraft:deepslate"
+      },
+      {
+        "block": "minecraft:basalt"
+      },
+      {
+        "block": "minecraft:blackstone"
+      }
+    ]
+  },
+  "customDerivitives": [
+    {
+      "id": "pale_garden3",
+      "foliageColor": "#727172",
+      "grassColor": "#353839",
+      "skyColor": "#333333",
+      "fogColor": "#333333"
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "ALLOW",
+    "ponds": "ALLOW",
+    "rainfall": 3.68,
+    "pondDensity": 1.22,
+    "wetness": {
+      "min": 0.78,
+      "max": 1
+    },
+    "fluid": "water"
+  },
+  "objects": [
+    {
+      "place": [
+        "clutter/arbusto1",
+        "clutter/arbusto2",
+        "clutter/arbusto3",
+        "clutter/arbusto4",
+        "clutter/arbusto5"
+      ],
+      "carvingSupport": "SURFACE_ONLY",
+      "chance": 0.56,
+      "mode": "PAINT",
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "density": 2,
+      "translate": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:birch_leaves"
+            },
+            {
+              "block": "minecraft:jungle_leaves"
+            },
+            {
+              "block": "minecraft:oak_leaves"
+            },
+            {
+              "block": "minecraft:dark_oak_leaves"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:pale_oak_leaves",
+                "data": {
+                  "persistent": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:spruce_wood"
+            },
+            {
+              "block": "minecraft:oak_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:dark_oak_wood"
+              }
+            ]
+          }
+        }
+      ],
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:mud",
+        "minecraft:soul_soil"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.32
+      }
+    },
+    {
+      "place": [
+        "trees/darkoak/medgeneric1",
+        "trees/darkoak/medgeneric2",
+        "trees/darkoak/medgeneric3",
+        "trees/darkoak/medgeneric4",
+        "trees/darkoak/medgeneric5",
+        "trees/darkoak/medgeneric6",
+        "trees/darkoak/medgeneric7",
+        "trees/darkoak/medgeneric8",
+        "trees/darkoak/medgeneric9"
+      ],
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:birch_leaves"
+            },
+            {
+              "block": "minecraft:jungle_leaves"
+            },
+            {
+              "block": "minecraft:oak_leaves"
+            },
+            {
+              "block": "minecraft:dark_oak_leaves"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:pale_oak_leaves",
+                "data": {
+                  "persistent": true
+                }
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:spruce_wood"
+            },
+            {
+              "block": "minecraft:oak_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:dark_oak_wood"
+              }
+            ]
+          }
+        }
+      ],
+      "carvingSupport": "SURFACE_ONLY",
+      "chance": 0.24,
+      "density": 1,
+      "mode": "CENTER_STILT",
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:mud",
+        "minecraft:soul_soil"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.32
+      }
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "name": "Рощи на уступах карста",
+  "color": "#DA2026",
+  "rarity": 1,
+  "derivative": "minecraft:forest",
+  "vanillaDerivative": "minecraft:forest",
+  "generators": [
+    {
+      "min": 48,
+      "max": 68,
+      "generator": "smooth-dunes"
+    },
+    {
+      "generator": "terraces/broken-ledges",
+      "min": 0,
+      "max": 18
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    {
+      "minHeight": 6,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.319,
+      "patchFill": 0.96,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.2
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.53,
+        "seed": 622064
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.41,
+        "seed": 622065
+      },
+      "palette": [
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:white_tulip"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        }
+      ],
+      "headroom": {
+        "min": 256
+      }
+    },
+    {
+      "chance": 0.2,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:leaf_litter"
+        }
+      ]
+    },
+    {
+      "chance": 0.025,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.009,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_karst_taiga_wood",
+      "grassColor": "#87B965",
+      "waterColor": "#4A99A8",
+      "waterFogColor": "#194B54",
+      "fogColor": "#C0DBE3",
+      "skyColor": "#8DBFDF"
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/bent-whip-birch",
+          "procedural/trees/temperate/young-clump-birch",
+          "procedural/trees/tundra/weeping-birch"
+        ],
+        "chance": 0.86,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block",
+          "minecraft:podzol",
+          "minecraft:coarse_dirt"
+        ],
+        "groundFilterFootprint": true,
+        "surfaceSupportDepth": 3,
+        "slopeCondition": {
+          "maximumSlope": 1.45
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
+}

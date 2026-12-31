@@ -1,0 +1,109 @@
+{
+  "name": "Островки карстового озера",
+  "color": "#10C133",
+  "rarity": 7,
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 92,
+      "max": 178
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 80
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "objects": [],
+  "decorators": [
+    {
+      "chance": 0.22,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.42,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    "snippet/decorator/flowers/oxeye-tulip-lily-c0-003",
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:dandelion"
+        },
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:rose_bush"
+        }
+      ]
+    },
+    "snippet/decorator/flowers/wildflowers",
+    "snippet/decorator/shrubs/bush"
+  ],
+  "wall": "snippet/biome-palette/wall/stone-andesite",
+  "effects": [
+    {
+      "interval": 250,
+      "chance": 5,
+      "particleEffect": "TOTEM_OF_UNDYING",
+      "particleOffset": 2,
+      "particleAltY": 0.2,
+      "particleCount": 5
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_karst_azure_water",
+      "temperature": 0.6,
+      "humidity": 0.8,
+      "downfallType": "none",
+      "skyColor": "#82B4E2",
+      "fogColor": "#BAD5EC",
+      "waterColor": "#518FBC",
+      "waterFogColor": "#214C6B",
+      "grassColor": "#95B66F",
+      "foliageColor": "#80A152",
+      "ambientParticle": {
+        "particle": "minecraft:spore_blossom_air",
+        "rarity": 60
+      },
+      "spawns": []
+    }
+  ]
+}

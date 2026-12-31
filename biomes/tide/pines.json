@@ -1,0 +1,198 @@
+{
+  "name": "Tide · Pines",
+  "color": "#75874F",
+  "rarity": 1,
+  "derivative": "minecraft:forest",
+  "vanillaDerivative": "minecraft:forest",
+  "customDerivitives": [
+    {
+      "id": "rc_tide_pines",
+      "temperature": 0.76,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#8BBFE4",
+      "fogColor": "#CCDFEB",
+      "waterColor": "#399AAF",
+      "waterFogColor": "#185553",
+      "grassColor": "#96AD58",
+      "foliageColor": "#779E45"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.41
+      },
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.63
+      },
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.83
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "decorators": [
+    {
+      "chance": 0.17,
+      "patchFill": 0.86,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.22
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.74,
+        "seed": 9831
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.46,
+        "seed": 9832
+      },
+      "palette": [
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        }
+      ],
+      "headroom": {
+        "min": 256
+      }
+    },
+    {
+      "chance": 0.36,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_dry_grass"
+        },
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/young-ponderosa-pine",
+          "procedural/trees/temperate/strand-oak"
+        ],
+        "chance": 0.58,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block",
+          "minecraft:podzol",
+          "minecraft:coarse_dirt"
+        ],
+        "groundFilterFootprint": true,
+        "surfaceSupportDepth": 3,
+        "slopeCondition": {
+          "maximumSlope": 1.45
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
+}

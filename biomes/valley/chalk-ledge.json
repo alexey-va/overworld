@@ -1,0 +1,557 @@
+{
+  "name": "Chalk Ledge",
+  "color": "#E9F1DF",
+  "rarity": 1,
+  "derivative": "minecraft:old_growth_spruce_taiga",
+  "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.26
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:white_terracotta"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.47
+    },
+    {
+      "minHeight": 6,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.71
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:white_terracotta"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.45
+    },
+    {
+      "minHeight": 8,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.84
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:light_gray_terracotta"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.52
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:white_terracotta"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.34
+    },
+    {
+      "minHeight": 6,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.64
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:light_gray_terracotta"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.71
+    },
+    {
+      "minHeight": 11,
+      "maxHeight": 11,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:cobblestone"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.76
+      },
+      "zoom": 0.42
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.301,
+      "patchFill": 0.86,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 2.4
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.41,
+        "seed": 623260
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.21,
+        "seed": 623261
+      },
+      "palette": [
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        }
+      ],
+      "headroom": {
+        "min": 256
+      }
+    },
+    {
+      "chance": 0.428,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 3.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.36,
+        "seed": 623262
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.18,
+        "seed": 623263
+      },
+      "patchFill": 0.66
+    },
+    {
+      "chance": 0.223,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 2.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite_slab"
+        },
+        {
+          "block": "minecraft:diorite_slab"
+        },
+        {
+          "block": "minecraft:stone_slab"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.18,
+        "seed": 623264
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.09,
+        "seed": 623265
+      },
+      "patchFill": 0.56
+    }
+  ]
+}

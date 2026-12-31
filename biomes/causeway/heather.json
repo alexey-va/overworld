@@ -1,0 +1,204 @@
+{
+  "name": "Causeway Heather",
+  "color": "#D3A021",
+  "rarity": 1,
+  "derivative": "minecraft:flower_forest",
+  "vanillaDerivative": "minecraft:flower_forest",
+  "generators": [
+    {
+      "generator": "native-basalt-tide",
+      "min": -10,
+      "max": 17
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.02
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.02
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 28,
+      "maxHeight": 28,
+      "palette": [
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:basalt",
+          "data": {
+            "axis": "y"
+          }
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:basalt",
+          "data": {
+            "axis": "y"
+          }
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.9
+      },
+      "zoom": 0.75
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.136,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:cornflower"
+        }
+      ]
+    },
+    {
+      "chance": 0.036,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:flowering_azalea"
+        },
+        {
+          "block": "minecraft:azalea"
+        },
+        {
+          "block": "minecraft:flowering_azalea"
+        }
+      ]
+    },
+    {
+      "chance": 0.021,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        }
+      ]
+    },
+    {
+      "chance": 0.19,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    }
+  ]
+}

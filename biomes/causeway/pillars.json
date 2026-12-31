@@ -1,0 +1,206 @@
+{
+  "name": "Causeway Pillars",
+  "color": "#D3A001",
+  "rarity": 1,
+  "derivative": "minecraft:stony_shore",
+  "vanillaDerivative": "minecraft:stony_shore",
+  "generators": [
+    {
+      "generator": "native-basalt-tide",
+      "min": -10,
+      "max": 17
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.059,
+        "seed": 336107
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        }
+      ]
+    },
+    {
+      "minHeight": 34,
+      "maxHeight": 34,
+      "palette": [
+        {
+          "block": "minecraft:basalt",
+          "data": {
+            "axis": "y"
+          }
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.1
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 10,
+      "maxHeight": 10,
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate",
+          "data": {
+            "axis": "y"
+          }
+        },
+        {
+          "block": "minecraft:basalt",
+          "data": {
+            "axis": "y"
+          }
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:basalt",
+          "data": {
+            "axis": "y"
+          }
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.02
+      },
+      "zoom": 0.75
+    }
+  ],
+  "objects": [],
+  "children": [
+    "causeway/heather",
+    "causeway/weathered"
+  ],
+  "childStyle": {
+    "style": "SIMPLEX",
+    "expression": "native-basalt-belts",
+    "seed": 773003
+  },
+  "childShrinkFactor": 1,
+  "wall": {
+    "style": {
+      "style": "CELLULAR",
+      "zoom": 0.057
+    },
+    "zoom": 1,
+    "palette": [
+      {
+        "block": "minecraft:smooth_basalt"
+      },
+      {
+        "block": "minecraft:basalt"
+      },
+      {
+        "block": "minecraft:basalt"
+      },
+      {
+        "block": "minecraft:basalt"
+      },
+      {
+        "block": "minecraft:deepslate"
+      },
+      {
+        "block": "minecraft:basalt"
+      },
+      {
+        "block": "minecraft:smooth_basalt"
+      }
+    ]
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "ruscrafting44/causeway/pillars/causeway-bench-0",
+          "ruscrafting44/causeway/pillars/causeway-bench-1",
+          "ruscrafting44/causeway/pillars/causeway-bench-2",
+          "ruscrafting44/causeway/pillars/causeway-bench-3",
+          "ruscrafting44/causeway/pillars/causeway-bench-4",
+          "ruscrafting44/causeway/pillars/causeway-bench-5",
+          "ruscrafting44/causeway/pillars/causeway-risers-0",
+          "ruscrafting44/causeway/pillars/causeway-risers-1",
+          "ruscrafting44/causeway/pillars/causeway-risers-2",
+          "ruscrafting44/causeway/pillars/causeway-risers-3",
+          "ruscrafting44/causeway/pillars/causeway-risers-4",
+          "ruscrafting44/causeway/pillars/causeway-risers-5",
+          "ruscrafting44/causeway/weathered/causeway-shallows-0",
+          "ruscrafting44/causeway/weathered/causeway-shallows-1",
+          "ruscrafting44/causeway/weathered/causeway-shallows-2",
+          "ruscrafting44/causeway/weathered/causeway-shallows-3",
+          "ruscrafting44/causeway/weathered/causeway-shallows-4",
+          "ruscrafting44/causeway/weathered/causeway-shallows-5",
+          "ruscrafting44/causeway/weathered/causeway-stacks-0",
+          "ruscrafting44/causeway/weathered/causeway-stacks-1",
+          "ruscrafting44/causeway/weathered/causeway-stacks-2",
+          "ruscrafting44/causeway/weathered/causeway-stacks-3",
+          "ruscrafting44/causeway/weathered/causeway-stacks-4",
+          "ruscrafting44/causeway/weathered/causeway-stacks-5"
+        ],
+        "chance": 0.78,
+        "density": 1,
+        "mode": "CENTER_STILT",
+        "surfaceSupportBuffer": 0,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "yMax": 22,
+          "overStilt": 2,
+          "yRand": 0
+        },
+        "separation": 24
+      }
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "name": "Dolomites Cushions",
+  "color": "#D1A006",
+  "rarity": 1,
+  "derivative": "minecraft:meadow",
+  "vanillaDerivative": "minecraft:meadow",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 12,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:white_terracotta"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.035,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 3.07,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 5
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:moss_carpet"
+        },
+        {
+          "block": "minecraft:azalea"
+        }
+      ]
+    },
+    {
+      "chance": 0.19,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ]
+    },
+    {
+      "chance": 0.047,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        }
+      ]
+    },
+    {
+      "chance": 0.15,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "trees/spruce/smol3",
+        "trees/spruce/smol11",
+        "trees/spruce/smol8",
+        "trees/spruce/smol7",
+        "trees/spruce/smol9",
+        "trees/spruce/smol10",
+        "trees/spruce/smol1",
+        "trees/spruce/smol6",
+        "trees/spruce/smol12"
+      ],
+      "chance": 0.33,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": 0,
+          "max": 270
+        }
+      },
+      "mode": "CENTER_STILT",
+      "slopeCondition": {
+        "maximumSlope": 0.68
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "density": 1,
+      "groundWhitelist": [
+        "minecraft:grass_block"
+      ]
+    }
+  ]
+}

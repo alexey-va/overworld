@@ -1,0 +1,573 @@
+{
+  "variants": 1,
+  "rootRole": "root",
+  "canopyRole": "furniture",
+  "rootExtension": 2,
+  "leafDecay": false,
+  "materials": [
+    {
+      "role": "root",
+      "block": "minecraft:oak_log[axis=y]"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:oak_leaves[distance=1,persistent=true,waterlogged=false]"
+    },
+    {
+      "role": "woodc",
+      "block": "minecraft:oak_log[axis=x]"
+    },
+    {
+      "role": "woodd",
+      "block": "minecraft:oak_log[axis=y]"
+    },
+    {
+      "role": "woode",
+      "block": "minecraft:oak_log[axis=z]"
+    },
+    {
+      "role": "woodf",
+      "block": "minecraft:oak_wood[axis=y]"
+    }
+  ],
+  "parts": [
+    {
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "R",
+            "role": "root"
+          },
+          {
+            "symbol": "L",
+            "role": "furniture"
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:azalea_leaves[distance=1,persistent=true,waterlogged=false]"
+            }
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:flowering_azalea_leaves[distance=1,persistent=true,waterlogged=false]"
+            }
+          },
+          {
+            "symbol": "C",
+            "role": "woodc"
+          },
+          {
+            "symbol": "D",
+            "role": "woodd"
+          },
+          {
+            "symbol": "E",
+            "role": "woode"
+          },
+          {
+            "symbol": "F",
+            "role": "woodf"
+          },
+          {
+            "symbol": "G",
+            "fixture": {
+              "block": "minecraft:shroomlight"
+            }
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        R R",
+              "        R R",
+              "       RR",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        DRD",
+              "       DDRR",
+              "       R  R",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        FF",
+              "        FF",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        DD",
+              "        DD",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        DD",
+              "        DD",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        DD",
+              "        DD",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        DD",
+              "        DD",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        DD",
+              "        DD",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        DD",
+              "        DD",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "           L",
+              "        FF",
+              "        DD",
+              "        DD",
+              "",
+              "",
+              "          L",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "           L",
+              "         L  A",
+              "           L",
+              "        DDL L",
+              "        FF",
+              "        DD",
+              "    L   FF",
+              "      L EL",
+              "         LL",
+              "      L L",
+              "      LLAL L",
+              "       LL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "          L",
+              "         A A",
+              "        FFLL L",
+              "        DDDL",
+              "         D   L",
+              "   A L  FF",
+              "     BA DD",
+              "        L L",
+              "    L LLELL",
+              "     L LE L",
+              "     L  A",
+              "      B   A",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "",
+              "           LL",
+              "          A  L",
+              "            A",
+              "         LGL  L",
+              "        DD DLLL",
+              "        FF L LL",
+              "    L   E   L",
+              "    LL  E",
+              "  A  BCCDD",
+              " A  LLGLFFLL",
+              "    LL  L AL",
+              "      LLLA",
+              "        BLA",
+              "        LL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "          A L",
+              "          LLLL",
+              "         ALL",
+              "          D LLL",
+              "  LL    FFL LA",
+              "     L CDD L",
+              "  L  L     L",
+              "    L      ALL",
+              " LLLAL L",
+              "    CCL FFL",
+              "  L    LDDA",
+              "     LL LLL L",
+              "       LLL  L",
+              "        L LL",
+              "            L",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "         LL",
+              "        L LLL",
+              "        LLLDL",
+              "  LL L LLLL  L",
+              "   A LLLDDL  L",
+              " L L CCLFF LL",
+              " L AL     L L",
+              "     L     L",
+              "   L L   L",
+              " ALLLLA LL",
+              "  L  LBLDD",
+              "   LL LBFFB LL",
+              "       ALLCL",
+              "         AA    L",
+              "             L",
+              "           L"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "            A",
+              "        LL",
+              "       LLA L L",
+              " LBL  LLFFL",
+              " L LL LAFFLL L",
+              "L LCC LLLDL",
+              "L L    LLAL",
+              "  LL       L LL",
+              "  LL  L       A",
+              "  L   LLAL  L",
+              "     LLLFFL",
+              "      LLFFL  B",
+              "      LLLLLCLL",
+              "       LLLL CL L",
+              "           L",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "       L",
+              "        L",
+              "",
+              "             L",
+              "        D",
+              "  LAL LLDLLA",
+              " LL   LLLAL",
+              "  LLALLBBLLL  L",
+              "     LL ALDD G",
+              "      LALLAL  L",
+              "           A A",
+              "        D   L A",
+              "      LLDLL",
+              "      BLLLA",
+              "      LLLAL  L",
+              "        LL LL  L",
+              "         L LL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "         L",
+              "      A L",
+              "        L L",
+              "    L  D L",
+              "       DL",
+              "           L",
+              "       ALL",
+              "  LL LLLLLA",
+              " L A L LLAL",
+              " L  LLLL   L LL",
+              "   L LLDLL  D",
+              "      LD   LA L",
+              "            LL",
+              "       LLL",
+              "      LLLLL",
+              "       LLLL",
+              "           LL",
+              "            LL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "     L  LL",
+              "      L",
+              "    L  DL",
+              "    LL L",
+              "      L L",
+              "",
+              "",
+              "      LLL",
+              "     LL  L L",
+              "     LLD  BL ALL",
+              "        LLLLLAL",
+              "       L    L  A",
+              "              A",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "       LL",
+              "     A B",
+              "       B",
+              "    L  LL",
+              "      LL",
+              "",
+              "",
+              "       L",
+              "      L L   L",
+              "     L   LLL",
+              "    L LL L L  A",
+              "           L LL",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "     L",
+              "     LL",
+              "     L  L",
+              "",
+              "",
+              "",
+              "",
+              "     L L",
+              "     ALLA",
+              "     LL",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          }
+        ]
+      },
+      "joined": false,
+      "offset": {
+        "y": -2,
+        "z": -1
+      }
+    }
+  ]
+}

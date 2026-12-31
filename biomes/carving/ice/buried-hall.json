@@ -1,7 +1,7 @@
 {
   "name": "Buried Hall",
-  "derivative": "minecraft:ice_caves",
-  "vanillaDerivative": "minecraft:ice_caves",
+  "derivative": "minecraft:frozen_peaks",
+  "vanillaDerivative": "minecraft:frozen_peaks",
   "customDerivitives": [
     {
       "id": "ice_buried_hall",
@@ -36,11 +36,11 @@
         "weight": 5
       },
       {
-        "block": "minecraft:packed_ice_bricks",
+        "block": "minecraft:packed_ice",
         "weight": 4
       },
       {
-        "block": "minecraft:snow_bricks",
+        "block": "minecraft:snow_block",
         "weight": 2
       },
       {
@@ -59,11 +59,11 @@
       "zoom": 1,
       "palette": [
         {
-          "block": "minecraft:packed_ice_bricks",
+          "block": "minecraft:packed_ice",
           "weight": 5
         },
         {
-          "block": "minecraft:snow_bricks",
+          "block": "minecraft:snow_block",
           "weight": 3
         },
         {
@@ -110,11 +110,11 @@
           "weight": 4
         },
         {
-          "block": "minecraft:packed_ice_bricks",
+          "block": "minecraft:packed_ice",
           "weight": 4
         },
         {
-          "block": "minecraft:snow_bricks"
+          "block": "minecraft:snow_block"
         }
       ]
     }
@@ -138,10 +138,10 @@
           "block": "minecraft:calcite"
         },
         {
-          "block": "minecraft:packed_ice_bricks"
+          "block": "minecraft:packed_ice"
         },
         {
-          "block": "minecraft:snow_bricks"
+          "block": "minecraft:snow_block"
         }
       ],
       "palette": [
@@ -199,31 +199,22 @@
           "block": "minecraft:calcite"
         },
         {
-          "block": "minecraft:packed_ice_bricks"
+          "block": "minecraft:packed_ice"
         },
         {
-          "block": "minecraft:snow_bricks"
+          "block": "minecraft:snow_block"
         }
       ],
       "palette": [
         {
-          "block": "minecraft:icicle",
-          "data": {
-            "thickness": "middle",
-            "vertical_direction": "down",
-            "attached": true,
-            "waterlogged": false
-          }
+          "block": "minecraft:packed_ice"
         }
       ],
       "topPalette": [
         {
-          "block": "minecraft:icicle",
+          "block": "minecraft:medium_amethyst_bud",
           "data": {
-            "thickness": "tip",
-            "vertical_direction": "down",
-            "attached": false,
-            "waterlogged": false
+            "facing": "down"
           }
         }
       ]
@@ -256,31 +247,22 @@
           "block": "minecraft:calcite"
         },
         {
-          "block": "minecraft:packed_ice_bricks"
+          "block": "minecraft:packed_ice"
         },
         {
-          "block": "minecraft:snow_bricks"
+          "block": "minecraft:snow_block"
         }
       ],
       "palette": [
         {
-          "block": "minecraft:icicle",
-          "data": {
-            "thickness": "middle",
-            "vertical_direction": "down",
-            "attached": true,
-            "waterlogged": false
-          }
+          "block": "minecraft:packed_ice"
         }
       ],
       "topPalette": [
         {
-          "block": "minecraft:icicle",
+          "block": "minecraft:medium_amethyst_bud",
           "data": {
-            "thickness": "tip",
-            "vertical_direction": "down",
-            "attached": false,
-            "waterlogged": false
+            "facing": "down"
           }
         }
       ],
@@ -293,29 +275,29 @@
       "absoluteMaxStack": 1,
       "whitelist": [
         {
-          "block": "minecraft:packed_ice_bricks"
+          "block": "minecraft:packed_ice"
         },
         {
-          "block": "minecraft:snow_bricks"
+          "block": "minecraft:snow_block"
         }
       ],
       "palette": [
         {
-          "block": "minecraft:packed_ice_brick_slab",
+          "block": "minecraft:polished_diorite_slab",
           "weight": 3,
           "data": {
             "type": "bottom"
           }
         },
         {
-          "block": "minecraft:snow_brick_slab",
+          "block": "minecraft:smooth_quartz_slab",
           "weight": 2,
           "data": {
             "type": "bottom"
           }
         },
         {
-          "block": "minecraft:packed_ice_brick_wall"
+          "block": "minecraft:diorite_wall"
         }
       ]
     },
@@ -343,18 +325,17 @@
           "block": "minecraft:calcite"
         },
         {
-          "block": "minecraft:packed_ice_bricks"
+          "block": "minecraft:packed_ice"
         },
         {
-          "block": "minecraft:snow_bricks"
+          "block": "minecraft:snow_block"
         }
       ],
       "palette": [
         {
-          "block": "minecraft:ice_crystal",
+          "block": "minecraft:small_amethyst_bud",
           "data": {
-            "facing": "up",
-            "waterlogged": false
+            "facing": "up"
           }
         }
       ]
@@ -384,18 +365,17 @@
           "block": "minecraft:calcite"
         },
         {
-          "block": "minecraft:packed_ice_bricks"
+          "block": "minecraft:packed_ice"
         },
         {
-          "block": "minecraft:snow_bricks"
+          "block": "minecraft:snow_block"
         }
       ],
       "palette": [
         {
-          "block": "minecraft:ice_crystal",
+          "block": "minecraft:small_amethyst_bud",
           "data": {
-            "facing": "down",
-            "waterlogged": false
+            "facing": "down"
           }
         }
       ]
@@ -421,7 +401,7 @@
         "zoom": 1,
         "palette": [
           {
-            "block": "minecraft:packed_ice_bricks",
+            "block": "minecraft:packed_ice",
             "weight": 5
           },
           {
@@ -438,11 +418,11 @@
         "zoom": 1,
         "palette": [
           {
-            "block": "minecraft:packed_ice_bricks",
+            "block": "minecraft:packed_ice",
             "weight": 4
           },
           {
-            "block": "minecraft:snow_bricks"
+            "block": "minecraft:snow_block"
           }
         ]
       },
@@ -454,7 +434,7 @@
         "zoom": 1,
         "palette": [
           {
-            "block": "minecraft:brittle_ice"
+            "block": "minecraft:ice"
           }
         ]
       },
@@ -462,5 +442,134 @@
       "crustCover": 0.6
     },
     "fluid": "water"
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/carving/ice-fragments"
+        ],
+        "chance": 0.85,
+        "density": 3,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/codex/frost-vaults/icicles"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "headroom": {
+          "min": 8
+        }
+      },
+      {
+        "place": [
+          "procedural/codex/frost-vaults/shattered-ice"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/codex/frost-vaults/hanging-ice-splinters"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "headroom": {
+          "min": 14
+        }
+      },
+      {
+        "place": [
+          "procedural/codex/frost-vaults/moss-fungi"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 12
+        }
+      }
+    ]
   }
 }

@@ -241,5 +241,6 @@
   ],
   "terrain3D": {
     "enabled": false
-  }
+  },
+  "rarity": 2
 }

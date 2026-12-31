@@ -35,13 +35,15 @@
   ],
   "generators": [
     {
-      "min": 7,
-      "max": 29,
-      "generator": "woodland"
+      "generator": "plain",
+      "min": 9,
+      "max": 14
     }
   ],
   "biomeStyle": {
-    "style": "SIMPLEX"
+    "style": "SIMPLEX",
+    "zoom": 3.5,
+    "exponent": 0.48
   },
   "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
@@ -75,219 +77,42 @@
     "snippet/biome-palette/stone/andesite-blend-6-18"
   ],
   "decorators": [
+    "snippet/decorator/grass/short-c0-6",
     {
-      "chance": 0.305,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.95
+      "chance": 0.09,
+      "variance": {
+        "style": "VASCULAR_IRIS"
       },
-      "patchFill": 0.45,
+      "zoom": 0.35,
       "palette": [
         {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 1,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 1,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 1,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 1,
-            "facing": "west"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 2,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 2,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 2,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 2,
-            "facing": "west"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 3,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 3,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 3,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 3,
-            "facing": "west"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 4,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 4,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 4,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:pink_petals",
-          "data": {
-            "flower_amount": 4,
-            "facing": "west"
-          }
+          "block": "minecraft:pink_petals"
         }
       ]
     },
     {
-      "chance": 0.37,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.0
-      },
-      "patchFill": 0.4,
+      "chance": 0.02,
+      "zoom": 0.2,
       "palette": [
         {
-          "block": "minecraft:short_grass",
-          "weight": 6
-        },
-        {
-          "block": "minecraft:fern",
-          "weight": 2
+          "block": "minecraft:tall_grass"
         }
       ]
     },
     {
-      "chance": 0.195,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.8
-      },
+      "chance": 0.06,
+      "zoom": 0.2,
       "palette": [
         {
-          "block": "minecraft:azalea"
-        },
-        {
-          "block": "minecraft:flowering_azalea",
-          "weight": 2
+          "block": "minecraft:allium"
         }
       ]
     },
-    {
-      "chance": 0.265,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.85
-      },
-      "patchFill": 0.2,
-      "palette": [
-        {
-          "block": "minecraft:stone_button",
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:stone_button",
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:stone_button",
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:stone_button",
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "west"
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.268,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.65
-      },
-      "patchFill": 0.35,
-      "palette": [
-        {
-          "block": "minecraft:moss_carpet"
-        }
-      ]
-    }
+    "snippet/decorator/shrubs/bush"
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "terrain3D": {
+    "enabled": false
+  },
   "structures": [
     {
       "placementId": "generated-hamlets",
@@ -297,7 +122,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sites",
@@ -311,7 +137,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -321,7 +148,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-ruins",
@@ -342,7 +170,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 16,
       "separation": 7,
-      "salt": 7311
+      "salt": 7311,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -352,7 +181,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-walled-towns",
@@ -362,7 +192,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 238,
       "separation": 102,
-      "salt": 7308
+      "salt": 7308,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-castles",
@@ -372,56 +203,159 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 191,
       "separation": 82,
-      "salt": 7309
+      "salt": 7309,
+      "spreadChance": 0.3333333333333333
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/weeping-cherry"
-        ],
-        "chance": 0.75,
-        "density": 2,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
+  "objects": [
+    {
+      "chance": 0.03,
+      "mode": "CENTER_STILT",
+      "rotation": {
+        "enabled": false
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "slopeCondition": {
+        "maximumSlope": 0.5
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:redstone_lamp"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:shroomlight"
+              }
+            ]
           }
         }
+      ],
+      "place": [
+        "trees/rose-crowns/em1",
+        "trees/rose-crowns/em4",
+        "trees/rose-crowns/em5",
+        "trees/rose-crowns/em6"
+      ]
+    },
+    {
+      "chance": 0.1,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/temperate/young-weeping-cherry"
-        ],
-        "chance": 0.3,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:stripped_birch_log"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_leaves"
+            },
+            {
+              "block": "minecraft:birch_leaves"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:jungle_leaves"
+              }
+            ]
           }
         }
+      ],
+      "place": [
+        "trees/rose-crowns/hoakgeneric3",
+        "trees/rose-crowns/hoakgeneric4",
+        "trees/rose-crowns/hoakgeneric5",
+        "trees/rose-crowns/hoakgeneric6",
+        "trees/rose-crowns/hoakgeneric7",
+        "trees/rose-crowns/hoakgeneric8",
+        "trees/rose-crowns/hoakgeneric9",
+        "trees/rose-crowns/hoakgeneric1",
+        "trees/rose-crowns/shoakgeneric3",
+        "trees/rose-crowns/shoakgeneric4",
+        "trees/rose-crowns/shoakgeneric5",
+        "trees/rose-crowns/shoakgeneric6",
+        "trees/rose-crowns/shoakgeneric7",
+        "trees/rose-crowns/shoakgeneric8",
+        "trees/rose-crowns/shoakgeneric9",
+        "trees/rose-crowns/shoakgeneric1",
+        "trees/rose-crowns/shoakgeneric2"
+      ]
+    },
+    "snippet/object-placer/clutter/camp-min-height-c0-008",
+    {
+      "chance": 0.07,
+      "mode": "MIN_HEIGHT",
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/rocks/woodland/split-boulder"
-        ],
-        "chance": 0.05
-      },
-      {
-        "place": [
-          "procedural/undergrowth/temperate/cloud-azalea"
-        ],
-        "chance": 0.1
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_leaves"
+            },
+            {
+              "block": "minecraft:birch_leaves"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:jungle_leaves"
+              }
+            ]
+          }
+        }
+      ],
+      "place": [
+        "trees/rose-crowns/genericsak1",
+        "trees/rose-crowns/genericsak2",
+        "trees/rose-crowns/genericsak3",
+        "trees/rose-crowns/genericsak4",
+        "trees/rose-crowns/genericsak5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
       }
-    ]
-  }
+    },
+    "snippet/object-placer/clutter/obelisk-c0-003",
+    "snippet/object-placer/clutter/literalgarbage-paint-c0-001"
+  ]
 }

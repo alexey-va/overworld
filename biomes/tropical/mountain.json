@@ -23,14 +23,14 @@
   ],
   "generators": [
     {
-      "min": 18,
-      "max": 40,
-      "generator": "jungle"
+      "min": 75,
+      "max": 150,
+      "generator": "mountain"
     },
     {
-      "generator": "ranges",
+      "generator": "terraces/stone-shelves",
       "min": 0,
-      "max": 260
+      "max": 72
     }
   ],
   "biomeStyle": {
@@ -135,7 +135,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

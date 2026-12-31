@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:squid",
+  "surface": "WATER",
+  "keepEntity": false,
+  "removable": true
+}

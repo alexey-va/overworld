@@ -317,12 +317,35 @@
     "recipes": [
       {
         "place": [
-          "procedural/fungi/carving/moss-fungi"
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-0",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-1",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-2",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-3",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-4",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-5",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-6",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-7",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-8",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-9",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-10",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-11",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-12",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-13",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-14",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-15",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-16",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-17",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-18",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-19",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-20",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-21",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-22",
+          "ruscrafting44/carving/lantern-grotto/lantern-mossy-rubble-23"
         ],
         "chance": 0.85,
-        "density": 2,
-        "mode": "ORGANIC_STILT",
+        "density": 3,
         "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
         "surfaceSupportBuffer": 0,
         "rotation": {
           "enabled": true,
@@ -333,67 +356,151 @@
             "interval": 30
           }
         },
-        "stiltSettings": {
-          "organicMaxScan": 5,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "headroom": {
-          "min": 12
-        }
-      },
-      {
-        "place": [
-          "procedural/fungi/carving/red-fungi"
-        ],
-        "chance": 0.6,
-        "density": 2,
-        "mode": "ORGANIC_STILT",
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        },
-        "stiltSettings": {
-          "organicMaxScan": 5,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "headroom": {
-          "min": 10
-        }
-      },
-      {
-        "place": [
-          "procedural/formations/carving/mossy-rubble"
-        ],
-        "chance": 0.4,
-        "density": 1,
-        "mode": "ORGANIC_STILT",
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
+        "translate": {
+          "y": -1
         },
         "stiltSettings": {
           "organicMaxScan": 3,
           "organicJitter": 0,
           "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-0",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-1",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-2",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-3",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-4",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-5",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-6",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-7",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-8",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-9",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-10",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-11",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-12",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-13",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-14",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-15",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-16",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-17",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-18",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-19",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-20",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-21",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-22",
+          "ruscrafting44/carving/lantern-grotto/lantern-moss-fungi-23"
+        ],
+        "chance": 0.85,
+        "density": 2,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
         },
-        "translate": {
-          "y": -1
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-0",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-1",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-2",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-3",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-4",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-5",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-6",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-7",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-8",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-9",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-10",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-11",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-12",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-13",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-14",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-15",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-16",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-17",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-18",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-19",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-20",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-21",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-22",
+          "ruscrafting44/carving/lantern-grotto/lantern-red-fungi-23"
+        ],
+        "chance": 0.6,
+        "density": 2,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-0",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-1",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-2",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-3",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-4",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-5",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-6",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-7",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-8",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-9",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-10",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-11",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-12",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-13",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-14",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-15",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-16",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-17",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-18",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-19",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-20",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-21",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-22",
+          "ruscrafting44/carving/lantern-grotto/lantern-calcite-growth-23"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
         }
       }
     ]

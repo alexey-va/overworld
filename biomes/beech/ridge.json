@@ -1,0 +1,80 @@
+{
+  "name": "Beech · High Canopy",
+  "color": "#9DB851",
+  "rarity": 1,
+  "derivative": "minecraft:birch_forest",
+  "vanillaDerivative": "minecraft:birch_forest",
+  "customDerivitives": [
+    {
+      "id": "rc_beech_ridge",
+      "grassColor": "#91B454",
+      "foliageColor": "#93C443",
+      "temperature": 0.66,
+      "humidity": 0.75,
+      "downfallType": "rain",
+      "skyColor": "#90BBF1",
+      "fogColor": "#D5E6EE",
+      "waterColor": "#5399AF",
+      "waterFogColor": "#244D5E"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "generators": [
+    {
+      "generator": "woodland",
+      "min": 14,
+      "max": 35
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.69
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ]
+}

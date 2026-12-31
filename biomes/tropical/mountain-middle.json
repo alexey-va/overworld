@@ -23,9 +23,14 @@
   ],
   "generators": [
     {
-      "generator": "alpine",
-      "max": 260,
-      "min": 17
+      "generator": "mountain",
+      "max": 190,
+      "min": 75
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 72
     }
   ],
   "biomeStyle": {

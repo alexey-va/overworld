@@ -1,0 +1,313 @@
+{
+  "name": "Canary Isles · Trade Wind Meadows",
+  "color": "#BA7E03",
+  "derivative": "minecraft:plains",
+  "vanillaDerivative": "minecraft:plains",
+  "rarity": 1,
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.49
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.85
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 16,
+      "maxHeight": 16,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:basalt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.07
+      },
+      "zoom": 0.67
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:basalt"
+      },
+      {
+        "block": "minecraft:blackstone"
+      },
+      {
+        "block": "minecraft:basalt"
+      },
+      {
+        "block": "minecraft:smooth_basalt"
+      },
+      {
+        "block": "minecraft:basalt"
+      },
+      {
+        "block": "minecraft:deepslate"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:basalt"
+      }
+    ],
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.81
+  },
+  "objects": [
+    {
+      "chance": 0.24,
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:spruce_wood"
+              }
+            ]
+          }
+        }
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/bonsai/med-1",
+        "trees/bonsai/med-2",
+        "trees/bonsai/med-3",
+        "trees/bonsai/med-4"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "density": 1,
+      "carvingSupport": "SURFACE_ONLY",
+      "mode": "CENTER_STILT",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 0.84
+      }
+    },
+    {
+      "chance": 0.29,
+      "density": 1,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "clutter/shrub1",
+        "clutter/shrub2",
+        "clutter/shrub3",
+        "clutter/shrub4",
+        "clutter/shrub5",
+        "clutter/shrub6"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      },
+      "slopeCondition": {
+        "maximumSlope": 0.75
+      },
+      "groundWhitelist": [
+        "minecraft:grass_block"
+      ],
+      "carvingSupport": "SURFACE_ONLY"
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.21,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.014,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        }
+      ]
+    }
+  ]
+}

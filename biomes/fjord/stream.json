@@ -1,0 +1,185 @@
+{
+  "name": "Fjord · Waterfall Lip",
+  "color": "#D79011",
+  "rarity": 1,
+  "derivative": "minecraft:stony_peaks",
+  "vanillaDerivative": "minecraft:stony_peaks",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 0
+          }
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.88
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.87
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.6
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 24,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.4
+      },
+      "zoom": 0.75
+    }
+  ]
+}

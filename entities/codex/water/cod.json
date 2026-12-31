@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:cod",
+  "surface": "WATER",
+  "keepEntity": false,
+  "removable": true
+}

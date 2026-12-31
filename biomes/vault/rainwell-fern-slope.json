@@ -1,0 +1,257 @@
+{
+  "name": "Rainwell Fern Floor",
+  "color": "#DA1001",
+  "rarity": 1,
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:stone"
+      }
+    ]
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/young-hemlock",
+          "procedural/trees/mountain/boulder-spruce"
+        ],
+        "chance": 0.83,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "clamp": {
+          "minimumHeight": 257,
+          "maximumHeight": 366
+        },
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block"
+        ],
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2.4
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.36,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "clamp": {
+          "minimumHeight": 260,
+          "maximumHeight": 374
+        },
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block"
+        ],
+        "slopeCondition": {
+          "minimumSlope": 0.25,
+          "maximumSlope": 2.9
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.62,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "clamp": {
+          "minimumHeight": 258,
+          "maximumHeight": 354
+        },
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block"
+        ],
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 3.1
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.33,
+      "absoluteMaxStack": 1,
+      "slopeCondition": {
+        "maximumSlope": 3.3
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:fern",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

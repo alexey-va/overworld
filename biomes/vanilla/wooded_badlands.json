@@ -193,7 +193,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-wells",
@@ -203,7 +204,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 64,
       "separation": 28,
-      "salt": 7323
+      "salt": 7323,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

@@ -1,0 +1,57 @@
+{
+  "name": "The Great Sand Sea",
+  "color": "#DA4001",
+  "rarity": 16,
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK",
+    "shoreBiomeWidth": 0,
+    "decorators": []
+  },
+  "landBiomes": [
+    "dunes/crest",
+    "dunes/sandstone-flats",
+    "dunes/apron"
+  ],
+  "caveBiomes": [
+    "carving/rocky-cavebiome",
+    "carving/deep",
+    "carving/drip",
+    "carving/naica",
+    "carving/chalk-gardens",
+    "carving/moss",
+    "carving/sulfur",
+    "carving/vault-ice"
+  ],
+  "shoreBiomes": [
+    "temperate/shore/beach",
+    "temperate/shore/oak-beach",
+    "ocean/shore/beach"
+  ],
+  "seaBiomeZoom": 6,
+  "seaBiomes": [
+    "ocean/deep",
+    "ocean/dark-depth-ocean",
+    "ocean/rich-oceans",
+    "temperate/sea/ocean",
+    "temperate/sea/ocean-deep",
+    "ocean/warm"
+  ],
+  "shoreBiomeZoom": 0.15,
+  "landBiomeZoom": 4.5,
+  "shoreHeightMin": 1,
+  "shoreHeightMax": 3.17,
+  "shoreHeightZoom": 1.14,
+  "loot": {
+    "mode": "FALLBACK",
+    "multiplier": 0.5,
+    "tables": [
+      "temperate/clutter",
+      "temperate/food"
+    ]
+  },
+  "caveBiomeZoom": 3.3,
+  "caves": [
+    "noise/shared/shallow/sealed-tunnels"
+  ]
+}

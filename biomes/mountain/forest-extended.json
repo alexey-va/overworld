@@ -23,9 +23,14 @@
   ],
   "generators": [
     {
-      "generator": "mountain",
-      "max": 220,
-      "min": 18
+      "generator": "mountain/alpine-spine",
+      "min": 81,
+      "max": 137
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 68
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite-gravel-cyan-terracotta",
@@ -107,7 +112,26 @@
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 812413,
+    "amplitude": 27,
+    "horizontalScale": 116,
+    "verticalScale": 236,
+    "densityStyle": {
+      "expression": "alpine-crest"
+    },
+    "crackDepth": 0,
+    "crackWidth": 2.25,
+    "crackScale": 448,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0,
+    "slopeFade": 0.42,
+    "fluidClearance": 36,
+    "fluidFade": 46
+  },
   "structures": [
     {
       "placementId": "generated-mines",
@@ -118,7 +142,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

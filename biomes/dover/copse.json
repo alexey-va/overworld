@@ -1,0 +1,174 @@
+{
+  "name": "Dover · Sheltered Birch",
+  "color": "#DEB908",
+  "rarity": 1,
+  "derivative": "minecraft:birch_forest",
+  "vanillaDerivative": "minecraft:birch_forest",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "zoom": 0.68
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "zoom": 0.68
+    },
+    {
+      "minHeight": 16,
+      "maxHeight": 16,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "zoom": 0.68
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.127,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 3.3,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 9,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:cornflower"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "trees/birch/smallgeneric11",
+        "trees/birch/antioch3",
+        "trees/birch/smallgeneric3",
+        "trees/birch/antioch4",
+        "trees/birch/smallgeneric11"
+      ],
+      "chance": 0.42,
+      "density": 1,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": 0,
+          "max": 270
+        }
+      },
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:podzol",
+        "minecraft:moss_block",
+        "minecraft:coarse_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.12
+      }
+    }
+  ]
+}

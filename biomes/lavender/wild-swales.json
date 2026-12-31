@@ -1,0 +1,127 @@
+{
+  "name": "Wild Lavender Swales",
+  "color": "#937BDE",
+  "rarity": 2,
+  "derivative": "minecraft:meadow",
+  "vanillaDerivative": "minecraft:meadow",
+  "customDerivitives": [
+    {
+      "id": "codex_wild_lavender",
+      "temperature": 0.5,
+      "humidity": 0.8,
+      "downfallType": "rain",
+      "skyColor": "#B1B8FA",
+      "fogColor": "#D9D9F9",
+      "waterColor": "#6B74CA",
+      "waterFogColor": "#453E84",
+      "grassColor": "#89B783",
+      "foliageColor": "#79AA83"
+    }
+  ],
+  "generators": [
+    {
+      "generator": "fields/poppies-hollows",
+      "min": 4,
+      "max": 16
+    },
+    {
+      "generator": "fields/sails-shoulder",
+      "min": 0,
+      "max": 3
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    {
+      "minHeight": 6,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.965,
+      "style": {
+        "style": "STATIC",
+        "seed": 600199,
+        "zoom": 1
+      },
+      "variance": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "palette": [
+        {
+          "block": "minecraft:allium",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:lilac",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      }
+    ]
+  },
+  "hydrologyPolicy": {
+    "streams": "ALLOW",
+    "ponds": "ALLOW",
+    "rainfall": 2.6,
+    "pondDensity": 0.76,
+    "wetness": {
+      "min": 0.53,
+      "max": 1
+    },
+    "fluid": "water"
+  },
+  "children": [
+    {
+      "biome": "temperate/meadows",
+      "weight": 5
+    },
+    {
+      "biome": "lavender/wild-swales",
+      "weight": 7
+    }
+  ],
+  "childStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4.7
+  },
+  "childShrinkFactor": 1
+}

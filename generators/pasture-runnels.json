@@ -1,0 +1,25 @@
+{
+  "seed": 723819,
+  "surfaceDetail": 0.5,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_9",
+    "horizontalScale": 40
+  },
+  "composite": [
+    {
+      "seed": 91918,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.63
+      }
+    },
+    {
+      "seed": 7240,
+      "opacity": 0.19,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.62
+      }
+    }
+  ]
+}

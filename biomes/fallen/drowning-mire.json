@@ -487,7 +487,8 @@
       "separation": 11,
       "salt": 7421,
       "allowWater": true,
-      "underwater": true
+      "underwater": true,
+      "spreadChance": 0.3333333333333333
     }
   ]
 }

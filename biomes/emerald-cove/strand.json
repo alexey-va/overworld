@@ -1,0 +1,118 @@
+{
+  "name": "Emerald Cove · Strand",
+  "color": "#E1D4A8",
+  "rarity": 1,
+  "derivative": "minecraft:beach",
+  "vanillaDerivative": "minecraft:beach",
+  "customDerivitives": [
+    {
+      "id": "rc_emerald_cove_strand",
+      "temperature": 0.93,
+      "humidity": 0.87,
+      "downfallType": "rain",
+      "skyColor": "#81BDED",
+      "fogColor": "#C6E4E6",
+      "waterColor": "#39C7BD",
+      "waterFogColor": "#116962",
+      "grassColor": "#69AE43",
+      "foliageColor": "#428D34"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 20,
+      "max": 21
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "palette": [
+        {
+          "block": "minecraft:sand"
+        }
+      ]
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 22,
+      "maxHeight": 22,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "palette": [
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/coconut-palm"
+        ],
+        "chance": 0.81,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "groundWhitelist": [
+          "minecraft:sand"
+        ],
+        "groundFilterFootprint": true,
+        "surfaceSupportDepth": 3,
+        "slopeCondition": {
+          "maximumSlope": 1.45
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
+}

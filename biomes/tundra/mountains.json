@@ -29,14 +29,14 @@
   ],
   "generators": [
     {
-      "min": 20,
-      "max": 42,
-      "generator": "steppe"
+      "min": 66,
+      "max": 89,
+      "generator": "mountain"
     },
     {
-      "generator": "ranges",
+      "generator": "terraces/stone-shelves",
       "min": 0,
-      "max": 230
+      "max": 76
     }
   ],
   "biomeStyle": {
@@ -126,8 +126,27 @@
     "minecraft:snowy_taiga",
     "minecraft:frozen_peaks"
   ],
-  "childShrinkFactor": 8,
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "childShrinkFactor": 5.5,
+  "terrain3D": {
+    "enabled": true,
+    "seed": 812413,
+    "amplitude": 30,
+    "horizontalScale": 116,
+    "verticalScale": 236,
+    "densityStyle": {
+      "expression": "alpine-crest"
+    },
+    "crackDepth": 0,
+    "crackWidth": 2.25,
+    "crackScale": 448,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0,
+    "slopeFade": 0.35,
+    "fluidClearance": 36,
+    "fluidFade": 46
+  },
   "structures": [
     {
       "placementId": "generated-mines",
@@ -138,7 +157,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

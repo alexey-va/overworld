@@ -172,28 +172,12 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {
     "recipes": [
-      {
-        "place": [
-          "procedural/trees/frozen/lodgepole-pine"
-        ],
-        "chance": 0.95,
-        "density": 3,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
       {
         "place": [
           "procedural/trees/frozen/leaning-lodgepole-pine"
@@ -239,5 +223,43 @@
         "chance": 0.008
       }
     ]
-  }
+  },
+  "objects": [
+    {
+      "place": [
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "procedural/trees/frozen/lodgepole-pine",
+        "trees/spruce/pine5",
+        "trees/spruce/pine6",
+        "trees/spruce/pine7",
+        "trees/spruce/pine8",
+        "trees/spruce/pine9"
+      ],
+      "chance": 0.95,
+      "density": 3,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM"
+    }
+  ]
 }

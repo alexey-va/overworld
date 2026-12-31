@@ -1,0 +1,65 @@
+{
+  "variables": [
+    {
+      "name": "basin",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 4.12,
+        "seed": 861783,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 1.16,
+          "multiplier": 29
+        }
+      }
+    },
+    {
+      "name": "bank",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.97,
+        "seed": 31854,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.35,
+          "multiplier": 6
+        }
+      }
+    },
+    {
+      "name": "rills",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.44,
+        "seed": 44117
+      }
+    },
+    {
+      "name": "islets",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.92,
+        "seed": 648183,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.36,
+          "multiplier": 4.8
+        }
+      }
+    },
+    {
+      "name": "spurs",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 1.42,
+        "seed": 396581,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.58,
+          "multiplier": 11
+        }
+      }
+    }
+  ],
+  "expression": "max(0,min(1,(19*max(0,((.82*(basin-.5)+.18*(bank-.5)+.046)+((.058*(bank-.5)+.045*(rills-.5)+.055*(islets-.5))*max(0,min(1,(.08-(.82*(basin-.5)+.18*(bank-.5)+.046))*11)))))+28*max(0,(.82*(basin-.5)+.18*(bank-.5)+.046))-min(9.7+3.4*(spurs-.5)+2.35*(bank-.5)+1.55*(rills-.5),55*max(0,-((.82*(basin-.5)+.18*(bank-.5)+.046)+((.058*(bank-.5)+.045*(rills-.5)+.055*(islets-.5))*max(0,min(1,(.08-(.82*(basin-.5)+.18*(bank-.5)+.046))*11)))))+20*max(0,-.045-((.82*(basin-.5)+.18*(bank-.5)+.046)+((.058*(bank-.5)+.045*(rills-.5)+.055*(islets-.5))*max(0,min(1,(.08-(.82*(basin-.5)+.18*(bank-.5)+.046))*11))))))+.79*(rills-.5)+((5.85+min(7.5,50*max(0,-(.82*(basin-.5)+.18*(bank-.5)+.046))))*max(0,min(1,(islets-.675)*7.65))*max(0,min(1,(.11-(.82*(basin-.5)+.18*(bank-.5)+.046))*8)))+132*max(0,.86*(basin-.5)+.14*(bank-.5)-.025)*(.64+.92*spurs+.22*(rills-.5))+14)/138))"
+}

@@ -442,7 +442,7 @@
           "multiplier": 5
         }
       },
-      "footprintThreshold": 0.48,
+      "footprintThreshold": 0.505,
       "pickerStyle": {
         "style": "SIMPLEX",
         "zoom": 3.5
@@ -545,7 +545,7 @@
           "multiplier": 4
         }
       },
-      "footprintThreshold": 0.48,
+      "footprintThreshold": 0.505,
       "pickerStyle": {
         "style": "SIMPLEX",
         "zoom": 3.8
@@ -666,7 +666,7 @@
           "multiplier": 5
         }
       },
-      "footprintThreshold": 0.54,
+      "footprintThreshold": 0.565,
       "pickerStyle": {
         "style": "SIMPLEX",
         "zoom": 4.5
@@ -768,7 +768,9 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 113,
       "separation": 48,
-      "salt": 7321
+      "salt": 7321,
+      "spreadChance": 0.3333333333333333
     }
-  ]
+  ],
+  "floatingIslandRarity": 5
 }

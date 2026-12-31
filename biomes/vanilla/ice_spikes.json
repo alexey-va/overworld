@@ -98,5 +98,6 @@
     },
     "snippet/decorator/ice/ice-crystal-surface-c0-002"
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
+  "childShrinkFactor": 1.1
 }

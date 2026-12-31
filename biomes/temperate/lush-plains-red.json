@@ -69,87 +69,48 @@
       ]
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/flame-tree"
-        ],
-        "chance": 0.04,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/woodland/bare-rock"
-        ],
-        "chance": 0.05
-      },
-      {
-        "place": [
-          "procedural/undergrowth/temperate/pumpkin-patch"
-        ],
-        "chance": 0.006,
-        "mode": "PAINT",
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
-      }
-    ]
-  },
   "decorators": [
     {
-      "chance": 0.31,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.0
-      },
-      "patchFill": 0.35,
+      "chance": 0.51,
       "palette": [
         {
-          "block": "minecraft:poppy",
-          "weight": 4
+          "block": "minecraft:rose_bush",
+          "weight": 6
         },
         {
-          "block": "minecraft:red_tulip",
-          "weight": 2
+          "block": "minecraft:poppy",
+          "weight": 8
         }
-      ]
-    },
-    "snippet/decorator/grass/short-grass-mix-scatter-c0-4",
-    {
-      "chance": 0.2,
+      ],
       "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 610005
+      },
+      "variance": {
         "style": "SIMPLEX",
-        "zoom": 0.95
+        "zoom": 0.48,
+        "seed": 610027
+      }
+    },
+    {
+      "chance": 0.13,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 610044
       },
       "palette": [
         {
-          "block": "minecraft:rose_bush"
-        }
-      ]
-    },
-    {
-      "chance": 0.196,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.8
-      },
-      "patchFill": 0.25,
-      "palette": [
-        {
-          "block": "minecraft:red_shrub"
+          "block": "minecraft:short_grass"
         }
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "objects": [
+    "snippet/object-placer/clutter/camp-paint-c0-009",
+    "snippet/object-placer/clutter/obelisk-genericpeak-statue-c0-004",
+    "snippet/object-placer/clutter/pumpkins-melons-paint-c0-004"
+  ]
 }

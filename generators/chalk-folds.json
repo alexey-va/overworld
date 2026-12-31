@@ -1,0 +1,16 @@
+{
+  "surfaceDetail": 0.51,
+  "seed": 62441,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_9",
+    "horizontalScale": 34
+  },
+  "composite": [
+    {
+      "seed": 8194,
+      "style": {
+        "expression": "chalk-folds"
+      }
+    }
+  ]
+}

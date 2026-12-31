@@ -1,0 +1,170 @@
+{
+  "name": "Flooded Taiga · Drowned Forest",
+  "color": "#447581",
+  "rarity": 1,
+  "derivative": "minecraft:old_growth_spruce_taiga",
+  "vanillaDerivative": "minecraft:taiga",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.91
+      },
+      "palette": [
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
+      "zoom": 0.75,
+      "slopeCondition": {
+        "maximumSlope": 2.5
+      }
+    },
+    {
+      "minHeight": 5,
+      "maxHeight": 9,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 4.4
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 19,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.1
+      },
+      "zoom": 1.62
+    }
+  ],
+  "decorators": [],
+  "customDerivitives": [
+    {
+      "id": "tundra_taiga",
+      "temperature": 0.3,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#90B2D2",
+      "fogColor": "#B6CDDC",
+      "waterColor": "#548291",
+      "waterFogColor": "#1F3F49",
+      "grassColor": "#88A05D",
+      "foliageColor": "#64864E"
+    }
+  ],
+  "entitySpawners": [
+    "codex/water/salmon"
+  ]
+}

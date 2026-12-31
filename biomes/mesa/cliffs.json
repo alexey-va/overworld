@@ -43,9 +43,19 @@
   ],
   "generators": [
     {
-      "min": 16,
-      "max": 150,
-      "generator": "ledges"
+      "min": 9,
+      "max": 30,
+      "generator": "mountain"
+    },
+    {
+      "min": 41,
+      "max": 110,
+      "generator": "plain-cliffs"
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 65
     }
   ],
   "wall": {

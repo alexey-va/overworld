@@ -20,14 +20,14 @@
   ],
   "generators": [
     {
-      "min": 18,
-      "max": 40,
-      "generator": "jungle"
+      "generator": "smooth-dunes",
+      "min": 30,
+      "max": 49
     },
     {
-      "generator": "old-hills",
+      "generator": "plain-cliffs",
       "min": 0,
-      "max": 60
+      "max": 6
     }
   ],
   "wall": "snippet/biome-palette/wall/jungle-wood-leaves",
@@ -158,7 +158,7 @@
   "terrain3D": {
     "enabled": true,
     "seed": 30113,
-    "amplitude": 32,
+    "amplitude": 17,
     "horizontalScale": 128,
     "verticalScale": 44,
     "densityStyle": {
@@ -184,112 +184,157 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/tropical/cecropia"
-        ],
-        "chance": 0.95,
-        "density": 2,
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/trees/tropical/walking-palm"
-        ],
-        "chance": 0.55,
-        "density": 2,
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/rocks/jungle/split-boulder"
-        ],
-        "chance": 0.08,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/jungle/jungle-stones"
-        ],
-        "chance": 0.1,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/jungle/karst-tower"
-        ],
-        "chance": 0.02,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/undergrowth/tropical/taro"
-        ],
-        "chance": 0.25,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/undergrowth/tropical/melon-patch"
-        ],
-        "chance": 0.01,
-        "density": 1,
-        "mode": "PAINT",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
+  "objects": [
+    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
+    {
+      "chance": 0.56,
+      "density": 2,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
         },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
+        "enabled": true
+      },
+      "place": [
+        "trees/jungle/cocogeneric2",
+        "trees/jungle/cocogeneric3",
+        "trees/jungle/cocogeneric4",
+        "trees/jungle/cocogeneric5",
+        "trees/jungle/spire1",
+        "trees/jungle/spire2",
+        "trees/jungle/spire3",
+        "trees/jungle/spire4",
+        "trees/jungle/spire5",
+        "trees/jungle/spire6",
+        "trees/jungle/spire7"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.32,
+      "density": 2,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/jungle/cocogeneric2",
+        "trees/jungle/cocogeneric3",
+        "trees/jungle/cocogeneric4",
+        "trees/jungle/cocogeneric5",
+        "trees/jungle/lgeneric6",
+        "trees/jungle/lgeneric7",
+        "trees/jungle/lgeneric8",
+        "trees/jungle/lgeneric9",
+        "trees/jungle/lgeneric1",
+        "trees/jungle/lgeneric2",
+        "trees/jungle/lgeneric3"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.4,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "clutter/boulder1",
+        "clutter/boulder2",
+        "clutter/boulder4",
+        "clutter/boulder5",
+        "clutter/boulder6",
+        "clutter/boulder7",
+        "clutter/boulder8"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.035,
+      "mode": "PAINT",
+      "density": 3,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/jungle/largegeneric1",
+        "trees/jungle/largegeneric2",
+        "trees/jungle/largegeneric3",
+        "trees/jungle/largegeneric4",
+        "trees/jungle/largegeneric5"
+      ],
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:vine"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "mode": "PAINT",
+      "place": [
+        "clutter/melons1",
+        "clutter/melons2",
+        "clutter/melons3",
+        "clutter/melons4",
+        "clutter/melons5",
+        "clutter/melons6"
+      ],
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
         }
       }
-    ]
-  }
+    }
+  ]
 }

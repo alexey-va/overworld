@@ -1,0 +1,60 @@
+{
+  "name": "Coastal Groves",
+  "color": "#D9E5E3",
+  "rarity": 4,
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK",
+    "shoreBiomeWidth": 0,
+    "decorators": []
+  },
+  "landBiomes": [
+    "temperate/birch-forest",
+    "temperate/oak-forest-flat",
+    "temperate/flower-forest-extended",
+    "temperate/calmplains",
+    "temperate/meadows",
+    "temperate/combo-forest",
+    "temperate/cherry-blossom-forest",
+    "temperate/lush-plains"
+  ],
+  "caveBiomes": [
+    "carving/rocky-cavebiome",
+    "carving/deep",
+    "carving/naica",
+    "carving/drip",
+    "carving/chalk-gardens",
+    "carving/waitomo",
+    "carving/moss",
+    "carving/sulfur",
+    "carving/vault-titans",
+    "carving/vault-salt"
+  ],
+  "shoreBiomes": [],
+  "seaBiomeZoom": 6,
+  "seaBiomes": [
+    "ocean/deep",
+    "ocean/dark-depth-ocean",
+    "ocean/rich-oceans",
+    "temperate/sea/ocean",
+    "temperate/sea/ocean-deep",
+    "ocean/warm"
+  ],
+  "shoreBiomeZoom": 0.15,
+  "landBiomeZoom": 0.93,
+  "shoreHeightMin": 1,
+  "shoreHeightMax": 5.2,
+  "shoreHeightZoom": 1.14,
+  "loot": {
+    "mode": "FALLBACK",
+    "multiplier": 0.5,
+    "tables": [
+      "temperate/clutter",
+      "temperate/food"
+    ]
+  },
+  "caveBiomeZoom": 3.3,
+  "caves": [
+    "noise/shared/shallow/sealed-tunnels"
+  ]
+}

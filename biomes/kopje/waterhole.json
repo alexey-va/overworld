@@ -1,0 +1,75 @@
+{
+  "name": "Kopje · Waterhole",
+  "color": "#527F80",
+  "rarity": 1,
+  "derivative": "minecraft:river",
+  "vanillaDerivative": "minecraft:river",
+  "customDerivitives": [
+    {
+      "id": "rc_kopje_waterhole",
+      "temperature": 1.45,
+      "humidity": 0.24,
+      "downfallType": "none",
+      "skyColor": "#92BCE1",
+      "fogColor": "#E2D6B2",
+      "waterColor": "#527F80",
+      "waterFogColor": "#294D48",
+      "grassColor": "#B5B254",
+      "foliageColor": "#97953B"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "generators": [
+    {
+      "generator": "prairie",
+      "min": 7,
+      "max": 16
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.68
+      },
+      "palette": [
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:mud"
+        }
+      ]
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 14,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.68
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ]
+}

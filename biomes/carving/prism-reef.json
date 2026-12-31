@@ -1,0 +1,272 @@
+{
+  "name": "Prism Reef",
+  "rarity": 1,
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "caveMinDepthBelowSurface": 16,
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1.67,
+      "fracture": {
+        "style": "IRIS",
+        "zoom": 0.6,
+        "multiplier": 25
+      }
+    },
+    "zoom": 5.3,
+    "palette": [
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:cyan_terracotta",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:cyan_concrete",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:blackstone",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:deepslate",
+        "weight": 3
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.67,
+        "fracture": {
+          "style": "IRIS",
+          "zoom": 0.6,
+          "multiplier": 25
+        }
+      },
+      "zoom": 4.5,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:cyan_terracotta",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 4
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.67,
+        "fracture": {
+          "style": "IRIS",
+          "zoom": 0.6,
+          "multiplier": 25
+        }
+      },
+      "zoom": 5,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:cyan_terracotta",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:cyan_concrete",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "rocks/prism-reef/rose-crown",
+        "rocks/prism-reef/violet-swept",
+        "rocks/prism-reef/gold-swept"
+      ],
+      "chance": 0.92,
+      "density": 2,
+      "carvingSupport": "CARVING_ONLY",
+      "caveAnchorMode": "FLOOR",
+      "mode": "ORGANIC_STILT",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "stiltSettings": {
+        "organicMaxScan": 3,
+        "organicJitter": 0,
+        "organicScratch": 0
+      },
+      "bottom": true,
+      "translate": {
+        "y": -1
+      }
+    },
+    {
+      "place": [
+        "rocks/prism-reef/rose-fan",
+        "rocks/prism-reef/gold-fan",
+        "rocks/prism-reef/violet-fan"
+      ],
+      "chance": 0.78,
+      "density": 1,
+      "carvingSupport": "CARVING_ONLY",
+      "caveAnchorMode": "FLOOR",
+      "mode": "ORGANIC_STILT",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "stiltSettings": {
+        "organicMaxScan": 3,
+        "organicJitter": 0,
+        "organicScratch": 0
+      },
+      "bottom": true,
+      "translate": {
+        "y": -1
+      }
+    },
+    {
+      "place": [
+        "rocks/prism-reef/rose-spray",
+        "rocks/prism-reef/gold-spray",
+        "rocks/prism-reef/violet-spray"
+      ],
+      "chance": 0.68,
+      "density": 2,
+      "carvingSupport": "CARVING_ONLY",
+      "caveAnchorMode": "FLOOR",
+      "mode": "ORGANIC_STILT",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "stiltSettings": {
+        "organicMaxScan": 3,
+        "organicJitter": 0,
+        "organicScratch": 0
+      },
+      "bottom": true,
+      "translate": {
+        "y": -1
+      }
+    },
+    {
+      "place": [
+        "rocks/prism-reef/rose-bud",
+        "rocks/prism-reef/gold-bud",
+        "rocks/prism-reef/violet-bud"
+      ],
+      "chance": 0.65,
+      "density": 1,
+      "carvingSupport": "CARVING_ONLY",
+      "caveAnchorMode": "CEILING",
+      "mode": "CEILING_HANG",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "stiltSettings": {
+        "organicMaxScan": 3,
+        "organicJitter": 0,
+        "organicScratch": 0
+      }
+    }
+  ],
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.045,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "weight": 1,
+          "data": {
+            "down": true
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.085,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "weight": 1,
+          "data": {
+            "up": true
+          }
+        }
+      ]
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/prism-reef"
+  ]
+}

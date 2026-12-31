@@ -1,0 +1,164 @@
+{
+  "name": "Багряная поляна у воды",
+  "color": "#B3342A",
+  "rarity": 7,
+  "derivative": "minecraft:plains",
+  "vanillaDerivative": "minecraft:plains",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 92,
+      "max": 178
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 80
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "decorators": [
+    {
+      "chance": 0.332,
+      "patchFill": 0.96,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.2
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.57,
+        "seed": 622068
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.41,
+        "seed": 622069
+      },
+      "palette": [
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:red_tulip"
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:orange_tulip"
+        }
+      ],
+      "headroom": {
+        "min": 256
+      }
+    },
+    {
+      "chance": 0.36,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.022,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    }
+  ],
+  "wall": "snippet/biome-palette/wall/stone-andesite",
+  "effects": [
+    {
+      "interval": 250,
+      "chance": 5,
+      "particleEffect": "TOTEM_OF_UNDYING",
+      "particleOffset": 2,
+      "particleAltY": 0.2,
+      "particleCount": 5
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_karst_red_grass",
+      "grassColor": "#95B66F",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#bf2811",
+      "waterColor": "#518FBC",
+      "waterFogColor": "#214C6B",
+      "fogColor": "#BAD5EC",
+      "skyColor": "#82B4E2"
+    }
+  ]
+}

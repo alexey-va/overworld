@@ -1,0 +1,241 @@
+{
+  "name": "Mount Fuji",
+  "color": "#626574",
+  "rarity": 1,
+  "derivative": "minecraft:stony_peaks",
+  "vanillaDerivative": "minecraft:stony_peaks",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.36
+      },
+      "zoom": 0.44
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:basalt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX"
+      },
+      "zoom": 0.65
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 12,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX"
+      },
+      "zoom": 0.65
+    }
+  ],
+  "objects": [
+    "snippet/object-placer/landmarks/scree",
+    "snippet/object-placer/clutter/boulder-paint-c0-4"
+  ],
+  "decorators": [
+    "snippet/decorator/pebbles/stone-c0-009"
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:stone"
+      }
+    ],
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.8
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins",
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.19,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "clamp": {
+          "minimumHeight": 292,
+          "maximumHeight": 427
+        },
+        "groundWhitelist": [
+          "minecraft:stone",
+          "minecraft:andesite",
+          "minecraft:tuff",
+          "minecraft:gravel",
+          "minecraft:basalt"
+        ],
+        "slopeCondition": {
+          "minimumSlope": 0.38,
+          "maximumSlope": 3.3
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/creeping-pine"
+        ],
+        "chance": 0.57,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "clamp": {
+          "minimumHeight": 268,
+          "maximumHeight": 350
+        },
+        "groundWhitelist": [
+          "minecraft:stone",
+          "minecraft:andesite",
+          "minecraft:tuff",
+          "minecraft:gravel",
+          "minecraft:basalt"
+        ],
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2.7
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/bristlecone-pine"
+        ],
+        "chance": 0.34,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "clamp": {
+          "minimumHeight": 264,
+          "maximumHeight": 335
+        },
+        "groundWhitelist": [
+          "minecraft:stone",
+          "minecraft:andesite",
+          "minecraft:tuff",
+          "minecraft:gravel",
+          "minecraft:basalt"
+        ],
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2.15
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
+}

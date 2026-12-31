@@ -1,0 +1,21 @@
+{
+  "functions": [
+    {
+      "name": "waterrole",
+      "engineStreamValue": "WATER_ROLE"
+    },
+    {
+      "name": "waterhead",
+      "engineStreamValue": "WATER_HEAD"
+    },
+    {
+      "name": "riverbed",
+      "engineStreamValue": "HEIGHT"
+    },
+    {
+      "name": "surfacetop",
+      "engineStreamValue": "HEIGHT_OR_FLUID"
+    }
+  ],
+  "expression": "if(abs((x+y)%32)<0.5,if(abs(waterrole(x+8,y+8)-1)<0.5,if(abs(waterrole(x+3,y+3)-1)<0.5,if(abs(waterrole(x+13,y+13)-1)<0.5,if(abs(waterrole(x+5,y+11)-1)<0.5,if(abs(waterrole(x+11,y+5)-1)<0.5,if(abs(waterrole(x-1,y+17)-1)>0.5,if(abs(waterrole(x+17,y-1)-1)>0.5,if(abs(waterhead(x+3,y+3)-waterhead(x+8,y+8))<1.5,if(abs(waterhead(x+13,y+13)-waterhead(x+8,y+8))<1.5,if(abs(riverbed(x-1,y+17)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(riverbed(x+17,y-1)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(surfacetop(x-1,y+17)-riverbed(x-1,y+17))<0.7,if(abs(surfacetop(x+17,y-1)-riverbed(x+17,y-1))<0.7,if(if(abs(waterrole(x+8,y+1)-1)<0.5,if(abs(waterrole(x+8,y+15)-1)<0.5,if(abs(waterrole(x+4,y+8)-1)<0.5,if(abs(waterrole(x+12,y+8)-1)<0.5,if(abs(waterrole(x-5,y+8)-1)>0.5,if(abs(waterrole(x+21,y+8)-1)>0.5,if(abs(waterhead(x+8,y+1)-waterhead(x+8,y+8))<1.5,if(abs(waterhead(x+8,y+15)-waterhead(x+8,y+8))<1.5,if(abs(riverbed(x-5,y+8)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(riverbed(x+21,y+8)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(surfacetop(x-5,y+8)-riverbed(x-5,y+8))<0.7,if(abs(surfacetop(x+21,y+8)-riverbed(x+21,y+8))<0.7,1,0),0),0),0),0),0),0),0),0),0),0),0)<0.5,if(if(abs(waterrole(x+15,y+8)-1)<0.5,if(abs(waterrole(x+1,y+8)-1)<0.5,if(abs(waterrole(x+8,y+4)-1)<0.5,if(abs(waterrole(x+8,y+12)-1)<0.5,if(abs(waterrole(x+8,y-5)-1)>0.5,if(abs(waterrole(x+8,y+21)-1)>0.5,if(abs(waterhead(x+15,y+8)-waterhead(x+8,y+8))<1.5,if(abs(waterhead(x+1,y+8)-waterhead(x+8,y+8))<1.5,if(abs(riverbed(x+8,y-5)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(riverbed(x+8,y+21)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(surfacetop(x+8,y-5)-riverbed(x+8,y-5))<0.7,if(abs(surfacetop(x+8,y+21)-riverbed(x+8,y+21))<0.7,1,0),0),0),0),0),0),0),0),0),0),0),0)<0.5,if(if(abs(waterrole(x+13,y+3)-1)<0.5,if(abs(waterrole(x+3,y+13)-1)<0.5,if(abs(waterrole(x+5,y+5)-1)<0.5,if(abs(waterrole(x+11,y+11)-1)<0.5,if(abs(waterrole(x-1,y-1)-1)>0.5,if(abs(waterrole(x+17,y+17)-1)>0.5,if(abs(waterhead(x+13,y+3)-waterhead(x+8,y+8))<1.5,if(abs(waterhead(x+3,y+13)-waterhead(x+8,y+8))<1.5,if(abs(riverbed(x-1,y-1)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(riverbed(x+17,y+17)-waterhead(x+8,y+8)-2.5)<3.3,if(abs(surfacetop(x-1,y-1)-riverbed(x-1,y-1))<0.7,if(abs(surfacetop(x+17,y+17)-riverbed(x+17,y+17))<0.7,1,0),0),0),0),0),0),0),0),0),0),0),0)<0.5,1,0),0),0),0),0),0),0),0),0),0),0),0),0),0),0),0),0)"
+}

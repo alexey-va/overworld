@@ -36,9 +36,19 @@
   ],
   "generators": [
     {
-      "min": 16,
+      "min": 50,
+      "max": 70,
+      "generator": "highplains"
+    },
+    {
+      "min": 95,
       "max": 190,
-      "generator": "mesa"
+      "generator": "highplains"
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 65
     }
   ],
   "biomeStyle": {
@@ -219,7 +229,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-outposts",
@@ -229,7 +240,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 151,
       "separation": 65,
-      "salt": 7331
+      "salt": 7331,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-pyramids",
@@ -239,7 +251,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 78,
       "separation": 34,
-      "salt": 7332
+      "salt": 7332,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-wells",
@@ -249,7 +262,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 64,
       "separation": 28,
-      "salt": 7323
+      "salt": 7323,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

@@ -3,16 +3,16 @@
     "enabled": true,
     "verticalRange": {
       "min": 6,
-      "max": 700
+      "max": 636
     },
     "baseDensityStyle": {
       "style": "SIMPLEX",
+      "zoom": 1.2024,
       "fracture": {
         "style": "IRIS",
         "zoom": 0.6,
         "multiplier": 25
-      },
-      "zoom": 1.2024
+      }
     },
     "detailDensityStyle": {
       "style": "FRACTAL_BILLOW_SIMPLEX",
@@ -26,24 +26,24 @@
     "detailWeight": 0.1,
     "warpStrength": 0.22,
     "densityThreshold": {
-      "min": -0.13,
-      "max": -0.04,
+      "min": -0.065,
+      "max": -0.02,
       "style": {
         "style": "SIMPLEX",
         "zoom": 0.74
       }
     },
-    "thresholdBias": 0.289,
+    "thresholdBias": 0.105,
     "sampleStep": 2,
-    "surfaceClearance": 5,
+    "surfaceClearance": 12,
     "allowSurfaceBreak": true,
     "surfaceBreakStyle": {
       "style": "SIMPLEX",
       "zoom": 0.84
     },
-    "surfaceBreakNoiseThreshold": 0.61,
-    "surfaceBreakDepth": 18,
-    "surfaceBreakThresholdBoost": 0.1,
+    "surfaceBreakNoiseThreshold": 0.65,
+    "surfaceBreakDepth": 6,
+    "surfaceBreakThresholdBoost": 0.02,
     "objectMinDepthBelowSurface": 12,
     "defaultObjectAnchor": "FLOOR",
     "defaultObjectPlaceMode": "ORGANIC_STILT",
@@ -63,7 +63,7 @@
         "threshold": 0.02,
         "verticalRange": {
           "min": 24,
-          "max": 660
+          "max": 596
         },
         "invert": false
       },
@@ -76,12 +76,26 @@
         "threshold": 0.08,
         "verticalRange": {
           "min": 8,
-          "max": 280
+          "max": 216
         },
         "invert": true
+      },
+      {
+        "style": {
+          "expression": "cave-crossings"
+        },
+        "weight": 1.12,
+        "threshold": 0,
+        "verticalRange": {
+          "min": 22,
+          "max": 192
+        },
+        "invert": false
       }
     ],
     "verticalEdgeFade": 24,
-    "verticalEdgeFadeStrength": 0.16
+    "verticalEdgeFadeStrength": 0.08,
+    "minCarveCells": 24,
+    "recoveryThresholdBoost": 0.035
   }
 }

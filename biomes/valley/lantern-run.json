@@ -1,0 +1,122 @@
+{
+  "name": "Valley River",
+  "color": "#417E99",
+  "rarity": 1,
+  "derivative": "minecraft:river",
+  "vanillaDerivative": "minecraft:river",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 0
+          }
+        }
+      ],
+      "zoom": 0.48
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "seed": 621747,
+        "zoom": 0.21
+      },
+      "palette": [
+        {
+          "block": "minecraft:seagrass"
+        },
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 0
+          },
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "seed": 621746,
+        "zoom": 0.27
+      },
+      "palette": [
+        {
+          "block": "minecraft:gravel",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:clay",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:packed_mud",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:gravel"
+        }
+      ]
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 12,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX"
+      },
+      "zoom": 0.65
+    }
+  ]
+}

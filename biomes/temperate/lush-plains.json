@@ -20,8 +20,7 @@
   ],
   "children": [
     "temperate/lush-plains-yellow",
-    "temperate/lush-plains-red",
-    "temperate/overflowed"
+    "temperate/lush-plains-red"
   ],
   "generators": [
     {
@@ -74,50 +73,9 @@
       ]
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/horse-chestnut"
-        ],
-        "chance": 0.03,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/meadow/boulder-nest"
-        ],
-        "chance": 0.03
-      },
-      {
-        "place": [
-          "procedural/undergrowth/tropical/melon-patch"
-        ],
-        "chance": 0.005,
-        "mode": "PAINT",
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
-      }
-    ]
-  },
   "decorators": [
     {
-      "chance": 0.361,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.05
-      },
-      "patchFill": 0.35,
+      "chance": 0.51,
       "palette": [
         {
           "block": "minecraft:orange_tulip"
@@ -126,49 +84,74 @@
           "block": "minecraft:white_tulip"
         },
         {
-          "block": "minecraft:azure_bluet"
+          "block": "minecraft:dandelion"
+        },
+        {
+          "block": "minecraft:poppy"
         },
         {
           "block": "minecraft:blue_orchid"
         },
         {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:red_tulip"
+        },
+        {
           "block": "minecraft:allium"
         },
         {
-          "block": "minecraft:cornflower"
+          "block": "minecraft:pink_tulip"
         },
         {
           "block": "minecraft:oxeye_daisy"
         },
         {
-          "block": "minecraft:pink_tulip"
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:rose_bush"
+        },
+        {
+          "block": "minecraft:lilac"
         }
-      ]
+      ],
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 610005
+      },
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 0.48,
+        "seed": 610027
+      }
     },
     {
-      "chance": 0.49,
+      "chance": 0.13,
       "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.2
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 610044
       },
-      "patchFill": 0.45,
       "palette": [
         {
-          "block": "minecraft:short_grass",
-          "weight": 12
-        },
-        {
-          "block": "minecraft:fern"
-        },
-        {
-          "block": "minecraft:tall_grass"
+          "block": "minecraft:short_grass"
         }
       ]
-    },
-    "snippet/decorator/shrubs/bush-patches-c0-071"
+    }
   ],
   "childStyle": {
     "style": "CELLULAR",
     "zoom": 20
-  }
+  },
+  "objects": [
+    "snippet/object-placer/clutter/camp-paint-c0-009",
+    "snippet/object-placer/clutter/obelisk-genericpeak-statue-c0-004",
+    "snippet/object-placer/clutter/pumpkins-melons-paint-c0-004"
+  ]
 }

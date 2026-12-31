@@ -1,0 +1,13 @@
+{
+  "variables": [
+    {
+      "name": "bed",
+      "engineStreamValue": "HEIGHT"
+    },
+    {
+      "name": "head",
+      "engineStreamValue": "WATER_HEAD"
+    }
+  ],
+  "expression": "if(head-bed<.5,0,1)"
+}

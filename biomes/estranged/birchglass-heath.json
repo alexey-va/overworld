@@ -20,14 +20,14 @@
   ],
   "generators": [
     {
-      "generator": "moor",
-      "max": 38,
-      "min": 9
+      "generator": "smooth-dunes",
+      "min": 10,
+      "max": 24
     },
     {
       "generator": "rare-hills",
-      "max": 36,
-      "min": 0
+      "min": 0,
+      "max": 5
     }
   ],
   "wall": {
@@ -240,5 +240,301 @@
     },
     "snippet/decorator/plants/leaf-litter"
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30103,
+    "amplitude": 9,
+    "horizontalScale": 160,
+    "verticalScale": 40,
+    "densityStyle": {
+      "style": "SIMPLEX"
+    },
+    "crackDepth": 0,
+    "crackWidth": 2,
+    "crackScale": 416,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.28,
+    "slopeFade": 0.4,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
+  "floatingChildBiomes": [
+    {
+      "biome": "azure/glade",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.175,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.334,
+          "multiplier": 6
+        }
+      },
+      "footprintThreshold": 0.625,
+      "pickerStyle": {
+        "style": "SIMPLEX",
+        "zoom": 4.0
+      },
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 3.3
+      },
+      "minHeightAboveSurface": 146,
+      "maxHeightAboveSurface": 176,
+      "topShapeMode": "NOISE",
+      "maxTopHeight": 7,
+      "topShapeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.91
+      },
+      "topShapeAmp": 0.87,
+      "edgeTaperWidth": 13,
+      "edgeTaperExponent": 1.05,
+      "edgeTaperVariationStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.22
+      },
+      "edgeTaperVariationAmplitude": 2,
+      "bottomStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.31
+      },
+      "bottomDepthMin": 10,
+      "bottomDepthMax": 31,
+      "bottomExponent": 1.32,
+      "maxThickness": 40,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 7,
+          "maxHeight": 7,
+          "style": {
+            "style": "SIMPLEX",
+            "zoom": 0.27
+          },
+          "zoom": 2,
+          "palette": [
+            {
+              "block": "minecraft:diorite"
+            },
+            {
+              "block": "minecraft:calcite"
+            },
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:diorite"
+            },
+            {
+              "block": "minecraft:andesite"
+            }
+          ]
+        },
+        {
+          "minHeight": 20,
+          "maxHeight": 20,
+          "style": {
+            "style": "SIMPLEX",
+            "zoom": 0.49
+          },
+          "zoom": 2,
+          "palette": [
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:andesite"
+            },
+            {
+              "block": "minecraft:stone"
+            }
+          ]
+        }
+      ],
+      "inheritDecorators": true,
+      "inheritObjects": false,
+      "topObjectMode": "REPLACE",
+      "objectShrinkFactor": 1,
+      "topObjectOverrides": [
+        {
+          "place": [
+            "woods/azure/breeze",
+            "woods/azure/sail"
+          ],
+          "density": 1,
+          "chance": 0.74,
+          "mode": "CENTER_HEIGHT",
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          }
+        },
+        {
+          "place": [
+            "woods/azure/rill"
+          ],
+          "density": 1,
+          "chance": 0.58,
+          "mode": "CENTER_HEIGHT",
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          }
+        }
+      ]
+    },
+    {
+      "biome": "violet/grove",
+      "rarity": 1,
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.29,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.334,
+          "multiplier": 6
+        }
+      },
+      "footprintThreshold": 0.59,
+      "pickerStyle": {
+        "style": "SIMPLEX",
+        "zoom": 4.0
+      },
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 3.3
+      },
+      "minHeightAboveSurface": 166,
+      "maxHeightAboveSurface": 191,
+      "topShapeMode": "NOISE",
+      "maxTopHeight": 9,
+      "topShapeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.91
+      },
+      "topShapeAmp": 0.87,
+      "edgeTaperWidth": 13,
+      "edgeTaperExponent": 1.05,
+      "edgeTaperVariationStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.22
+      },
+      "edgeTaperVariationAmplitude": 2,
+      "bottomStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.31
+      },
+      "bottomDepthMin": 12,
+      "bottomDepthMax": 37,
+      "bottomExponent": 1.32,
+      "maxThickness": 48,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 7,
+          "maxHeight": 7,
+          "style": {
+            "style": "SIMPLEX",
+            "zoom": 0.27
+          },
+          "zoom": 2,
+          "palette": [
+            {
+              "block": "minecraft:andesite"
+            },
+            {
+              "block": "minecraft:tuff"
+            },
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:tuff"
+            },
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:light_gray_terracotta"
+            }
+          ]
+        },
+        {
+          "minHeight": 20,
+          "maxHeight": 20,
+          "style": {
+            "style": "SIMPLEX",
+            "zoom": 0.49
+          },
+          "zoom": 2,
+          "palette": [
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:andesite"
+            },
+            {
+              "block": "minecraft:stone"
+            }
+          ]
+        }
+      ],
+      "inheritDecorators": true,
+      "inheritObjects": false,
+      "topObjectMode": "REPLACE",
+      "objectShrinkFactor": 1,
+      "topObjectOverrides": [
+        {
+          "place": [
+            "woods/violet/bell"
+          ],
+          "density": 2,
+          "chance": 0.77,
+          "mode": "CENTER_HEIGHT",
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          }
+        },
+        {
+          "place": [
+            "woods/violet/veil"
+          ],
+          "density": 1,
+          "chance": 0.5,
+          "mode": "CENTER_HEIGHT",
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "floatingIslandRarity": 5
 }

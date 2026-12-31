@@ -1,0 +1,84 @@
+{
+  "name": "Atlantic · Sound",
+  "color": "#3A7994",
+  "rarity": 1,
+  "derivative": "minecraft:ocean",
+  "vanillaDerivative": "minecraft:ocean",
+  "customDerivitives": [
+    {
+      "id": "rc_atlantic_sound",
+      "temperature": 0.61,
+      "humidity": 0.72,
+      "downfallType": "rain",
+      "skyColor": "#91B9DA",
+      "fogColor": "#C6D7DF",
+      "waterColor": "#3A7994",
+      "waterFogColor": "#1D4659",
+      "grassColor": "#91B65D",
+      "foliageColor": "#6D984D"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 20,
+      "max": 21
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "palette": [
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ]
+    },
+    {
+      "minHeight": 24,
+      "maxHeight": 24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "palette": [
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    }
+  ],
+  "entitySpawners": [
+    "codex/water/cod"
+  ]
+}

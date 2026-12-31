@@ -1,0 +1,178 @@
+{
+  "name": "Grass Ledges",
+  "color": "#81AC5B",
+  "rarity": 1,
+  "derivative": "minecraft:old_growth_pine_taiga",
+  "vanillaDerivative": "minecraft:meadow",
+  "generators": [
+    {
+      "generator": "high-pastures",
+      "min": 4,
+      "max": 137
+    },
+    {
+      "generator": "pasture-runnels",
+      "min": 1,
+      "max": 24
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63,
+      "slopeCondition": {
+        "maximumSlope": 3.15
+      }
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63,
+      "slopeCondition": {
+        "maximumSlope": 1.8
+      }
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63
+    }
+  ],
+  "objects": [
+    "snippet/object-placer/trees/oak-hoak-shoak-c0-07",
+    "snippet/object-placer/landmarks/shrub-patch",
+    "snippet/object-placer/clutter/boulder-c0-06"
+  ],
+  "decorators": [
+    {
+      "chance": 0.5,
+      "zoom": 0.2,
+      "palette": [
+        {
+          "chance": 7,
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    "snippet/decorator/flowers/meadow-rubble-mix-c0-025",
+    {
+      "chance": 0.02,
+      "zoom": 0.2,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        },
+        {
+          "chance": 3,
+          "block": "minecraft:red_mushroom"
+        },
+        {
+          "chance": 3,
+          "block": "minecraft:poppy"
+        }
+      ]
+    },
+    "snippet/decorator/shrubs/bush",
+    "snippet/decorator/flowers/wildflowers",
+    "snippet/decorator/grass/moss-fern-c0-1"
+  ]
+}

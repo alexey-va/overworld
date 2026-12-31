@@ -17,7 +17,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 22,
       "separation": 9,
-      "salt": 7411
+      "salt": 7411,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "name": "Pale Pines",

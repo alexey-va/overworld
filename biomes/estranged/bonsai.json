@@ -1,7 +1,7 @@
 {
   "name": "Bonsai Hollow",
   "color": "#7FB04A",
-  "rarity": 3,
+  "rarity": 6,
   "derivative": "minecraft:forest",
   "vanillaDerivative": "minecraft:forest",
   "customDerivitives": [

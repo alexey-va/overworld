@@ -1,0 +1,87 @@
+{
+  "name": "Dolomites",
+  "color": "#B3AC94",
+  "rarity": 2,
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK",
+    "shoreBiomeWidth": 0,
+    "decorators": []
+  },
+  "landBiomes": [
+    "dolomites/cushions",
+    "dolomites/edelweiss",
+    "dolomites/fir-grove",
+    "dolomites/footpath",
+    "dolomites/garden",
+    "dolomites/gentians",
+    "dolomites/meadow",
+    "dolomites/pasture",
+    "dolomites/reedbed",
+    "dolomites/rubble",
+    "dolomites/saplings",
+    "dolomites/saxifrage",
+    "dolomites/shelf",
+    "dolomites/shingle",
+    "dolomites/strata-01",
+    "dolomites/strata-02",
+    "dolomites/strata-03",
+    "dolomites/strata-04",
+    "dolomites/strata-05",
+    "dolomites/strata-06",
+    "dolomites/strata-07",
+    "dolomites/strata-08",
+    "dolomites/strata-09",
+    "dolomites/strata-10",
+    "dolomites/strata-11",
+    "dolomites/strata-12",
+    "dolomites/talus",
+    "dolomites/tarn-1",
+    "dolomites/tarn-2",
+    "dolomites/tarn-3",
+    "dolomites/tarn-5",
+    "dolomites/timberline"
+  ],
+  "caveBiomes": [
+    "carving/rocky-cavebiome",
+    "carving/deep",
+    "carving/drip",
+    "carving/naica",
+    "carving/chalk-gardens",
+    "carving/moss",
+    "carving/sulfur",
+    "carving/vault-titans",
+    "carving/vault-ice"
+  ],
+  "shoreBiomes": [
+    "temperate/shore/beach",
+    "temperate/shore/oak-beach",
+    "ocean/shore/beach"
+  ],
+  "seaBiomeZoom": 6,
+  "seaBiomes": [
+    "ocean/deep",
+    "ocean/dark-depth-ocean",
+    "ocean/rich-oceans",
+    "temperate/sea/ocean",
+    "temperate/sea/ocean-deep",
+    "ocean/warm"
+  ],
+  "shoreBiomeZoom": 0.15,
+  "landBiomeZoom": 3.5,
+  "shoreHeightMin": 1,
+  "shoreHeightMax": 5.2,
+  "shoreHeightZoom": 1.14,
+  "loot": {
+    "mode": "FALLBACK",
+    "multiplier": 0.5,
+    "tables": [
+      "temperate/clutter",
+      "temperate/food"
+    ]
+  },
+  "caveBiomeZoom": 3.3,
+  "caves": [
+    "noise/shared/shallow/sealed-tunnels"
+  ]
+}

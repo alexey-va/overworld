@@ -1,0 +1,227 @@
+{
+  "name": "Lantern Bank",
+  "color": "#F8B4C0",
+  "rarity": 1,
+  "derivative": "minecraft:meadow",
+  "vanillaDerivative": "minecraft:meadow",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    {
+      "minHeight": 6,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.04,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:cornflower"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        }
+      ]
+    },
+    {
+      "chance": 0.005,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/flowers/wildflowers",
+    "snippet/decorator/shrubs/bush",
+    "snippet/decorator/grass/short-c0-6",
+    "snippet/decorator/grass/moss-fern-c0-1"
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "chance": 1,
+      "mode": "CENTER_STILT",
+      "rotation": {
+        "enabled": false
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:redstone_lamp"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:shroomlight"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:jungle_leaves"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:cherry_leaves"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:acacia_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:cherry_wood"
+              }
+            ]
+          }
+        }
+      ],
+      "place": [
+        "trees/lantern-sakura/em5",
+        "trees/lantern-sakura/em1",
+        "trees/lantern-sakura/em1",
+        "trees/lantern-sakura/em4",
+        "trees/lantern-sakura/em6"
+      ],
+      "density": 1,
+      "groundWhitelist": [
+        "minecraft:grass_block"
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/young-weeping-cherry",
+          "procedural/trees/temperate/young-cloud-cherry"
+        ],
+        "chance": 0.24,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "groundWhitelist": [
+          "minecraft:grass_block"
+        ],
+        "slopeCondition": {
+          "maximumSlope": 1.15
+        },
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
+}

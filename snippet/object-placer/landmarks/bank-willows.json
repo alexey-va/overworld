@@ -1,0 +1,25 @@
+{
+  "place": [
+    "trees/willow/t7",
+    "trees/willow/t8"
+  ],
+  "chance": 0.28,
+  "rotation": {
+    "enabled": true,
+    "yAxis": {
+      "enabled": true,
+      "interval": 90,
+      "min": 0,
+      "max": 360
+    }
+  },
+  "density": 1,
+  "mode": "CENTER_STILT",
+  "carvingSupport": "SURFACE_ONLY",
+  "translate": {
+    "y": -1
+  },
+  "slopeCondition": {
+    "maximumSlope": 1.08
+  }
+}

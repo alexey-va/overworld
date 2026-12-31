@@ -1,0 +1,172 @@
+{
+  "name": "Flower Banks",
+  "color": "#10C133",
+  "rarity": 7,
+  "derivative": "minecraft:plains",
+  "vanillaDerivative": "minecraft:plains",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 92,
+      "max": 178
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 80
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "decorators": [
+    {
+      "chance": 0.331,
+      "patchFill": 0.96,
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.2
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.53,
+        "seed": 622064
+      },
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.41,
+        "seed": 622065
+      },
+      "palette": [
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 2,
+            "facing": "north"
+          }
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:allium"
+        }
+      ],
+      "headroom": {
+        "min": 256
+      }
+    },
+    {
+      "chance": 0.36,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.022,
+      "absoluteMaxStack": 1,
+      "headroom": {
+        "min": 256
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.65
+      },
+      "palette": [
+        {
+          "block": "minecraft:bush"
+        }
+      ]
+    }
+  ],
+  "wall": "snippet/biome-palette/wall/stone-andesite",
+  "effects": [
+    {
+      "interval": 250,
+      "chance": 5,
+      "particleEffect": "TOTEM_OF_UNDYING",
+      "particleOffset": 2,
+      "particleAltY": 0.2,
+      "particleCount": 5
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "temperate_fancyplains",
+      "temperature": 0.8,
+      "humidity": 0.4,
+      "downfallType": "rain",
+      "skyColor": "#8DBFDF",
+      "fogColor": "#C0DBE3",
+      "waterColor": "#4A99A8",
+      "waterFogColor": "#194B54",
+      "grassColor": "#87B965",
+      "foliageColor": "#6AA45A"
+    }
+  ]
+}

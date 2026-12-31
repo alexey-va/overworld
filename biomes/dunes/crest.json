@@ -1,0 +1,208 @@
+{
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "name": "Grand Dunes · Slipfaces",
+  "color": "#DA4001",
+  "rarity": 1,
+  "derivative": "minecraft:desert",
+  "vanillaDerivative": "minecraft:desert",
+  "generators": [
+    {
+      "generator": "wind-sea",
+      "min": -12,
+      "max": 117
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "thermal-sinter",
+        "seed": 592761
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:sand"
+        }
+      ]
+    },
+    {
+      "minHeight": 5,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:sand"
+        }
+      ]
+    },
+    {
+      "minHeight": 10,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        }
+      ]
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "objects": [
+    {
+      "chance": 0.93,
+      "density": 3,
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:player_wall_head"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:air"
+              }
+            ]
+          }
+        }
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/jungle/palm1",
+        "trees/jungle/palm2",
+        "trees/jungle/palm3",
+        "trees/jungle/palm4",
+        "trees/jungle/palm6",
+        "trees/jungle/palm7"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 2.6
+      }
+    }
+  ],
+  "decorators": [
+    {
+      "partOf": "SHORE_LINE",
+      "chance": 0.24,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:sugar_cane"
+        }
+      ]
+    },
+    {
+      "chance": 0.43,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "palette": [
+        {
+          "block": "minecraft:dandelion"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
+        }
+      ],
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "name": "Wild Violet Grove",
+  "color": "#9957C1",
+  "rarity": 2,
+  "derivative": "minecraft:windswept_hills",
+  "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "customDerivitives": [
+    {
+      "grassColor": "#ca80e9",
+      "foliageColor": "#9f19d7",
+      "id": "tunmagvioletforest",
+      "waterColor": "#5C3BEF",
+      "waterFogColor": "#7A768F",
+      "fogColor": "#bf66e5",
+      "skyColor": "#bf66e5"
+    }
+  ],
+  "generators": [
+    {
+      "generator": "fields/peacock-hollows",
+      "min": 9,
+      "max": 30
+    },
+    {
+      "generator": "fields/poppies-hollows",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.56
+      },
+      "zoom": 1.8
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.35
+      },
+      "zoom": 1.8
+    },
+    {
+      "minHeight": 16,
+      "maxHeight": 16,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:light_gray_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.8
+      },
+      "zoom": 1.8
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:light_gray_terracotta"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "chance": 0.92,
+      "density": 2,
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "place": [
+        "woods/violet/cascade",
+        "woods/violet/cascade",
+        "woods/violet/bell",
+        "woods/violet/bell"
+      ],
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:rooted_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 2.04
+      },
+      "stiltSettings": {
+        "yMax": 2,
+        "overStilt": 1,
+        "yRand": 0,
+        "exclude": [
+          "minecraft:oak_leaves",
+          "minecraft:dark_oak_leaves",
+          "minecraft:cherry_leaves",
+          "minecraft:pale_oak_leaves",
+          "minecraft:pale_hanging_moss",
+          "minecraft:firefly_bush",
+          "minecraft:fern",
+          "minecraft:short_grass",
+          "minecraft:allium",
+          "minecraft:pink_tulip",
+          "minecraft:blue_orchid",
+          "minecraft:lily_of_the_valley",
+          "minecraft:cornflower"
+        ]
+      }
+    },
+    {
+      "chance": 0.58,
+      "density": 1,
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "place": [
+        "woods/violet/bell"
+      ],
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:rooted_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 2.27
+      },
+      "stiltSettings": {
+        "yMax": 2,
+        "overStilt": 1,
+        "yRand": 0,
+        "exclude": [
+          "minecraft:oak_leaves",
+          "minecraft:dark_oak_leaves",
+          "minecraft:cherry_leaves",
+          "minecraft:pale_oak_leaves",
+          "minecraft:pale_hanging_moss",
+          "minecraft:firefly_bush",
+          "minecraft:fern",
+          "minecraft:short_grass",
+          "minecraft:allium",
+          "minecraft:pink_tulip",
+          "minecraft:blue_orchid",
+          "minecraft:lily_of_the_valley",
+          "minecraft:cornflower"
+        ]
+      }
+    },
+    {
+      "chance": 0.62,
+      "density": 1,
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "place": [
+        "woods/violet/veil"
+      ],
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:rooted_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 1.49
+      },
+      "stiltSettings": {
+        "yMax": 2,
+        "overStilt": 1,
+        "yRand": 0,
+        "exclude": [
+          "minecraft:oak_leaves",
+          "minecraft:dark_oak_leaves",
+          "minecraft:cherry_leaves",
+          "minecraft:pale_oak_leaves",
+          "minecraft:pale_hanging_moss",
+          "minecraft:firefly_bush",
+          "minecraft:fern",
+          "minecraft:short_grass",
+          "minecraft:allium",
+          "minecraft:pink_tulip",
+          "minecraft:blue_orchid",
+          "minecraft:lily_of_the_valley",
+          "minecraft:cornflower"
+        ]
+      }
+    },
+    {
+      "chance": 0.205,
+      "density": 1,
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "place": [
+        "woods/violet/bower"
+      ],
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:rooted_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 0.49
+      },
+      "stiltSettings": {
+        "yMax": 2,
+        "overStilt": 1,
+        "yRand": 0,
+        "exclude": [
+          "minecraft:oak_leaves",
+          "minecraft:dark_oak_leaves",
+          "minecraft:cherry_leaves",
+          "minecraft:pale_oak_leaves",
+          "minecraft:pale_hanging_moss",
+          "minecraft:firefly_bush",
+          "minecraft:fern",
+          "minecraft:short_grass",
+          "minecraft:allium",
+          "minecraft:pink_tulip",
+          "minecraft:blue_orchid",
+          "minecraft:lily_of_the_valley",
+          "minecraft:cornflower"
+        ]
+      }
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.071,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:lilac"
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        }
+      ]
+    },
+    {
+      "chance": 0.018,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "variance": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter",
+    {
+      "chance": 0.185,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "variance": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "ALLOW",
+    "ponds": "ALLOW",
+    "rainfall": 3.83,
+    "pondDensity": 1.06,
+    "wetness": {
+      "min": 0.72,
+      "max": 1
+    },
+    "fluid": "water"
+  },
+  "children": [
+    "violet/wild-glade",
+    "violet/wild-copse"
+  ],
+  "childStyle": {
+    "style": "CELLULAR_IRIS",
+    "zoom": 1.3311
+  },
+  "childShrinkFactor": 1.18
+}

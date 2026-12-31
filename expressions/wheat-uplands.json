@@ -1,0 +1,17 @@
+{
+  "functions": [
+    {
+      "name": "grade",
+      "engineStreamValue": "SLOPE"
+    },
+    {
+      "name": "scatter",
+      "styleValue": {
+        "style": "STATIC",
+        "seed": 754318,
+        "zoom": 1
+      }
+    }
+  ],
+  "expression": "if(grade(x,y)>1.7,scatter(x,y),1)"
+}

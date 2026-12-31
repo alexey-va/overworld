@@ -1,0 +1,111 @@
+{
+  "noise": {
+    "enabled": true,
+    "verticalRange": {
+      "min": 6,
+      "max": 636
+    },
+    "baseDensityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 1.2024,
+      "fracture": {
+        "style": "IRIS",
+        "zoom": 0.6,
+        "multiplier": 25
+      }
+    },
+    "detailDensityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 0.54
+    },
+    "warpStyle": {
+      "style": "FRACTAL_WATER",
+      "zoom": 0.5
+    },
+    "baseWeight": 0.9,
+    "detailWeight": 0.11,
+    "warpStrength": 0.24,
+    "densityThreshold": {
+      "min": -0.046666666667,
+      "max": -0.02,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.74
+      }
+    },
+    "thresholdBias": 0.083333333333,
+    "sampleStep": 2,
+    "surfaceClearance": 16,
+    "allowSurfaceBreak": false,
+    "surfaceBreakStyle": {
+      "style": "SIMPLEX",
+      "zoom": 0.88
+    },
+    "surfaceBreakNoiseThreshold": 0.6,
+    "surfaceBreakDepth": 16,
+    "surfaceBreakThresholdBoost": 0.066666666667,
+    "objectMinDepthBelowSurface": 16,
+    "defaultObjectAnchor": "FLOOR",
+    "defaultObjectPlaceMode": "ORGANIC_STILT",
+    "anchorScanStep": 1,
+    "anchorSearchAttempts": 10,
+    "allowFluid": false,
+    "fluidMinDepthBelowSurface": 20,
+    "fluidRequiresFloor": true,
+    "allowLava": false,
+    "modules": [
+      {
+        "style": {
+          "style": "SIMPLEX_VASCULAR",
+          "zoom": 1.08
+        },
+        "weight": 0.08,
+        "threshold": 0.03,
+        "verticalRange": {
+          "min": 24,
+          "max": 596
+        },
+        "invert": false
+      },
+      {
+        "style": {
+          "style": "SIMPLEX",
+          "zoom": 0.24
+        },
+        "weight": 0.04,
+        "threshold": 0.08,
+        "verticalRange": {
+          "min": 6,
+          "max": 176
+        },
+        "invert": true
+      },
+      {
+        "style": {
+          "expression": "cave-passages"
+        },
+        "weight": 1.13,
+        "threshold": 0,
+        "verticalRange": {
+          "min": 22,
+          "max": 231
+        },
+        "invert": false
+      },
+      {
+        "style": {
+          "expression": "cave-crossings"
+        },
+        "weight": 1.13,
+        "threshold": 0,
+        "verticalRange": {
+          "min": 22,
+          "max": 192
+        },
+        "invert": false
+      }
+    ],
+    "verticalEdgeFade": 24,
+    "verticalEdgeFadeStrength": 0.12
+  }
+}

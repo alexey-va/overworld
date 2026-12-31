@@ -1,0 +1,333 @@
+{
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "caveMinDepthBelowSurface": 16,
+  "name": "Зелёный свод",
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1
+    },
+    "zoom": 0.53,
+    "palette": [
+      {
+        "block": "minecraft:andesite",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 7
+      },
+      {
+        "block": "minecraft:moss_block",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:stone",
+        "weight": 7
+      },
+      {
+        "block": "minecraft:mossy_cobblestone",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.25,
+      "palette": [
+        {
+          "block": "minecraft:moss_block",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 12
+        },
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 4
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.34,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 6
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-0",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-1",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-2",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-3",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-4",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-5",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-6",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-7",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-8",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-9",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-10",
+          "procedural/ruscrafting44/carving/native-grotto/basin-oaks-11"
+        ],
+        "chance": 0.89,
+        "density": 2,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-0",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-1",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-2",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-3",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-4",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-5",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-6",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-7",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-8",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-9",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-10",
+          "procedural/ruscrafting44/carving/native-grotto/bank-birches-11"
+        ],
+        "chance": 0.62,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/ruscrafting44/carving/native-grotto/thicket-0",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-1",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-2",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-3",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-4",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-5",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-6",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-7",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-8",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-9",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-10",
+          "procedural/ruscrafting44/carving/native-grotto/thicket-11"
+        ],
+        "chance": 0.44,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.087,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 13
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.061,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 12
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.069,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 3,
+      "stackMax": 15,
+      "absoluteMaxStack": 15,
+      "palette": [
+        {
+          "block": "minecraft:cave_vines_plant",
+          "weight": 1,
+          "data": {
+            "berries": false
+          }
+        }
+      ],
+      "heightVariance": {
+        "style": "STATIC"
+      },
+      "topPalette": [
+        {
+          "block": "minecraft:cave_vines",
+          "weight": 1,
+          "data": {
+            "berries": true
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.006,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:spore_blossom",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "partOf": "NONE",
+      "chance": 0.224,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 13
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:azure_bluet",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:blue_orchid",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:flowering_azalea",
+          "weight": 1
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:moss_block"
+      }
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/native-grotto"
+  ]
+}

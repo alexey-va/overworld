@@ -1,0 +1,226 @@
+{
+  "name": "Cirque · Limestone Scree",
+  "color": "#B3A598",
+  "rarity": 1,
+  "derivative": "minecraft:windswept_gravelly_hills",
+  "vanillaDerivative": "minecraft:windswept_gravelly_hills",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.84
+      },
+      "zoom": 0.75,
+      "slopeCondition": {
+        "maximumSlope": 1.2
+      }
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 6,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.77
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.06
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.1
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 24,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.77
+      },
+      "zoom": 1.12
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_cirque_scree",
+      "temperature": 0.43,
+      "humidity": 0.57,
+      "downfallType": "rain",
+      "skyColor": "#89AFEB",
+      "fogColor": "#FFE0AE",
+      "waterColor": "#58DFCF",
+      "waterFogColor": "#2D9B99",
+      "grassColor": "#C79742",
+      "foliageColor": "#EDB639"
+    }
+  ]
+}

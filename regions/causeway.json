@@ -1,0 +1,56 @@
+{
+  "name": "Giant’s Causeway",
+  "color": "#536477",
+  "rarity": 6,
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK",
+    "shoreBiomeWidth": 0,
+    "decorators": []
+  },
+  "landBiomes": [
+    "causeway/pillars"
+  ],
+  "caveBiomes": [
+    "carving/rocky-cavebiome",
+    "carving/deep",
+    "carving/waitomo",
+    "carving/drip",
+    "carving/chalk-gardens",
+    "carving/vault-sea",
+    "carving/moss",
+    "carving/sulfur",
+    "carving/prism-reef",
+    "carving/vault-organ"
+  ],
+  "shoreBiomes": [
+    "causeway/weathered"
+  ],
+  "seaBiomeZoom": 6,
+  "seaBiomes": [
+    "ocean/deep",
+    "ocean/dark-depth-ocean",
+    "ocean/rich-oceans",
+    "temperate/sea/ocean",
+    "temperate/sea/ocean-deep",
+    "ocean/warm"
+  ],
+  "shoreBiomeZoom": 0.15,
+  "landBiomeZoom": 3.5,
+  "shoreHeightMin": 1,
+  "shoreHeightMax": 3,
+  "shoreHeightZoom": 1.14,
+  "loot": {
+    "mode": "FALLBACK",
+    "multiplier": 0.5,
+    "tables": [
+      "temperate/clutter",
+      "temperate/food"
+    ]
+  },
+  "caveBiomeZoom": 3.3,
+  "caves": [
+    "noise/shared/shallow/sealed-tunnels"
+  ],
+  "edgeInset": 336
+}

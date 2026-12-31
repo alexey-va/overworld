@@ -9,7 +9,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -21,7 +22,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sites",
@@ -35,7 +37,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -47,7 +50,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "name": "Oak Forest",
@@ -71,14 +75,14 @@
   ],
   "generators": [
     {
-      "generator": "woodland",
-      "max": 29,
-      "min": 7
+      "generator": "smooth-dunes",
+      "min": 29,
+      "max": 48
     },
     {
-      "generator": "old-hills",
-      "max": 90,
-      "min": 0
+      "generator": "rare-hills",
+      "min": 0,
+      "max": 8
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite-cobble-mossy",
@@ -106,83 +110,6 @@
       ]
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/forest-oak"
-        ],
-        "chance": 0.62,
-        "density": 2,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/trees/temperate/old-oak"
-        ],
-        "chance": 0.35,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/trees/temperate/stag-headed-oak"
-        ],
-        "chance": 0.2,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/woodland/outcrop"
-        ],
-        "chance": 0.06
-      },
-      {
-        "place": [
-          "procedural/rocks/woodland/split-boulder"
-        ],
-        "chance": 0.03
-      },
-      {
-        "place": [
-          "procedural/undergrowth/temperate/bramble-thicket"
-        ],
-        "chance": 0.2
-      },
-      {
-        "place": [
-          "procedural/undergrowth/temperate/windthrown-oak"
-        ],
-        "chance": 0.04
-      }
-    ]
-  },
   "decorators": [
     "snippet/decorator/grass/short-grass-mix-scatter-c0-45",
     "snippet/decorator/plants/leaf-litter-cells-c0-4",
@@ -190,5 +117,69 @@
     "snippet/decorator/mushrooms/red-mushroom-scatter-c0-006",
     "snippet/decorator/shrubs/bush"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30107,
+    "amplitude": 14,
+    "horizontalScale": 280,
+    "verticalScale": 36,
+    "densityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 1.67
+    },
+    "crackDepth": 0,
+    "crackWidth": 2.25,
+    "crackScale": 448,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.2,
+    "slopeFade": 0.35,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
+  "objects": [
+    {
+      "place": [
+        "trees/oak/hoakgeneric1",
+        "trees/oak/hoakgeneric2",
+        "trees/oak/hoakgeneric3",
+        "trees/oak/hoakgeneric4",
+        "trees/oak/hoakgeneric5",
+        "trees/oak/shoakgeneric1",
+        "trees/oak/shoakgeneric2",
+        "trees/oak/shoakgeneric3",
+        "trees/oak/shoakgeneric4",
+        "trees/oak/shoakgeneric4",
+        "trees/oak/generic1",
+        "trees/oak/generic2",
+        "trees/oak/generic3",
+        "trees/oak/generic4",
+        "trees/oak/generic5",
+        "trees/oak/generic6",
+        "clutter/sbush1",
+        "clutter/sbush2",
+        "clutter/sbush3"
+      ],
+      "chance": 0.72,
+      "density": 2,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": 0,
+          "max": 360
+        }
+      },
+      "translate": {
+        "x": 0,
+        "y": -3,
+        "z": 0
+      }
+    },
+    "snippet/object-placer/clutter/boulder-c0-01",
+    "snippet/object-placer/trees/mixed-smoakog-paint-c0-001",
+    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
+  ]
 }

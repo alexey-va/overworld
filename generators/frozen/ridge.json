@@ -1,0 +1,66 @@
+{
+  "surfaceDetail": 0,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_12",
+    "horizontalScale": 52
+  },
+  "seed": 7246662,
+  "composite": [
+    {
+      "seed": 6808262,
+      "style": {
+        "style": "FRACTAL_SMOKE",
+        "zoom": 1.05
+      }
+    },
+    {
+      "seed": 6807362,
+      "style": {
+        "style": "FRACTAL_SMOKE",
+        "zoom": 0.95
+      }
+    },
+    {
+      "seed": 6810062,
+      "style": {
+        "style": "FRACTAL_SMOKE",
+        "zoom": 1.1
+      }
+    },
+    {
+      "seed": 6809162,
+      "style": {
+        "style": "FRACTAL_SMOKE",
+        "zoom": 0.9
+      }
+    },
+    {
+      "seed": 6810962,
+      "style": {
+        "style": "FRACTAL_SMOKE",
+        "zoom": 1.15
+      }
+    },
+    {
+      "seed": 6806462,
+      "style": {
+        "style": "FRACTAL_SMOKE",
+        "zoom": 1
+      }
+    },
+    {
+      "style": {
+        "style": "FRACTAL_SMOKE",
+        "zoom": 1
+      },
+      "seed": 7196467
+    },
+    {
+      "style": {
+        "style": "CLOVER",
+        "zoom": 1
+      },
+      "seed": 7246664
+    }
+  ]
+}

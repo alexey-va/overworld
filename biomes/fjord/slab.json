@@ -1,0 +1,141 @@
+{
+  "name": "Fjord · Glacial Slabs",
+  "color": "#D7900C",
+  "rarity": 1,
+  "derivative": "minecraft:stony_peaks",
+  "vanillaDerivative": "minecraft:stony_peaks",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 7,
+      "palette": [
+        {
+          "block": "minecraft:andesite",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.48
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 6,
+      "maxHeight": 11,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.75
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 30,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.06
+      },
+      "zoom": 1.12
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "name": "Mist Willow Glade",
+  "color": "#49604F",
+  "rarity": 3,
+  "derivative": "minecraft:swamp",
+  "vanillaDerivative": "minecraft:swamp",
+  "customDerivitives": [
+    {
+      "id": "mist_storm_fen",
+      "skyColor": "#293E3B",
+      "fogColor": "#3E7377",
+      "waterColor": "#091C20",
+      "waterFogColor": "#061819",
+      "grassColor": "#395442",
+      "foliageColor": "#2D493E"
+    }
+  ],
+  "generators": [
+    {
+      "generator": "plain",
+      "min": 3,
+      "max": 6
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:andesite"
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.53
+      },
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:mud"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "decorators": [
+    {
+      "partOf": "SEA_SURFACE",
+      "chance": 0.025,
+      "zoom": 1.6,
+      "palette": [
+        {
+          "block": "minecraft:lily_pad"
+        }
+      ]
+    },
+    {
+      "chance": 0.007,
+      "zoom": 0.75,
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    },
+    "snippet/decorator/shrubs/sweet-berry-c0-01",
+    {
+      "chance": 0.008,
+      "zoom": 0.3,
+      "palette": [
+        {
+          "block": "minecraft:blue_orchid"
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        }
+      ]
+    },
+    {
+      "chance": 0.027,
+      "zoom": 0.3,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        },
+        {
+          "block": "minecraft:large_fern"
+        },
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.007,
+      "zoom": 0.3,
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ]
+    },
+    {
+      "chance": 0.143,
+      "zoom": 0.3,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.003,
+      "zoom": 0.46,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_roots"
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "chance": 0.26,
+      "density": 1,
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "place": [
+        "woods/mist/willow",
+        "woods/mist/sweep"
+      ],
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:mud",
+        "minecraft:podzol",
+        "minecraft:rooted_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 0.94
+      },
+      "stiltSettings": {
+        "yMax": 2,
+        "overStilt": 1,
+        "yRand": 0,
+        "exclude": [
+          "minecraft:dark_oak_leaves",
+          "minecraft:oak_leaves",
+          "minecraft:mangrove_leaves",
+          "minecraft:vine",
+          "minecraft:moss_carpet",
+          "minecraft:mangrove_roots",
+          "minecraft:glow_lichen",
+          "minecraft:firefly_bush",
+          "minecraft:fern",
+          "minecraft:dead_bush",
+          "minecraft:dark_oak_fence"
+        ]
+      }
+    },
+    {
+      "chance": 0.055,
+      "density": 1,
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "place": [
+        "woods/mist/fiddlehead",
+        "woods/mist/coil"
+      ],
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:mud",
+        "minecraft:podzol",
+        "minecraft:rooted_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 0.66
+      },
+      "stiltSettings": {
+        "yMax": 2,
+        "overStilt": 1,
+        "yRand": 0,
+        "exclude": [
+          "minecraft:dark_oak_leaves",
+          "minecraft:oak_leaves",
+          "minecraft:mangrove_leaves",
+          "minecraft:vine",
+          "minecraft:moss_carpet",
+          "minecraft:mangrove_roots",
+          "minecraft:glow_lichen",
+          "minecraft:firefly_bush",
+          "minecraft:fern",
+          "minecraft:dead_bush",
+          "minecraft:dark_oak_fence"
+        ]
+      }
+    },
+    {
+      "chance": 0.21,
+      "density": 1,
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "place": [
+        "woods/mist/bog-star",
+        "woods/mist/reed-lights",
+        "woods/mist/bog-star"
+      ],
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:mud",
+        "minecraft:podzol",
+        "minecraft:rooted_dirt"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 0.76
+      },
+      "stiltSettings": {
+        "yMax": 2,
+        "overStilt": 1,
+        "yRand": 0,
+        "exclude": [
+          "minecraft:mangrove_leaves",
+          "minecraft:dark_oak_leaves",
+          "minecraft:mangrove_roots",
+          "minecraft:moss_carpet",
+          "minecraft:warped_wart_block",
+          "minecraft:cave_vines",
+          "minecraft:cave_vines_plant",
+          "minecraft:firefly_bush",
+          "minecraft:twisting_vines",
+          "minecraft:twisting_vines_plant",
+          "minecraft:warped_roots"
+        ]
+      }
+    }
+  ]
+}

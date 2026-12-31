@@ -1,0 +1,114 @@
+{
+  "name": "Sky Wheat Terraces",
+  "color": "#D6AE52",
+  "rarity": 1,
+  "derivative": "minecraft:plains",
+  "vanillaDerivative": "minecraft:plains",
+  "generators": [
+    {
+      "generator": "plain",
+      "min": 7,
+      "max": 8
+    }
+  ],
+  "biomeStyle": {
+    "style": "SIMPLEX"
+  },
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "expression": "sky-wheat-lanes",
+        "seed": 7828,
+        "zoom": 1
+      },
+      "palette": [
+        {
+          "block": "minecraft:farmland",
+          "data": {
+            "moisture": 7
+          }
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:dirt_path"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 16,
+      "maxHeight": 16,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "zoom": 2,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.25,
+      "style": {
+        "expression": "sky-wheat-lanes",
+        "seed": 7828,
+        "zoom": 1
+      },
+      "palette": [
+        {
+          "data": {
+            "age": 7
+          },
+          "block": "minecraft:wheat"
+        }
+      ],
+      "forcePlace": false
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  }
+}

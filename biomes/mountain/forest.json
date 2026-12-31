@@ -20,9 +20,9 @@
   ],
   "generators": [
     {
-      "generator": "dales",
-      "max": 60,
-      "min": 14
+      "generator": "mountain/alpine-spine",
+      "min": 15,
+      "max": 31
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite-gravel-cyan-terracotta",
@@ -98,7 +98,27 @@
     "snippet/decorator/shrubs/sweet-berry-young-c0-02",
     "snippet/decorator/plants/leaf-litter"
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30103,
+    "amplitude": 6,
+    "horizontalScale": 224,
+    "verticalScale": 64,
+    "densityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 1.67
+    },
+    "crackDepth": 0,
+    "crackWidth": 2,
+    "crackScale": 416,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0,
+    "slopeFade": 0.42,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
   "structures": [
     {
       "placementId": "generated-mines",
@@ -109,7 +129,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-oddities",
@@ -119,7 +140,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 136,
       "separation": 58,
-      "salt": 7381
+      "salt": 7381,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

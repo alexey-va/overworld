@@ -8,7 +8,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 136,
       "separation": 58,
-      "salt": 7381
+      "salt": 7381,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "name": "Tundra Bonsai Forest",
@@ -37,14 +38,9 @@
   ],
   "generators": [
     {
-      "min": 20,
-      "max": 42,
-      "generator": "steppe"
-    },
-    {
-      "generator": "drumlins",
-      "min": 0,
-      "max": 64
+      "generator": "smooth-dunes",
+      "min": 39,
+      "max": 59
     }
   ],
   "wall": {
@@ -153,76 +149,103 @@
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/tundra/cloud-pine"
-        ],
-        "chance": 0.8,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30107,
+    "amplitude": 13,
+    "horizontalScale": 280,
+    "verticalScale": 36,
+    "densityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 1.67
+    },
+    "crackDepth": 0,
+    "crackWidth": 2.25,
+    "crackScale": 448,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.2,
+    "slopeFade": 0.35,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
+  "objects": [
+    "snippet/object-placer/clutter/camp-c0-00375",
+    {
+      "chance": 0.64,
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:spruce_wood"
+              }
+            ]
           }
+        }
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
         },
-        "mirror": "RANDOM"
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/tundra/cascade-pine"
-        ],
-        "chance": 0.35,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/trees/tundra/rock-pine"
-        ],
-        "chance": 0.4,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/rocks/highland/slate-shelves"
-        ],
-        "chance": 0.05
-      },
-      {
-        "place": [
-          "procedural/rocks/taiga/river-stones"
-        ],
-        "chance": 0.1
-      },
-      {
-        "place": [
-          "procedural/ground/moss-bed"
-        ],
-        "chance": 0.25,
-        "mode": "PAINT"
+      "place": [
+        "trees/bonsai/med-1",
+        "trees/bonsai/med-2",
+        "trees/bonsai/med-3",
+        "trees/bonsai/med-4"
+      ],
+      "translate": {
+        "x": 0,
+        "y": 2,
+        "z": 0
       }
-    ]
-  }
+    },
+    "snippet/object-placer/clutter/stoneclutt-c0-32",
+    {
+      "chance": 0.6,
+      "edit": [
+        "snippet/object-block-replacer/leaves/oak-to-birch"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mixed/tredwoodsmol1",
+        "trees/mixed/tredwoodsmol2",
+        "trees/mixed/tredwoodsmol3",
+        "trees/mixed/tredwoodsmol1",
+        "trees/mixed/tredwoodsmol2",
+        "trees/mixed/tredwoodsmol3",
+        "trees/mixed/tredwoodsmol4",
+        "trees/mixed/tredwoodsmol5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      }
+    },
+    "snippet/object-placer/clutter/spruceclutt-c0-35",
+    "snippet/object-placer/trees/mixed-tredwoodbee-c0-01",
+    "snippet/object-placer/clutter/boulder-c0-035",
+    "snippet/object-placer/clutter/stump-paint-c0-075"
+  ],
+  "childShrinkFactor": 1.2
 }

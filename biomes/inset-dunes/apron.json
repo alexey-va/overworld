@@ -1,0 +1,61 @@
+{
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "name": "Grand Dunes · Desert Skirts",
+  "color": "#DA4002",
+  "rarity": 1,
+  "derivative": "minecraft:desert",
+  "vanillaDerivative": "minecraft:desert",
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 20,
+      "max": 21
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 6,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:sand"
+        }
+      ]
+    },
+    {
+      "minHeight": 10,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        }
+      ]
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "decorators": [
+    {
+      "chance": 0.00065,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:cactus"
+        }
+      ],
+      "stackMin": 1
+    },
+    {
+      "chance": 0.005,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush"
+        }
+      ]
+    }
+  ]
+}

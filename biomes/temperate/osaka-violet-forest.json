@@ -225,7 +225,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sites",
@@ -239,7 +240,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -249,7 +251,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-ruins",
@@ -270,7 +273,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 16,
       "separation": 7,
-      "salt": 7311
+      "salt": 7311,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -280,7 +284,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-walled-towns",
@@ -290,7 +295,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 238,
       "separation": 102,
-      "salt": 7308
+      "salt": 7308,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-castles",
@@ -300,67 +306,78 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 191,
       "separation": 82,
-      "salt": 7309
+      "salt": 7309,
+      "spreadChance": 0.3333333333333333
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/wisteria-tree"
-        ],
-        "chance": 0.95,
-        "density": 2,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
+  "objects": [
+    {
+      "chance": 0.02,
+      "mode": "CENTER_STILT",
+      "rotation": {
+        "enabled": false
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "slopeCondition": {
+        "maximumSlope": 0.5
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:redstone_lamp"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:shroomlight"
+              }
+            ]
           }
         }
+      ],
+      "place": [
+        "trees/lantern-sakura/em1",
+        "trees/lantern-sakura/em4",
+        "trees/lantern-sakura/em5",
+        "trees/lantern-sakura/em6"
+      ]
+    },
+    "snippet/object-placer/trees/oak-hoak-shoak-c0-1-birch-jungle",
+    "snippet/object-placer/clutter/camp-min-height-c0-008",
+    {
+      "chance": 0.155,
+      "mode": "CENTER_HEIGHT",
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/temperate/leaning-wisteria-tree"
-        ],
-        "chance": 0.5,
-        "density": 2,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/woodland/boulder-nest"
-        ],
-        "chance": 0.045
-      },
-      {
-        "place": [
-          "procedural/ground/moss-bed"
-        ],
-        "chance": 0.15,
-        "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/fungi/surface/fairy-ring"
-        ],
-        "chance": 0.01,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
+      "place": [
+        "trees/rose-crowns/genericsak1",
+        "trees/rose-crowns/genericsak2",
+        "trees/rose-crowns/genericsak3",
+        "trees/rose-crowns/genericsak4",
+        "trees/rose-crowns/genericsak5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -2,
+        "z": 0
       }
-    ]
-  }
+    },
+    "snippet/object-placer/clutter/obelisk-c0-003",
+    "snippet/object-placer/clutter/literalgarbage-paint-c0-001",
+    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
+  ]
 }

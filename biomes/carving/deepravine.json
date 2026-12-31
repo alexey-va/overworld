@@ -139,5 +139,6 @@
   "children": [
     "carving/deepravine-child"
   ],
-  "childShrinkFactor": 1
+  "childShrinkFactor": 1,
+  "rarity": 6
 }

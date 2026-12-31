@@ -322,7 +322,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 151,
       "separation": 65,
-      "salt": 7331
+      "salt": 7331,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-oddities",
@@ -332,7 +333,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 136,
       "separation": 58,
-      "salt": 7381
+      "salt": 7381,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

@@ -1,0 +1,36 @@
+{
+  "seed": 5695324,
+  "surfaceDetail": 0.17,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_9",
+    "horizontalScale": 43
+  },
+  "composite": [
+    {
+      "seed": 7821,
+      "style": {
+        "style": "DUNE",
+        "zoom": 3.82
+      },
+      "exponent": 0.94,
+      "opacity": 1
+    },
+    {
+      "seed": 563,
+      "style": {
+        "style": "IRIS",
+        "zoom": 3.321
+      },
+      "opacity": 1.03
+    },
+    {
+      "seed": 823,
+      "style": {
+        "style": "DUNE",
+        "zoom": 1.02
+      },
+      "opacity": 0.039
+    }
+  ],
+  "exponent": 1.29
+}

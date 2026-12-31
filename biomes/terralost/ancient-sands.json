@@ -144,7 +144,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 151,
       "separation": 65,
-      "salt": 7331
+      "salt": 7331,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-pyramids",
@@ -157,7 +158,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 78,
       "separation": 34,
-      "salt": 7332
+      "salt": 7332,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-wells",
@@ -167,7 +169,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 64,
       "separation": 28,
-      "salt": 7323
+      "salt": 7323,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sparse-ruins",
@@ -187,7 +190,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 22,
       "separation": 9,
-      "salt": 7411
+      "salt": 7411,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

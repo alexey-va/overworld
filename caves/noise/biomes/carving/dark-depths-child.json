@@ -3,7 +3,7 @@
     "enabled": true,
     "verticalRange": {
       "min": 6,
-      "max": 107
+      "max": 43
     },
     "baseDensityStyle": {
       "style": "FRACTAL_BILLOW_SIMPLEX",
@@ -63,7 +63,7 @@
         "threshold": 0.03,
         "verticalRange": {
           "min": 20,
-          "max": 107
+          "max": 43
         },
         "invert": false
       },
@@ -81,7 +81,7 @@
         "threshold": 0.03,
         "verticalRange": {
           "min": 6,
-          "max": 107
+          "max": 43
         },
         "invert": true
       }

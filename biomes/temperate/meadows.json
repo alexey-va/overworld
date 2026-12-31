@@ -1,7 +1,7 @@
 {
   "name": "Meadows",
   "color": "#5CC62E",
-  "rarity": 4,
+  "rarity": 2,
   "derivative": "minecraft:forest",
   "vanillaDerivative": "minecraft:forest",
   "customDerivitives": [
@@ -69,229 +69,60 @@
       ]
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/orchard-apple"
-        ],
-        "chance": 0.045,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/trees/temperate/blossoming-apple"
-        ],
-        "chance": 0.035,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/undergrowth/temperate/hedgerow"
-        ],
-        "chance": 0.06
-      },
-      {
-        "place": [
-          "procedural/rocks/woodland/fieldstones"
-        ],
-        "chance": 0.04
-      }
-    ]
-  },
   "decorators": [
     {
-      "chance": 0.29,
-      "style": {
+      "chance": 0.43,
+      "variance": {
         "style": "SIMPLEX",
-        "zoom": 1.15
+        "zoom": 0.48,
+        "seed": 610027
       },
-      "patchFill": 0.2,
       "palette": [
         {
-          "block": "minecraft:cornflower",
-          "weight": 3
+          "block": "minecraft:cornflower"
         },
         {
           "block": "minecraft:allium"
+        },
+        {
+          "block": "minecraft:cornflower"
+        },
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        },
+        {
+          "block": "minecraft:oxeye_daisy"
         }
-      ]
+      ],
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 610005
+      }
     },
     {
-      "chance": 0.268,
+      "chance": 0.13,
       "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.8
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 610044
       },
       "palette": [
         {
-          "block": "minecraft:oxeye_daisy",
-          "weight": 2
-        },
-        {
-          "block": "minecraft:azure_bluet",
-          "weight": 2
+          "block": "minecraft:short_grass"
         }
       ]
-    },
-    {
-      "chance": 0.411,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.2
-      },
-      "patchFill": 0.45,
-      "palette": [
-        {
-          "block": "minecraft:short_grass",
-          "weight": 8
-        },
-        {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.222,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.65
-      },
-      "patchFill": 0.35,
-      "palette": [
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 1,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 1,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 1,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 1,
-            "facing": "west"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 2,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 2,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 2,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 2,
-            "facing": "west"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 3,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 3,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 3,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 3,
-            "facing": "west"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 4,
-            "facing": "north"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 4,
-            "facing": "south"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 4,
-            "facing": "east"
-          }
-        },
-        {
-          "block": "minecraft:leaf_litter",
-          "data": {
-            "segment_amount": 4,
-            "facing": "west"
-          }
-        }
-      ]
-    },
-    "snippet/decorator/flowers/golden-dandelion-c0-0008"
+    }
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "objects": [
+    "snippet/object-placer/clutter/camp-paint-c0-009",
+    "snippet/object-placer/clutter/obelisk-genericpeak-statue-c0-004"
+  ]
 }

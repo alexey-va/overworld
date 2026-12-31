@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:salmon",
+  "surface": "WATER",
+  "keepEntity": false,
+  "removable": true
+}

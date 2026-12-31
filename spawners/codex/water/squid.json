@@ -1,0 +1,23 @@
+{
+  "group": "UNDERWATER",
+  "maxEntitiesPerChunk": 1,
+  "maximumRate": {
+    "amount": 1,
+    "per": {
+      "seconds": 30
+    }
+  },
+  "maximumRatePerChunk": {
+    "amount": 1,
+    "per": {
+      "minutes": 10
+    }
+  },
+  "spawns": [
+    {
+      "entity": "codex/water/squid",
+      "minSpawns": 1,
+      "maxSpawns": 1
+    }
+  ]
+}

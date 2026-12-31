@@ -20,9 +20,14 @@
   ],
   "generators": [
     {
-      "generator": "upland",
-      "max": 53,
-      "min": 25
+      "generator": "mountain/alpine-spine",
+      "min": 50,
+      "max": 67
+    },
+    {
+      "generator": "terraces/broken-ledges",
+      "min": 0,
+      "max": 8
     }
   ],
   "wall": {
@@ -138,25 +143,29 @@
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30107,
+    "amplitude": 8,
+    "horizontalScale": 232,
+    "verticalScale": 64,
+    "densityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 1.67
+    },
+    "crackDepth": 0,
+    "crackWidth": 2.25,
+    "crackScale": 448,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0,
+    "slopeFade": 0.42,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
   "proceduralObjects": {
     "recipes": [
-      {
-        "place": [
-          "procedural/trees/mountain/bristlecone-pine"
-        ],
-        "chance": 0.09,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
       {
         "place": [
           "procedural/rocks/woodland/fieldstones"
@@ -176,5 +185,31 @@
         "chance": 0.008
       }
     ]
-  }
+  },
+  "objects": [
+    {
+      "place": [
+        "procedural/trees/mountain/bristlecone-pine",
+        "procedural/trees/mountain/bristlecone-pine",
+        "procedural/trees/mountain/bristlecone-pine",
+        "procedural/trees/mountain/bristlecone-pine",
+        "procedural/trees/mountain/bristlecone-pine",
+        "procedural/trees/mountain/bristlecone-pine",
+        "trees/oak/truegeneric3",
+        "trees/oak/truegeneric4",
+        "trees/oak/truegeneric5"
+      ],
+      "chance": 0.09,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM"
+    }
+  ]
 }

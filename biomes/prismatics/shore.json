@@ -372,7 +372,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 28,
       "separation": 12,
-      "salt": 7341
+      "salt": 7341,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

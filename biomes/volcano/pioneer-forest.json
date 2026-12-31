@@ -1,0 +1,146 @@
+{
+  "name": "Caldera Foothills",
+  "color": "#645F45",
+  "rarity": 8,
+  "derivative": "minecraft:taiga",
+  "vanillaDerivative": "minecraft:taiga",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 9,
+      "max": 27
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 6
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:podzol"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.36
+      },
+      "zoom": 0.44
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.36
+      },
+      "zoom": 0.44
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:basalt",
+          "data": {
+            "axis": "x"
+          }
+        },
+        {
+          "block": "minecraft:basalt",
+          "data": {
+            "axis": "y"
+          }
+        },
+        {
+          "block": "minecraft:basalt",
+          "data": {
+            "axis": "z"
+          }
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 10,
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    "snippet/object-placer/landmarks/spruce-stand",
+    "snippet/object-placer/landmarks/pine-grove",
+    "snippet/object-placer/landmarks/shrub-patch",
+    "snippet/object-placer/landmarks/lava-rock",
+    "snippet/object-placer/clutter/stump-paint-c0-075-spruce"
+  ],
+  "decorators": [
+    "snippet/decorator/grass/moss-fern-c0-1",
+    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/pebbles/stone-c0-009",
+    "snippet/decorator/shrubs/bush",
+    "snippet/decorator/grass/short-c0-6",
+    "snippet/decorator/flowers/cool-mix-c0-003-z1"
+  ],
+  "wall": "snippet/biome-palette/wall/stone-andesite-gravel-cyan-terracotta",
+  "children": [
+    "volcano/fire-scar",
+    "volcano/ash-slopes"
+  ],
+  "childStyle": {
+    "style": "SIMPLEX",
+    "zoom": 4.559
+  },
+  "childShrinkFactor": 1.1
+}

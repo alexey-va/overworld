@@ -9,7 +9,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -20,7 +21,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sites",
@@ -34,7 +36,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -46,7 +49,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-oddities",
@@ -56,7 +60,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 136,
       "separation": 58,
-      "salt": 7381
+      "salt": 7381,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "name": "Tundra Forest Cliffs",
@@ -86,9 +91,19 @@
   ],
   "generators": [
     {
-      "generator": "faults",
-      "min": 27,
-      "max": 170
+      "generator": "smooth-dunes",
+      "min": 87,
+      "max": 94
+    },
+    {
+      "generator": "mountain",
+      "max": 12,
+      "min": 7
+    },
+    {
+      "generator": "terraces/broken-ledges",
+      "min": 0,
+      "max": 20
     }
   ],
   "biomeStyle": {
@@ -229,12 +244,12 @@
   ],
   "terrain3D": {
     "enabled": true,
-    "seed": 30113,
-    "amplitude": 38,
-    "horizontalScale": 128,
-    "verticalScale": 44,
+    "seed": 812413,
+    "amplitude": 32,
+    "horizontalScale": 116,
+    "verticalScale": 236,
     "densityStyle": {
-      "style": "SIMPLEX"
+      "expression": "alpine-crest"
     },
     "crackDepth": 3,
     "crackWidth": 2.25,
@@ -242,104 +257,92 @@
     "crackStyle": {
       "style": "SIMPLEX"
     },
-    "minimumSlope": 0.2,
+    "minimumSlope": 0,
     "slopeFade": 0.8,
-    "fluidClearance": 8,
-    "fluidFade": 24
+    "fluidClearance": 36,
+    "fluidFade": 46
   },
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/tundra/black-spruce"
-        ],
-        "chance": 0.9,
-        "density": 2,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
+  "objects": [
+    "snippet/object-placer/clutter/gravelsplotch-paint-c0-75",
+    {
+      "chance": 0.32,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
         },
-        "mirror": "RANDOM"
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/tundra/leaning-black-spruce"
-        ],
-        "chance": 0.9,
-        "density": 2,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/trees/tundra/black-spruce-clump"
-        ],
-        "chance": 0.3,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/trees/tundra/pistolbutt-spruce"
-        ],
-        "chance": 0.25,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/rocks/highland/slate-fins"
-        ],
-        "chance": 0.04
-      },
-      {
-        "place": [
-          "procedural/ground/scree"
-        ],
-        "chance": 0.25,
-        "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/undergrowth/tundra/jagged-stump"
-        ],
-        "chance": 0.06
-      },
-      {
-        "place": [
-          "procedural/rocks/highland/crag"
-        ],
-        "chance": 0.008
+      "place": [
+        "trees/spruce/levergreen1",
+        "trees/spruce/levergreen1",
+        "trees/spruce/mevergreen1",
+        "trees/spruce/mevergreen2",
+        "trees/spruce/mevergreen3"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -2,
+        "z": 0
       }
-    ]
-  }
+    },
+    "snippet/object-placer/clutter/obelisk-c0-005",
+    "snippet/object-placer/clutter/boulder-c0-035",
+    {
+      "chance": 0.075,
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:spruce_wood"
+              }
+            ]
+          }
+        }
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "clutter/stump1",
+        "clutter/stump2",
+        "clutter/stump3",
+        "clutter/stump4",
+        "clutter/stump5",
+        "clutter/stump6"
+      ]
+    },
+    {
+      "chance": 0.05,
+      "place": [
+        "trees/spruce/pine1",
+        "trees/spruce/pine2",
+        "trees/spruce/pine3",
+        "trees/spruce/pine4",
+        "trees/spruce/pine5",
+        "trees/spruce/pine6",
+        "trees/spruce/pine7",
+        "trees/spruce/pine8",
+        "trees/spruce/pine9",
+        "trees/spruce/pine10",
+        "trees/spruce/pine11",
+        "trees/spruce/pine12"
+      ]
+    },
+    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
+  ]
 }

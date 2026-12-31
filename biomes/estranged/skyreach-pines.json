@@ -1,7 +1,7 @@
 {
   "name": "Skyreach Pines",
   "color": "#2F5A3A",
-  "rarity": 2,
+  "rarity": 4,
   "derivative": "minecraft:grove",
   "vanillaDerivative": "minecraft:grove",
   "customDerivitives": [
@@ -20,13 +20,13 @@
   ],
   "generators": [
     {
-      "generator": "upland",
-      "max": 60,
-      "min": 14
+      "generator": "highplains",
+      "max": 36,
+      "min": 20
     },
     {
       "generator": "rare-hills",
-      "max": 80,
+      "max": 49,
       "min": 0
     }
   ],
@@ -74,7 +74,7 @@
         "place": [
           "procedural/trees/estranged/skyreach-pine"
         ],
-        "chance": 0.6,
+        "chance": 0.4,
         "density": 2,
         "rotation": {
           "enabled": true,
@@ -221,7 +221,7 @@
   "terrain3D": {
     "enabled": true,
     "seed": 30169,
-    "amplitude": 32,
+    "amplitude": 25,
     "horizontalScale": 144,
     "verticalScale": 48,
     "densityStyle": {

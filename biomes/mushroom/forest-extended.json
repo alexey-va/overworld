@@ -24,9 +24,9 @@
   ],
   "generators": [
     {
-      "min": 18,
-      "max": 110,
-      "generator": "mushroom-caps"
+      "generator": "smooth-dunes",
+      "min": 24,
+      "max": 43
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite",
@@ -102,39 +102,14 @@
   "decorators": [
     "snippet/decorator/pebbles/stone-c0-009",
     {
-      "chance": 0.203,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.8
-      },
-      "patchFill": 0.2,
+      "chance": 0.0333333333,
+      "zoom": 0.3,
       "palette": [
         {
-          "block": "minecraft:brown_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:dead_bush"
+          "block": "minecraft:red_mushroom"
         },
         {
           "block": "minecraft:brown_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.22,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.65
-      },
-      "patchFill": 0.35,
-      "palette": [
-        {
-          "block": "minecraft:moss_carpet"
         }
       ]
     }
@@ -158,7 +133,26 @@
       }
     ]
   },
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-nowhere-crack448",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30139,
+    "amplitude": 13,
+    "horizontalScale": 128,
+    "verticalScale": 40,
+    "densityStyle": {
+      "style": "NOWHERE"
+    },
+    "crackDepth": 0,
+    "crackWidth": 2.25,
+    "crackScale": 448,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.24,
+    "slopeFade": 0.36,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
   "structures": [
     {
       "placementId": "generated-sparse-ruins",
@@ -177,107 +171,226 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 22,
       "separation": 9,
-      "salt": 7411
+      "salt": 7411,
+      "spreadChance": 0.3333333333333333
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/mushroom/bonnet-tuft"
-        ],
-        "chance": 0.8,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
+  "objects": [
+    {
+      "chance": 0.096,
+      "density": 2,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/mushroom/shelf-spire"
-        ],
-        "chance": 0.5,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/trees/mushroom/fly-agaric"
-        ],
-        "chance": 0.16,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/rocks/mushroom/boulder-nest"
-        ],
-        "chance": 0.05,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/undergrowth/swamp/rotten-stump"
-        ],
-        "chance": 0.1,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fungi/surface/spindle-toadstool"
-        ],
-        "chance": 0.12,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
+      "place": [
+        "trees/mushroom/mushclut1",
+        "trees/mushroom/mushclut2",
+        "trees/mushroom/mushclut3",
+        "trees/mushroom/mushclut4",
+        "trees/mushroom/mushclut5",
+        "trees/mushroom/mushclut6",
+        "trees/mushroom/mushclut7",
+        "trees/mushroom/mushclut8",
+        "trees/mushroom/mushclut9",
+        "trees/mushroom/mushclut10"
+      ],
+      "mode": "PAINT",
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
       }
-    ]
-  }
+    },
+    {
+      "chance": 0.096,
+      "density": 2,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/red-block-to-brown-block"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/mushclut1",
+        "trees/mushroom/mushclut2",
+        "trees/mushroom/mushclut3",
+        "trees/mushroom/mushclut4",
+        "trees/mushroom/mushclut5",
+        "trees/mushroom/mushclut6",
+        "trees/mushroom/mushclut7",
+        "trees/mushroom/mushclut8",
+        "trees/mushroom/mushclut9",
+        "trees/mushroom/mushclut10"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.4266666667,
+      "density": 2,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/browngeneric1",
+        "trees/mushroom/browngeneric2",
+        "trees/mushroom/redgeneric3",
+        "trees/mushroom/redgeneric4",
+        "trees/mushroom/redgeneric5",
+        "trees/mushroom/redgeneric6",
+        "trees/mushroom/redgeneric7",
+        "trees/mushroom/redgeneric8",
+        "trees/mushroom/redgeneric9",
+        "trees/mushroom/redgeneric10",
+        "trees/mushroom/redgeneric11"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.0333333333,
+      "density": 2,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/red-block-to-brown-block"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/redlumotall1",
+        "trees/mushroom/redlumotall2",
+        "trees/mushroom/redlumotall3",
+        "trees/mushroom/redlumotall4",
+        "trees/mushroom/redlumotall5",
+        "trees/mushroom/redlumotall6",
+        "trees/mushroom/redlumotall7",
+        "trees/mushroom/redlumotall8",
+        "trees/mushroom/redlumotall9",
+        "trees/mushroom/redlumotall10",
+        "trees/mushroom/redlumotall11"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.2666666667,
+      "density": 2,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/red-block-to-brown-block"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/browngeneric1",
+        "trees/mushroom/browngeneric2",
+        "trees/mushroom/redgeneric3",
+        "trees/mushroom/redgeneric4",
+        "trees/mushroom/redgeneric5",
+        "trees/mushroom/redgeneric6",
+        "trees/mushroom/redgeneric7",
+        "trees/mushroom/redgeneric8",
+        "trees/mushroom/redgeneric9",
+        "trees/mushroom/redgeneric10",
+        "trees/mushroom/redgeneric11"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.0166666667,
+      "density": 1,
+      "edit": [
+        "snippet/object-block-replacer/mushroom/red-block-to-brown-block"
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/smolshroom1",
+        "trees/mushroom/smolshroom2",
+        "trees/mushroom/smolshroom3",
+        "trees/mushroom/smolshroom4",
+        "trees/mushroom/smolshroom5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    },
+    {
+      "chance": 0.0533333333,
+      "density": 1,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mushroom/smolshroom1",
+        "trees/mushroom/smolshroom2",
+        "trees/mushroom/smolshroom3",
+        "trees/mushroom/smolshroom4",
+        "trees/mushroom/smolshroom5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      }
+    }
+  ]
 }

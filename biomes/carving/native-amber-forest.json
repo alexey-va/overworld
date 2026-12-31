@@ -1,0 +1,349 @@
+{
+  "derivative": "minecraft:dripstone_caves",
+  "vanillaDerivative": "minecraft:dripstone_caves",
+  "caveMinDepthBelowSurface": 16,
+  "name": "Янтарный лес",
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1
+    },
+    "zoom": 0.44,
+    "palette": [
+      {
+        "block": "minecraft:black_terracotta",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:dripstone_block",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:brown_terracotta",
+        "weight": 7
+      },
+      {
+        "block": "minecraft:granite",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 3
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.36,
+      "palette": [
+        {
+          "block": "minecraft:coarse_dirt",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:brown_terracotta",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:dripstone_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.53,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:black_terracotta",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:brown_terracotta",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:terracotta",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-0",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-1",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-2",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-3",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-4",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-5",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-6",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-7",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-8",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-9",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-10",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-branches-11"
+        ],
+        "chance": 0.88,
+        "density": 2,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-0",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-1",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-2",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-3",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-4",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-5",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-6",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-7",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-8",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-9",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-10",
+          "procedural/ruscrafting44/carving/native-amber-forest/amber-saplings-11"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-0",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-1",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-2",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-3",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-4",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-5",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-6",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-7",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-8",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-9",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-10",
+          "ruscrafting44/carving/native-amber-forest/amber-root-rock-11"
+        ],
+        "chance": 0.83,
+        "density": 2,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "surfaceSupportBuffer": 0
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-amber-forest/amber-caps-0",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-1",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-2",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-3",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-4",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-5",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-6",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-7",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-8",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-9",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-10",
+          "ruscrafting44/carving/native-amber-forest/amber-caps-11"
+        ],
+        "chance": 0.53,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-amber-forest/amber-drips-0",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-1",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-2",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-3",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-4",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-5",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-6",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-7",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-8",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-9",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-10",
+          "ruscrafting44/carving/native-amber-forest/amber-drips-11"
+        ],
+        "chance": 0.76,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "CEILING_HANG",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.104,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 13
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.085,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 12
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "NONE",
+      "chance": 0.043,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:dead_bush",
+          "weight": 1
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:coarse_dirt"
+      }
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/native-amber-forest"
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "derivative": "minecraft:dripstone_caves",
+  "vanillaDerivative": "minecraft:dripstone_caves",
+  "caveMinDepthBelowSurface": 16,
+  "name": "Аметистовый собор",
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1
+    },
+    "zoom": 0.37,
+    "palette": [
+      {
+        "block": "minecraft:calcite",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:deepslate",
+        "weight": 10
+      },
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:blue_terracotta",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:purple_terracotta",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.092,
+      "palette": [
+        {
+          "block": "minecraft:pearlescent_froglight",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 9
+        },
+        {
+          "block": "minecraft:blue_terracotta",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 4
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.43,
+      "palette": [
+        {
+          "block": "minecraft:calcite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:purple_concrete",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:purple_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 11
+        },
+        {
+          "block": "minecraft:amethyst_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:blue_terracotta",
+          "weight": 4
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-0",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-1",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-2",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-3",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-4",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-5",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-6",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-7",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-8",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-9",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-10",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-geodes-11"
+        ],
+        "chance": 0.66,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-0",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-1",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-2",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-3",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-4",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-5",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-6",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-7",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-8",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-9",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-10",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-vault-11"
+        ],
+        "chance": 0.85,
+        "density": 2,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "CEILING_HANG",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-0",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-1",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-2",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-3",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-4",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-5",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-6",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-7",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-8",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-9",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-10",
+          "ruscrafting44/carving/native-amethyst-cathedral/cathedral-spires-11"
+        ],
+        "chance": 0.27,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.098,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 14
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.071,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 13
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "NONE",
+      "chance": 0.019,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:amethyst_cluster",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:large_amethyst_bud",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.038,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:amethyst_cluster",
+          "weight": 2,
+          "data": {
+            "facing": "down"
+          }
+        },
+        {
+          "block": "minecraft:medium_amethyst_bud",
+          "weight": 1,
+          "data": {
+            "facing": "down"
+          }
+        }
+      ]
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/native-amethyst-cathedral"
+  ]
+}

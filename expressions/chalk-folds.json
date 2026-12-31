@@ -1,0 +1,49 @@
+{
+  "variables": [
+    {
+      "name": "hill",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 3.15,
+        "seed": 81818
+      }
+    },
+    {
+      "name": "flint",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.54,
+        "seed": 344501
+      }
+    }
+  ],
+  "expression": "max(0,min(1,(max(max(-6.8,43*(.75*(beds(1.09*x+.38*y,.34*y-.18*x)-.5)+.25*(hill-.5)+.084*(flint-.5)+.014))-19*max(0,(.75*(beds(1.09*x+.38*y,.34*y-.18*x)-.5)+.25*(hill-.5)+.084*(flint-.5)+.014))+(11+14*hill)*max(0,min(1,((.75*(beds(1.09*x+.38*y,.34*y-.18*x)-.5)+.25*(hill-.5)+.084*(flint-.5)+.014)-.128)*67)),-6.75+(11+68*hill+3*(flint-.5))*max(0,min(1,(remnant(x+.38*y,.53*y-.19*x)-.676)*62)))+8)/71))",
+  "functions": [
+    {
+      "name": "beds",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 1.72,
+        "seed": 943607,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.57,
+          "multiplier": 12
+        }
+      }
+    },
+    {
+      "name": "remnant",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.76,
+        "seed": 158218,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.28,
+          "multiplier": 3.2
+        }
+      }
+    }
+  ]
+}

@@ -20,9 +20,14 @@
   ],
   "generators": [
     {
-      "generator": "alpine",
-      "max": 320,
-      "min": 26
+      "generator": "frozen/ridge",
+      "max": 210,
+      "min": 106
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 69
     }
   ],
   "wall": {
@@ -128,23 +133,23 @@
   ],
   "terrain3D": {
     "enabled": true,
-    "seed": 30133,
-    "amplitude": 32,
-    "horizontalScale": 144,
-    "verticalScale": 52,
+    "seed": 812413,
+    "amplitude": 27,
+    "horizontalScale": 116,
+    "verticalScale": 236,
     "densityStyle": {
-      "style": "SIMPLEX"
+      "expression": "alpine-crest"
     },
-    "crackDepth": 2,
+    "crackDepth": 1,
     "crackWidth": 2.25,
     "crackScale": 416,
     "crackStyle": {
       "style": "SIMPLEX"
     },
-    "minimumSlope": 0.2,
-    "slopeFade": 0.8,
-    "fluidClearance": 8,
-    "fluidFade": 24
+    "minimumSlope": 0,
+    "slopeFade": 0.36,
+    "fluidClearance": 36,
+    "fluidFade": 46
   },
   "proceduralObjects": {
     "recipes": [

@@ -1,0 +1,16 @@
+{
+  "surfaceDetail": 0.72,
+  "seed": 62436,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_9",
+    "horizontalScale": 29
+  },
+  "composite": [
+    {
+      "seed": 8194,
+      "style": {
+        "expression": "ochre-lake"
+      }
+    }
+  ]
+}

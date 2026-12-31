@@ -9,7 +9,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -20,7 +21,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sites",
@@ -35,7 +37,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -47,7 +50,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-oddities",
@@ -57,7 +61,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 136,
       "separation": 58,
-      "salt": 7381
+      "salt": 7381,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-dungeons",
@@ -69,7 +74,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 200,
       "separation": 86,
-      "salt": 7310
+      "salt": 7310,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "name": "Tundra Autumn",
@@ -139,14 +145,11 @@
       "foliageColor": "#FFA62A"
     }
   ],
-  "children": [
-    "tundra/redwood-extended-cliffs"
-  ],
   "generators": [
     {
-      "max": 57,
-      "min": 29,
-      "generator": "upland"
+      "min": 15,
+      "max": 25,
+      "generator": "smooth-dunes"
     }
   ],
   "biomeStyle": {
@@ -379,103 +382,104 @@
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/tundra/golden-larch"
-        ],
-        "chance": 0.45,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
+  "terrain3D": {
+    "enabled": false
+  },
+  "objects": [
+    "snippet/object-placer/clutter/boulder-paint-c0-4",
+    "snippet/object-placer/clutter/sbush-paint-c0-6",
+    {
+      "chance": 0.085,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
         },
-        "mirror": "RANDOM"
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/tundra/young-larch"
-        ],
-        "chance": 0.45,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/trees/tundra/rowan"
-        ],
-        "chance": 0.85,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/trees/tundra/broken-larch"
-        ],
-        "chance": 0.16,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/undergrowth/tundra/burning-bush"
-        ],
-        "chance": 0.35
-      },
-      {
-        "place": [
-          "procedural/rocks/taiga/outcrop"
-        ],
-        "chance": 0.06
-      },
-      {
-        "place": [
-          "procedural/rocks/taiga/boulder-nest"
-        ],
-        "chance": 0.07
-      },
-      {
-        "place": [
-          "procedural/undergrowth/tundra/windthrown-spruce"
-        ],
-        "chance": 0.06
-      },
-      {
-        "place": [
-          "procedural/undergrowth/tundra/root-arches"
-        ],
-        "chance": 0.05
+      "edit": [
+        "snippet/object-block-replacer/leaves/birch-spruce-to-jungle-acacia-oak-dark-oak"
+      ],
+      "place": [
+        "trees/mixed/tredwood1",
+        "trees/mixed/tredwood2",
+        "trees/mixed/tredwood3",
+        "trees/mixed/tredwood4",
+        "trees/mixed/tredwood5",
+        "trees/mixed/tredwood6",
+        "trees/mixed/tredwood7",
+        "trees/mixed/tredwood8",
+        "trees/mixed/tredwood9",
+        "trees/mixed/tredwood10"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -12,
+        "z": 0
       }
-    ]
-  }
+    },
+    "snippet/object-placer/clutter/srock-paint-c0-32-diorite",
+    {
+      "chance": 0.2025,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "edit": [
+        "snippet/object-block-replacer/leaves/birch-spruce-to-jungle-acacia-oak-dark-oak"
+      ],
+      "place": [
+        "trees/mixed/tredwoodsmol1",
+        "trees/mixed/tredwoodsmol2",
+        "trees/mixed/tredwoodsmol3",
+        "trees/mixed/tredwoodsmol1",
+        "trees/mixed/tredwoodsmol2",
+        "trees/mixed/tredwoodsmol3",
+        "trees/mixed/tredwoodsmol4",
+        "trees/mixed/tredwoodsmol5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -2,
+        "z": 0
+      }
+    },
+    "snippet/object-placer/clutter/spruceclutt-c0-35-mixed-leaves",
+    "snippet/object-placer/clutter/rshrub-c0-15-mixed-leaves",
+    {
+      "chance": 0.005,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mixed/tredwoodbee1",
+        "trees/mixed/tredwoodbee2",
+        "trees/mixed/tredwoodbee3",
+        "trees/mixed/tredwoodbee4"
+      ],
+      "edit": [
+        "snippet/object-block-replacer/leaves/birch-spruce-to-jungle-acacia-oak-dark-oak"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -8,
+        "z": 0
+      }
+    },
+    "snippet/object-placer/clutter/stump-paint-c0-075-spruce",
+    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "functions": [
+    {
+      "name": "field",
+      "styleValue": {
+        "style": "CELLULAR",
+        "seed": 7828,
+        "zoom": 5.6,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.9,
+          "multiplier": 12
+        }
+      }
+    }
+  ],
+  "expression": "if(abs(field(x+0.65,y)-field(x-0.65,y)) + abs(field(x,y+0.65)-field(x,y-0.65)) > 0, 1, 0)"
+}

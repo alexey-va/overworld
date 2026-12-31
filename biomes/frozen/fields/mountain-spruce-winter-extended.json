@@ -239,5 +239,6 @@
         "chance": 0.04
       }
     ]
-  }
+  },
+  "childShrinkFactor": 1.1
 }

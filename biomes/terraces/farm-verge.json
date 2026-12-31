@@ -1,0 +1,93 @@
+{
+  "name": "Wildflower Banks",
+  "color": "#ADB950",
+  "rarity": 1,
+  "derivative": "minecraft:old_growth_pine_taiga",
+  "vanillaDerivative": "minecraft:meadow",
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 20,
+      "max": 21
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "decorators": [
+    {
+      "chance": 0.012,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 3.07,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 5
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:bush"
+        },
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ]
+    },
+    {
+      "chance": 0.5,
+      "zoom": 0.2,
+      "palette": [
+        {
+          "chance": 7,
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    "snippet/decorator/flowers/meadow-rubble-mix-c0-025",
+    {
+      "chance": 0.02,
+      "zoom": 0.2,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        },
+        {
+          "chance": 3,
+          "block": "minecraft:red_mushroom"
+        },
+        {
+          "chance": 3,
+          "block": "minecraft:poppy"
+        }
+      ]
+    },
+    "snippet/decorator/shrubs/bush",
+    "snippet/decorator/flowers/wildflowers",
+    "snippet/decorator/grass/moss-fern-c0-1"
+  ],
+  "objects": []
+}

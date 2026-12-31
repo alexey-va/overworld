@@ -1,24 +1,200 @@
 {
   "name": "Forests",
   "color": "#9BEE61",
-  "rarity": 1,
+  "rarity": 4,
   "hydrologyPolicy": {
     "rainfall": 1.35
   },
   "landBiomes": [
     "tundra/forest",
+    "tundra/forest",
+    "tundra/forest",
+    "tundra/forest",
+    "tundra/forest",
+    "tundra/forest",
     "tundra/autumn",
-    "mountain/plains",
+    "tundra/autumn",
+    "tundra/autumn",
+    "tundra/autumn",
+    "tundra/autumn",
+    "tundra/autumn",
+    "temperate/lush-plains",
+    "temperate/lush-plains",
+    "temperate/lush-plains",
+    "temperate/meadows",
+    "temperate/meadows",
+    "temperate/meadows",
+    "mountain/hills",
+    "mountain/hills",
+    "mountain/hills",
+    "mountain/hills",
+    "mountain/hills",
+    "mountain/hills",
+    "temperate/reaching-forest-violet",
+    "temperate/reaching-forest-violet",
+    "temperate/reaching-forest-violet",
+    "temperate/reaching-forest-violet",
+    "temperate/reaching-forest-violet",
     "temperate/reaching-forest-violet",
     "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
     "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "lavender/wild-swales",
+    "lavender/wild-swales",
     "temperate/osaka-red-forest",
+    "temperate/osaka-red-forest",
+    "temperate/osaka-red-forest",
+    "temperate/osaka-red-forest",
+    "temperate/osaka-red-forest",
+    "temperate/osaka-red-forest",
+    "lavender/wild-fields",
+    "lavender/wild-fields",
+    "lavender/wild-fields",
+    "lavender/wild-fields",
+    "lavender/wild-fields",
+    "lavender/wild-fields",
+    "mountain/mountain",
+    "mountain/mountain",
+    "mountain/mountain",
+    "mountain/mountain",
+    "mountain/mountain",
     "mountain/mountain",
     "temperate/combo-forest",
+    "temperate/combo-forest",
+    "temperate/combo-forest",
+    "temperate/combo-forest",
+    "temperate/combo-forest",
+    "temperate/combo-forest",
+    "tundra/redwood-forest",
+    "tundra/redwood-forest",
+    "tundra/redwood-forest",
+    "tundra/redwood-forest",
+    "tundra/redwood-forest",
     "tundra/redwood-forest",
     "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
     "vanilla/old_growth_pine_taiga",
-    "vanilla/windswept_forest"
+    "vanilla/old_growth_pine_taiga",
+    "vanilla/old_growth_pine_taiga",
+    "vanilla/old_growth_pine_taiga",
+    "vanilla/old_growth_pine_taiga",
+    "vanilla/old_growth_pine_taiga",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "vanilla/windswept_forest",
+    "vanilla/windswept_forest",
+    "vanilla/windswept_forest",
+    "vanilla/windswept_forest",
+    "vanilla/windswept_forest",
+    "vanilla/windswept_forest",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "temperate/lush-plains",
+    "temperate/maple-flowers",
+    "temperate/maple-flowers",
+    "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
+    "vanilla/old_growth_birch_forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/flower-forest",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/birch-tall",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "tundra/taiga",
+    "tundra/taiga",
+    "tundra/taiga",
+    "tundra/taiga",
+    "tundra/taiga",
+    "temperate/combo-forest",
+    "temperate/combo-forest",
+    "temperate/combo-forest",
+    "temperate/combo-forest",
+    "temperate/combo-forest",
+    "temperate/combo-forest",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "temperate/lush-plains",
+    "temperate/maple-flowers",
+    "temperate/maple-flowers",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "temperate/maple-maples",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "mountain/pine-pass-pine",
+    "temperate/lush-plains",
+    "temperate/maple-flowers",
+    "temperate/maple-flowers"
   ],
   "caveBiomes": [
     {
@@ -32,11 +208,24 @@
     {
       "biome": "carving/mountain-caves",
       "weight": 200
+    },
+    {
+      "biome": "carving/understory",
+      "weight": 250
+    },
+    {
+      "biome": "carving/vault-lost",
+      "weight": 250
+    },
+    {
+      "biome": "carving/vault-inverted",
+      "weight": 250
     }
   ],
   "shoreBiomes": [
-    "temperate/shore/beach",
-    "temperate/shore/oak-beach"
+    "tundra/shore/chalk-headland",
+    "coast/shore/temperate-beach",
+    "coast/shore/temperate-oak-beach"
   ],
   "seaBiomeZoom": 6,
   "seaBiomes": [
@@ -44,10 +233,10 @@
     "ocean/dark-depth-ocean",
     "ocean/rich-oceans"
   ],
-  "shoreBiomeZoom": 0.15,
-  "landBiomeZoom": 3.5,
+  "shoreBiomeZoom": 1.25,
+  "landBiomeZoom": 5.5,
   "shoreHeightMin": 1,
-  "shoreHeightMax": 5.2,
+  "shoreHeightMax": 3.17,
   "shoreHeightZoom": 1.14,
   "loot": {
     "mode": "FALLBACK",
@@ -74,7 +263,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -86,7 +276,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-hamlets",
@@ -97,7 +288,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -109,7 +301,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-ruined-towns",
@@ -120,7 +313,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 175,
       "separation": 75,
-      "salt": 7304
+      "salt": 7304,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-forts",
@@ -131,7 +325,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 198,
       "separation": 85,
-      "salt": 7305
+      "salt": 7305,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-walled-towns",
@@ -142,7 +337,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 238,
       "separation": 102,
-      "salt": 7308
+      "salt": 7308,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-castles",
@@ -156,7 +352,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 191,
       "separation": 82,
-      "salt": 7309
+      "salt": 7309,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-crypts",
@@ -167,7 +364,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 153,
       "separation": 65,
-      "salt": 7306
+      "salt": 7306,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-dungeons",
@@ -180,7 +378,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 200,
       "separation": 86,
-      "salt": 7310
+      "salt": 7310,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-ruins",
@@ -206,7 +405,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 16,
       "separation": 7,
-      "salt": 7311
+      "salt": 7311,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-outposts",
@@ -217,7 +417,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 151,
       "separation": 65,
-      "salt": 7331
+      "salt": 7331,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-mansions",
@@ -229,7 +430,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 168,
       "separation": 72,
-      "salt": 7334
+      "salt": 7334,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-proving-halls",
@@ -240,7 +442,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 98,
       "separation": 42,
-      "salt": 7351
+      "salt": 7351,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-lost-mines",
@@ -250,7 +453,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 66,
       "separation": 28,
-      "salt": 7352
+      "salt": 7352,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-buried-keeps",
@@ -261,7 +465,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 192,
       "separation": 83,
-      "salt": 7353
+      "salt": 7353,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-silent-cities",
@@ -270,12 +475,13 @@
         "generated/silent-city/ashen-silent-city"
       ],
       "anchor": "HEIGHT_BAND",
-      "minHeight": -222,
-      "maxHeight": -200,
+      "minHeight": -158,
+      "maxHeight": -136,
       "distribution": "RANDOM_SPREAD",
       "spacing": 47,
       "separation": 20,
-      "salt": 7354
+      "salt": 7354,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sunless-mines",
@@ -288,7 +494,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 39,
       "separation": 17,
-      "salt": 7355
+      "salt": 7355,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-gates",
@@ -298,7 +505,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 81,
       "separation": 35,
-      "salt": 7324
+      "salt": 7324,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-buried-streets",
@@ -309,7 +517,16 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 158,
       "separation": 68,
-      "salt": 7326
+      "salt": 7326,
+      "spreadChance": 0.3333333333333333
     }
-  ]
+  ],
+  "objects": [
+    "snippet/object-placer/rapids/lava",
+    "snippet/object-placer/river-arches/x",
+    "snippet/object-placer/river-arches/z",
+    "snippet/object-placer/river-arches/d",
+    "snippet/object-placer/river-arches/a"
+  ],
+  "shoreMinimumWidth": 5.0
 }

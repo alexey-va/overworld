@@ -23,9 +23,14 @@
   ],
   "generators": [
     {
-      "min": 20,
-      "max": 160,
-      "generator": "cliffs"
+      "generator": "mountain/alpine-spine",
+      "min": 50,
+      "max": 113
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 80
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite-gravel-cyan-terracotta",
@@ -121,23 +126,23 @@
   ],
   "terrain3D": {
     "enabled": true,
-    "seed": 30113,
-    "amplitude": 42,
-    "horizontalScale": 144,
-    "verticalScale": 48,
+    "seed": 812413,
+    "amplitude": 27,
+    "horizontalScale": 116,
+    "verticalScale": 236,
     "densityStyle": {
-      "style": "SIMPLEX"
+      "expression": "alpine-crest"
     },
-    "crackDepth": 4,
+    "crackDepth": 1,
     "crackWidth": 2.25,
     "crackScale": 336,
     "crackStyle": {
       "style": "SIMPLEX"
     },
-    "minimumSlope": 0.2,
-    "slopeFade": 0.8,
-    "fluidClearance": 8,
-    "fluidFade": 24
+    "minimumSlope": 0,
+    "slopeFade": 0.42,
+    "fluidClearance": 36,
+    "fluidFade": 46
   },
   "structures": [
     {
@@ -149,7 +154,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {
@@ -186,5 +192,6 @@
         "chance": 0.1
       }
     ]
-  }
+  },
+  "childShrinkFactor": 1.2
 }

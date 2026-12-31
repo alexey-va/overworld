@@ -16,7 +16,7 @@
       "foliageColor": "#859948"
     }
   ],
-  "rarity": 1,
+  "rarity": 3,
   "layers": [
     {
       "palette": [
@@ -37,22 +37,6 @@
   ],
   "proceduralObjects": {
     "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/sheaf-oak"
-        ],
-        "chance": 0.7,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
       {
         "place": [
           "procedural/trees/temperate/split-sheaf-oak"
@@ -157,5 +141,62 @@
       "max": 46
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
+  "objects": [
+    {
+      "place": [
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "procedural/trees/temperate/sheaf-oak",
+        "trees/oak/croak1",
+        "trees/oak/croak4",
+        "trees/oak/croak5",
+        "trees/oak/croak6",
+        "trees/oak/croak7",
+        "trees/oak/croak8",
+        "trees/oak/croak10",
+        "trees/oak/croak11",
+        "trees/oak/croak14",
+        "trees/oak/croak16"
+      ],
+      "chance": 0.7,
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      }
+    }
+  ]
 }

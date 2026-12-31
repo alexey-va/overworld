@@ -20,9 +20,9 @@
   ],
   "generators": [
     {
-      "generator": "mountain",
-      "max": 160,
-      "min": 22
+      "generator": "smooth-dunes",
+      "max": 80,
+      "min": 33
     }
   ],
   "wall": {
@@ -191,7 +191,26 @@
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp24-simplex-crack448",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30107,
+    "amplitude": 19,
+    "horizontalScale": 160,
+    "verticalScale": 44,
+    "densityStyle": {
+      "style": "SIMPLEX"
+    },
+    "crackDepth": 0,
+    "crackWidth": 2.25,
+    "crackScale": 448,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.3,
+    "slopeFade": 0.4,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
   "proceduralObjects": {
     "recipes": [
       {

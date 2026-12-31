@@ -23,9 +23,14 @@
   ],
   "generators": [
     {
-      "min": 12,
-      "max": 112,
-      "generator": "badlands"
+      "min": 84,
+      "max": 102,
+      "generator": "smooth-dunes"
+    },
+    {
+      "min": 1,
+      "max": 6,
+      "generator": "cracked-cliffs"
     }
   ],
   "biomeStyle": {
@@ -160,14 +165,14 @@
   "terrain3D": {
     "enabled": true,
     "seed": 30119,
-    "amplitude": 36,
-    "horizontalScale": 176,
-    "verticalScale": 52,
+    "amplitude": 12,
+    "horizontalScale": 240,
+    "verticalScale": 72,
     "densityStyle": {
       "style": "SIMPLEX",
       "zoom": 1.67
     },
-    "crackDepth": 3,
+    "crackDepth": 0,
     "crackWidth": 2,
     "crackScale": 392,
     "crackStyle": {

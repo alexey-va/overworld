@@ -1,0 +1,109 @@
+{
+  "name": "Tide · Sea",
+  "color": "#346983",
+  "rarity": 1,
+  "derivative": "minecraft:warm_ocean",
+  "vanillaDerivative": "minecraft:warm_ocean",
+  "customDerivitives": [
+    {
+      "id": "rc_tide_sea",
+      "temperature": 0.76,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#8BBFE4",
+      "fogColor": "#CCDFEB",
+      "waterColor": "#337D9C",
+      "waterFogColor": "#185553",
+      "grassColor": "#96AD58",
+      "foliageColor": "#779E45"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.61
+      },
+      "palette": [
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:clay"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 5,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.57
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 13,
+      "maxHeight": 23,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.08
+      },
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "entitySpawners": [
+    "codex/water/tropical-fish"
+  ]
+}

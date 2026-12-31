@@ -1,0 +1,41 @@
+{
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "name": "Grand Dunes · Slipfaces",
+  "color": "#DA4001",
+  "rarity": 1,
+  "derivative": "minecraft:desert",
+  "vanillaDerivative": "minecraft:desert",
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 20,
+      "max": 21
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 6,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:sand"
+        }
+      ]
+    },
+    {
+      "minHeight": 10,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        }
+      ]
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  }
+}

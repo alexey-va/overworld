@@ -172,7 +172,8 @@
       "spacing": 40,
       "separation": 20,
       "salt": 7422,
-      "underwater": true
+      "underwater": true,
+      "spreadChance": 0.3333333333333333
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "variables": [
+    {
+      "name": "bed",
+      "engineStreamValue": "HEIGHT"
+    },
+    {
+      "name": "head",
+      "engineStreamValue": "WATER_HEAD"
+    },
+    {
+      "name": "grain",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.185,
+        "seed": 515061
+      }
+    },
+    {
+      "name": "patch",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.51,
+        "seed": 346341
+      }
+    },
+    {
+      "name": "grade",
+      "engineStreamValue": "SLOPE"
+    }
+  ],
+  "expression": "(if(bed-head<-.5,if(grain<.58,0,if(grain>.73,2,1)),if(bed-head<.95+patch,if(grain<.48,0,if(grain<.64,2,3)),if(max(max(surfaceAt(x-2,y),surfaceAt(x+2,y)),max(surfaceAt(x,y-2),surfaceAt(x,y+2)))-bed>1.16+1.04*patch,if(grain<.16,4,if(grain>.84,5,3)),if(max(max(surfaceAt(x-2,y),surfaceAt(x+2,y)),max(surfaceAt(x,y-2),surfaceAt(x,y+2)))-bed>.63+.59*patch,if(grain<.29,8,if(grain>.77,9,6)),if(grade>5+grain,if(patch>.69,8,if(grain>.79,7,6)),if(grain>.79,7,6)))))))/9",
+  "functions": [
+    {
+      "name": "surfaceAt",
+      "engineStreamValue": "HEIGHT",
+      "args": 2
+    }
+  ]
+}

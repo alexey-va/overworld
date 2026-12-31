@@ -1,0 +1,154 @@
+{
+  "name": "Crimson Pools",
+  "color": "#9C2233",
+  "rarity": 1,
+  "derivative": "minecraft:crimson_forest",
+  "vanillaDerivative": "minecraft:mushroom_fields",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 3,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 0
+          }
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.48
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "seed": 621752,
+        "zoom": 0.27
+      },
+      "palette": [
+        {
+          "block": "minecraft:brown_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:granite",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:red_terracotta",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_sandstone"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_sand"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_crimson_pools",
+      "waterColor": "#ED101A",
+      "foliageColor": "#BD1925",
+      "waterFogColor": "#C21018",
+      "grassColor": "#D31620",
+      "fogColor": "#C41A1A",
+      "tags": [
+        "minecraft:allows_tropical_fish_spawns_at_any_height"
+      ],
+      "spawns": [
+        {
+          "type": "minecraft:tropical_fish",
+          "minCount": 8,
+          "maxCount": 8,
+          "weight": 25,
+          "group": "WATER_AMBIENT"
+        }
+      ]
+    }
+  ],
+  "entitySpawners": [
+    "codex/water/tropical-fish"
+  ]
+}

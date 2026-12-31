@@ -1,0 +1,290 @@
+{
+  "derivative": "minecraft:dripstone_caves",
+  "vanillaDerivative": "minecraft:dripstone_caves",
+  "caveMinDepthBelowSurface": 16,
+  "name": "Большая Найка",
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1
+    },
+    "zoom": 0.44,
+    "palette": [
+      {
+        "block": "minecraft:basalt",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:deepslate",
+        "weight": 9
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.37,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:calcite",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.53,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 9
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "ruscrafting44/carving/native-naica-hall/naica-blades-0",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-1",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-2",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-3",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-4",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-5",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-6",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-7",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-8",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-9",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-10",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-11",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-12",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-13",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-14",
+          "ruscrafting44/carving/native-naica-hall/naica-blades-15"
+        ],
+        "chance": 0.27,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-naica-hall/naica-fans-0",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-1",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-2",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-3",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-4",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-5",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-6",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-7",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-8",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-9",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-10",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-11",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-12",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-13",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-14",
+          "ruscrafting44/carving/native-naica-hall/naica-fans-15"
+        ],
+        "chance": 0.57,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-0",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-1",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-2",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-3",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-4",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-5",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-6",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-7",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-8",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-9",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-10",
+          "ruscrafting44/carving/native-naica-hall/naica-pendants-11"
+        ],
+        "chance": 0.29,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "CEILING_HANG",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-naica-hall/naica-drift-0",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-1",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-2",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-3",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-4",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-5",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-6",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-7",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-8",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-9",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-10",
+          "ruscrafting44/carving/native-naica-hall/naica-drift-11"
+        ],
+        "chance": 0.35,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.098,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 14
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.071,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 13
+          }
+        }
+      ]
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/native-naica-hall"
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "name": "Fuji Cherry Grove",
+  "color": "#D092AA",
+  "rarity": 1,
+  "derivative": "minecraft:cherry_grove",
+  "vanillaDerivative": "minecraft:cherry_grove",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "objects": [
+    {
+      "chance": 0.056,
+      "mode": "CENTER_STILT",
+      "rotation": {
+        "enabled": false
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "slopeCondition": {
+        "maximumSlope": 0.72
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:redstone_lamp"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:shroomlight"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:jungle_leaves"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:cherry_leaves"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:acacia_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:cherry_wood"
+              }
+            ]
+          }
+        }
+      ],
+      "place": [
+        "trees/lantern-sakura/em1",
+        "trees/lantern-sakura/em4",
+        "trees/lantern-sakura/em5",
+        "trees/lantern-sakura/em6"
+      ]
+    },
+    {
+      "chance": 0.35,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:cherry_wood"
+              }
+            ],
+            "style": {
+              "style": "VASCULAR_IRIS"
+            }
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_leaves"
+            },
+            {
+              "block": "minecraft:birch_leaves"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:cherry_leaves"
+              }
+            ]
+          }
+        }
+      ],
+      "place": [
+        "trees/oak/hoakgeneric3",
+        "trees/oak/hoakgeneric4",
+        "trees/oak/hoakgeneric5",
+        "trees/oak/hoakgeneric6",
+        "trees/oak/hoakgeneric7",
+        "trees/oak/hoakgeneric8",
+        "trees/oak/hoakgeneric9",
+        "trees/oak/hoakgeneric1",
+        "trees/oak/shoakgeneric3",
+        "trees/oak/shoakgeneric4",
+        "trees/oak/shoakgeneric5",
+        "trees/oak/shoakgeneric6",
+        "trees/oak/shoakgeneric7",
+        "trees/oak/shoakgeneric8",
+        "trees/oak/shoakgeneric9",
+        "trees/oak/shoakgeneric1",
+        "trees/oak/shoakgeneric2"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 0.86
+      }
+    },
+    {
+      "chance": 0.075,
+      "mode": "MIN_HEIGHT",
+      "density": 1,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:oak_leaves"
+            },
+            {
+              "block": "minecraft:birch_leaves"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:cherry_leaves"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:stripped_birch_log"
+            },
+            {
+              "block": "minecraft:stripped_birch_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:cherry_wood"
+              }
+            ]
+          }
+        }
+      ],
+      "place": [
+        "trees/sakura/genericsak1",
+        "trees/sakura/genericsak2",
+        "trees/sakura/genericsak3",
+        "trees/sakura/genericsak4",
+        "trees/sakura/genericsak5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "slopeCondition": {
+        "maximumSlope": 0.48
+      }
+    },
+    "snippet/object-placer/landmarks/shrub-patch",
+    "snippet/object-placer/clutter/sbush-paint-c0-6",
+    "snippet/object-placer/clutter/stump-paint-c0-075",
+    "snippet/object-placer/clutter/boulder-c0-135",
+    "snippet/object-placer/clutter/oakclutt-c0-17-dark-oak"
+  ],
+  "decorators": [
+    "snippet/decorator/grass/short-c0-6",
+    {
+      "chance": 0.03,
+      "zoom": 0.2,
+      "palette": [
+        {
+          "block": "minecraft:oak_leaves"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "zoom": 0.2,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.06,
+      "zoom": 0.2,
+      "palette": [
+        {
+          "block": "minecraft:allium"
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "variance": {
+        "style": "VASCULAR_IRIS"
+      },
+      "zoom": 0.2,
+      "palette": [
+        {
+          "block": "minecraft:pink_petals"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "zoom": 0.2,
+      "palette": [
+        {
+          "block": "minecraft:cobblestone_slab"
+        }
+      ]
+    },
+    "snippet/decorator/shrubs/bush"
+  ],
+  "wall": "snippet/biome-palette/wall/stone-andesite"
+}

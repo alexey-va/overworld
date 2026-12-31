@@ -20,9 +20,14 @@
   ],
   "generators": [
     {
-      "min": 29,
-      "max": 63,
-      "generator": "upland"
+      "min": 88,
+      "max": 157,
+      "generator": "mountain"
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 60
     }
   ],
   "layers": [
@@ -130,12 +135,12 @@
   "childShrinkFactor": 1,
   "terrain3D": {
     "enabled": true,
-    "seed": 30109,
-    "amplitude": 24,
-    "horizontalScale": 160,
-    "verticalScale": 48,
+    "seed": 812413,
+    "amplitude": 27,
+    "horizontalScale": 116,
+    "verticalScale": 236,
     "densityStyle": {
-      "style": "NOWHERE"
+      "expression": "alpine-crest"
     },
     "crackDepth": 0,
     "crackWidth": 2.25,
@@ -143,10 +148,10 @@
     "crackStyle": {
       "style": "SIMPLEX"
     },
-    "minimumSlope": 1.0,
+    "minimumSlope": 0,
     "slopeFade": 0.6,
-    "fluidClearance": 8,
-    "fluidFade": 24
+    "fluidClearance": 36,
+    "fluidFade": 46
   },
   "structures": [
     {
@@ -157,7 +162,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

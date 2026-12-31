@@ -1,6 +1,6 @@
 {
-  "minHeight": 400,
-  "maxHeight": 767,
+  "minHeight": 336,
+  "maxHeight": 703,
   "heightDistribution": "UNIFORM",
   "surfaceClearance": 0,
   "minPerChunk": 60,

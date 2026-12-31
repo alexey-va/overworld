@@ -1,0 +1,292 @@
+{
+  "derivative": "minecraft:dripstone_caves",
+  "vanillaDerivative": "minecraft:dripstone_caves",
+  "caveMinDepthBelowSurface": 16,
+  "name": "Кварцевая галерея",
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1
+    },
+    "zoom": 0.55,
+    "palette": [
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:deepslate",
+        "weight": 8
+      },
+      {
+        "block": "minecraft:stone",
+        "weight": 4
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.43,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 4
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.48,
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 5
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-0",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-1",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-2",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-3",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-4",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-5",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-6",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-7",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-8",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-9",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-10",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-11",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-12",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-13",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-14",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-prisms-15"
+        ],
+        "chance": 0.42,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-0",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-1",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-2",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-3",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-4",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-5",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-6",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-7",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-8",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-9",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-10",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-reefs-11"
+        ],
+        "chance": 0.48,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-0",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-1",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-2",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-3",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-4",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-5",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-6",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-7",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-8",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-9",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-10",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-needles-11"
+        ],
+        "chance": 0.23,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "CEILING_HANG",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-0",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-1",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-2",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-3",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-4",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-5",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-6",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-7",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-8",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-9",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-10",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-11",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-12",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-13",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-14",
+          "ruscrafting44/carving/native-quartz-gallery/gallery-wall-15"
+        ],
+        "chance": 0.85,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "wallCrystal": true,
+        "caveAnchorMode": "CENTER"
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.106,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 14
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.091,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 13
+          }
+        }
+      ]
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/native-quartz-gallery"
+  ]
+}

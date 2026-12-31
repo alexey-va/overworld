@@ -1,21 +1,92 @@
 {
   "name": "Swamp",
   "color": "#69943C",
-  "rarity": 2,
+  "rarity": 4,
   "hydrologyPolicy": {
     "rainfall": 1.8,
     "pondDensity": 2.0
   },
   "landBiomes": [
     "swamp/roofed-forest",
+    "swamp/roofed-forest",
+    "swamp/roofed-forest",
+    "swamp/roofed-forest",
+    "swamp/sea/lake",
+    "swamp/sea/lake",
+    "swamp/sea/lake",
     "swamp/sea/lake",
     "swamp/roofed-wayward",
+    "swamp/roofed-wayward",
+    "swamp/roofed-wayward",
+    "swamp/roofed-wayward",
     "swamp/marsh",
+    "swamp/marsh",
+    "swamp/marsh",
+    "swamp/marsh",
+    "swamp/willow-forest",
+    "swamp/willow-forest",
+    "swamp/willow-forest",
+    "swamp/willow-forest",
+    "mist/hollow",
+    "mist/hollow",
+    "mist/hollow",
+    "mist/hollow",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "mist/hollow",
+    "mist/hollow",
+    "mist/hollow",
+    "mist/hollow",
+    "swamp/cambian-drift",
+    "swamp/cambian-drift",
+    "swamp/cambian-drift",
     "swamp/cambian-drift",
     "swamp/swamp-forest",
+    "swamp/swamp-forest",
+    "swamp/swamp-forest",
+    "swamp/swamp-forest",
+    "swamp/willow-forest",
+    "mist/hollow",
+    "mist/hollow",
     "swamp/willow-forest",
     "swamp/creaks",
-    "vanilla/mangrove_swamp"
+    "swamp/creaks",
+    "swamp/creaks",
+    "swamp/creaks",
+    "vanilla/mangrove_swamp",
+    "vanilla/mangrove_swamp",
+    "vanilla/mangrove_swamp",
+    "vanilla/mangrove_swamp",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows",
+    "swamp/whitewater-willows"
   ],
   "caveBiomes": [
     {
@@ -33,6 +104,22 @@
     {
       "biome": "carving/drip-lite",
       "weight": 150
+    },
+    {
+      "biome": "carving/waitomo",
+      "weight": 280
+    },
+    {
+      "biome": "carving/vault-inverted",
+      "weight": 280
+    },
+    {
+      "biome": "carving/vault-sea",
+      "weight": 280
+    },
+    {
+      "biome": "carving/vault-drowned",
+      "weight": 280
     }
   ],
   "shoreBiomes": [
@@ -43,7 +130,7 @@
     "swamp/swamp-mangrove-lake",
     "swamp/sea/ocean-tree"
   ],
-  "landBiomeZoom": 2,
+  "landBiomeZoom": 3.14,
   "shoreHeightMin": 1.2,
   "shoreHeightMax": 3,
   "shoreHeightZoom": 3.14,
@@ -96,7 +183,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -107,7 +195,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-crypts",
@@ -117,7 +206,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 153,
       "separation": 65,
-      "salt": 7306
+      "salt": 7306,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-dungeons",
@@ -129,7 +219,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 200,
       "separation": 86,
-      "salt": 7310
+      "salt": 7310,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-ruins",
@@ -154,7 +245,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 16,
       "separation": 7,
-      "salt": 7311
+      "salt": 7311,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-hamlets",
@@ -164,7 +256,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -174,7 +267,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-castles",
@@ -184,7 +278,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 191,
       "separation": 82,
-      "salt": 7309
+      "salt": 7309,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-bog-huts",
@@ -195,7 +290,8 @@
       "spacing": 74,
       "separation": 31,
       "salt": 7322,
-      "allowWater": true
+      "allowWater": true,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-mansions",
@@ -207,7 +303,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 168,
       "separation": 72,
-      "salt": 7334
+      "salt": 7334,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-proving-halls",
@@ -217,7 +314,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 98,
       "separation": 42,
-      "salt": 7351
+      "salt": 7351,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-lost-mines",
@@ -227,7 +325,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 66,
       "separation": 28,
-      "salt": 7352
+      "salt": 7352,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-buried-keeps",
@@ -237,7 +336,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 192,
       "separation": 83,
-      "salt": 7353
+      "salt": 7353,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-silent-cities",
@@ -246,12 +346,13 @@
         "generated/silent-city/ashen-silent-city"
       ],
       "anchor": "HEIGHT_BAND",
-      "minHeight": -222,
-      "maxHeight": -200,
+      "minHeight": -158,
+      "maxHeight": -136,
       "distribution": "RANDOM_SPREAD",
       "spacing": 47,
       "separation": 20,
-      "salt": 7354
+      "salt": 7354,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sunless-mines",
@@ -264,7 +365,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 39,
       "separation": 17,
-      "salt": 7355
+      "salt": 7355,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-gates",
@@ -274,7 +376,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 81,
       "separation": 35,
-      "salt": 7324
+      "salt": 7324,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-oddities",
@@ -286,7 +389,42 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 136,
       "separation": 58,
-      "salt": 7381
+      "salt": 7381,
+      "spreadChance": 0.3333333333333333
     }
+  ],
+  "objects": [
+    {
+      "chance": 0.015,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "structures/swampforearm1",
+        "structures/swampforearm2",
+        "structures/swampforearm3",
+        "structures/swampforearm4",
+        "structures/swampforearm5"
+      ],
+      "mode": "MIN_HEIGHT",
+      "translate": {
+        "x": 0,
+        "y": -10,
+        "z": 0,
+        "yRandom": -10
+      },
+      "carvingSupport": "SURFACE_ONLY"
+    },
+    "snippet/object-placer/rapids/lava",
+    "snippet/object-placer/river-arches/x",
+    "snippet/object-placer/river-arches/z",
+    "snippet/object-placer/river-arches/d",
+    "snippet/object-placer/river-arches/a"
   ]
 }

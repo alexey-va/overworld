@@ -1,0 +1,203 @@
+{
+  "name": "Базальтовый орган",
+  "rarity": 1,
+  "derivative": "minecraft:dripstone_caves",
+  "vanillaDerivative": "minecraft:dripstone_caves",
+  "caveMinDepthBelowSurface": 16,
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1.67,
+      "fracture": {
+        "style": "IRIS",
+        "zoom": 0.6,
+        "multiplier": 25
+      }
+    },
+    "zoom": 5.3,
+    "palette": [
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:blackstone",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:deepslate",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 3
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.67,
+        "fracture": {
+          "style": "IRIS",
+          "zoom": 0.6,
+          "multiplier": 25
+        }
+      },
+      "zoom": 4.5,
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.67,
+        "fracture": {
+          "style": "IRIS",
+          "zoom": 0.6,
+          "multiplier": 25
+        }
+      },
+      "zoom": 5,
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "rocks/vault/organ/flute",
+        "rocks/vault/organ/vent",
+        "rocks/vault/organ/tremolo"
+      ],
+      "chance": 0.76,
+      "density": 1,
+      "carvingSupport": "CARVING_ONLY",
+      "caveAnchorMode": "FLOOR",
+      "mode": "ORGANIC_STILT",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "stiltSettings": {
+        "organicMaxScan": 3,
+        "organicJitter": 0,
+        "organicScratch": 0
+      },
+      "bottom": true,
+      "translate": {
+        "y": -1
+      }
+    },
+    {
+      "place": [
+        "rocks/vault/organ/octave",
+        "rocks/vault/organ/chorus"
+      ],
+      "chance": 0.3,
+      "density": 1,
+      "carvingSupport": "CARVING_ONLY",
+      "caveAnchorMode": "FLOOR",
+      "mode": "ORGANIC_STILT",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "stiltSettings": {
+        "organicMaxScan": 3,
+        "organicJitter": 0,
+        "organicScratch": 0
+      },
+      "bottom": true,
+      "translate": {
+        "y": -1
+      }
+    }
+  ],
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.033,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "weight": 1,
+          "data": {
+            "down": true
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.05,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "weight": 1,
+          "data": {
+            "up": true
+          }
+        }
+      ]
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/vault-organ"
+  ]
+}

@@ -194,7 +194,26 @@
       ]
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp18-simplex-crack416",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30103,
+    "amplitude": 10,
+    "horizontalScale": 160,
+    "verticalScale": 40,
+    "densityStyle": {
+      "style": "SIMPLEX"
+    },
+    "crackDepth": 0,
+    "crackWidth": 2,
+    "crackScale": 416,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.28,
+    "slopeFade": 0.4,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
   "proceduralObjects": {
     "recipes": [
       {
@@ -229,5 +248,6 @@
         "chance": 0.25
       }
     ]
-  }
+  },
+  "childShrinkFactor": 1.1
 }

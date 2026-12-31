@@ -3,7 +3,7 @@
     "enabled": true,
     "verticalRange": {
       "min": 6,
-      "max": 640
+      "max": 576
     },
     "baseDensityStyle": {
       "style": "SIMPLEX",
@@ -11,16 +11,16 @@
     },
     "detailDensityStyle": {
       "style": "IRIS",
-      "zoom": 1.1546
+      "zoom": 1.15456
     },
     "warpStyle": {
       "style": "SIMPLEX",
+      "zoom": 0.5845,
       "fracture": {
         "style": "IRIS",
         "zoom": 0.6,
         "multiplier": 25
-      },
-      "zoom": 0.5845
+      }
     },
     "baseWeight": 0.828,
     "detailWeight": 0.12,
@@ -30,26 +30,26 @@
       "max": -0.092,
       "style": {
         "style": "SIMPLEX",
+        "zoom": 1.34602,
         "fracture": {
           "style": "IRIS",
           "zoom": 0.6,
           "multiplier": 25
-        },
-        "zoom": 1.346
+        }
       }
     },
-    "thresholdBias": 0.215,
+    "thresholdBias": 0.16,
     "sampleStep": 2,
     "surfaceClearance": 8,
     "allowSurfaceBreak": false,
     "surfaceBreakStyle": {
       "style": "SIMPLEX",
+      "zoom": 1.3527,
       "fracture": {
         "style": "IRIS",
         "zoom": 0.6,
         "multiplier": 25
-      },
-      "zoom": 1.3527
+      }
     },
     "surfaceBreakNoiseThreshold": 0.9,
     "surfaceBreakDepth": 8,
@@ -73,7 +73,7 @@
         "threshold": 0.02,
         "verticalRange": {
           "min": 10,
-          "max": 620
+          "max": 556
         },
         "invert": false
       },
@@ -86,12 +86,14 @@
         "threshold": 0.18,
         "verticalRange": {
           "min": 20,
-          "max": 520
+          "max": 456
         },
         "invert": false
       }
     ],
     "verticalEdgeFade": 40,
-    "verticalEdgeFadeStrength": 0.28
+    "verticalEdgeFadeStrength": 0.28,
+    "minCarveCells": 8,
+    "recoveryThresholdBoost": 0.07
   }
 }

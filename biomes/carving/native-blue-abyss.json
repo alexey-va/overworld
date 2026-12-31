@@ -1,0 +1,250 @@
+{
+  "derivative": "minecraft:dripstone_caves",
+  "vanillaDerivative": "minecraft:dripstone_caves",
+  "caveMinDepthBelowSurface": 16,
+  "name": "Синяя бездна",
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1
+    },
+    "zoom": 0.34,
+    "palette": [
+      {
+        "block": "minecraft:deepslate",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:cyan_terracotta",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:warped_wart_block",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:dark_prismarine",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:cyan_concrete",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:andesite",
+        "weight": 5
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.22,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:dark_prismarine",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:cyan_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:calcite",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 6
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1
+      },
+      "zoom": 0.34,
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:dark_prismarine",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:cyan_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 6
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-0",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-1",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-2",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-3",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-4",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-5",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-6",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-7",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-8",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-9",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-10",
+          "ruscrafting44/carving/native-blue-abyss/celadon-teeth-11"
+        ],
+        "chance": 0.32,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-0",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-1",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-2",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-3",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-4",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-5",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-6",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-7",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-8",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-9",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-10",
+          "ruscrafting44/carving/native-blue-abyss/hanging-celadon-11"
+        ],
+        "chance": 0.81,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "CEILING_HANG",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.065,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 12
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.057,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:light",
+          "weight": 1,
+          "data": {
+            "level": 12
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "NONE",
+      "chance": 0.012,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 1
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      }
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/native-blue-abyss"
+  ]
+}

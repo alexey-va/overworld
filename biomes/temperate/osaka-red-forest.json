@@ -261,7 +261,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sites",
@@ -275,7 +276,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -285,7 +287,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-ruins",
@@ -306,7 +309,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 16,
       "separation": 7,
-      "salt": 7311
+      "salt": 7311,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -316,7 +320,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-walled-towns",
@@ -326,7 +331,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 238,
       "separation": 102,
-      "salt": 7308
+      "salt": 7308,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-castles",
@@ -336,78 +342,150 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 191,
       "separation": 82,
-      "salt": 7309
+      "salt": 7309,
+      "spreadChance": 0.3333333333333333
     }
   ],
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/red-maple"
-        ],
-        "chance": 0.6,
-        "density": 2,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
+  "objects": [
+    {
+      "chance": 0.02,
+      "mode": "CENTER_STILT",
+      "rotation": {
+        "enabled": false
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "slopeCondition": {
+        "maximumSlope": 0.5
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:redstone_lamp"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:shroomlight"
+              }
+            ]
           }
         }
+      ],
+      "place": [
+        "trees/lantern-sakura/em1",
+        "trees/lantern-sakura/em4",
+        "trees/lantern-sakura/em5",
+        "trees/lantern-sakura/em6"
+      ]
+    },
+    {
+      "chance": 0.1,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/temperate/tall-red-maple"
-        ],
-        "chance": 0.95,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
+      "place": [
+        "trees/oak/hoakgeneric3",
+        "trees/oak/hoakgeneric4",
+        "trees/oak/hoakgeneric5",
+        "trees/oak/hoakgeneric6",
+        "trees/oak/hoakgeneric7",
+        "trees/oak/hoakgeneric8",
+        "trees/oak/hoakgeneric9",
+        "trees/oak/hoakgeneric1",
+        "trees/oak/shoakgeneric3",
+        "trees/oak/shoakgeneric4",
+        "trees/oak/shoakgeneric5",
+        "trees/oak/shoakgeneric6",
+        "trees/oak/shoakgeneric7",
+        "trees/oak/shoakgeneric8",
+        "trees/oak/shoakgeneric9",
+        "trees/oak/shoakgeneric1",
+        "trees/oak/shoakgeneric2"
+      ]
+    },
+    {
+      "mode": "PAINT",
+      "chance": 0.008,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/temperate/young-red-maple"
-        ],
-        "chance": 0.3,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
+      "place": [
+        "clutter/camp1",
+        "clutter/camp4",
+        "clutter/camp5",
+        "clutter/camp3"
+      ]
+    },
+    {
+      "chance": 0.155,
+      "mode": "CENTER_HEIGHT",
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/rocks/woodland/outcrop"
-        ],
-        "chance": 0.04
-      },
-      {
-        "place": [
-          "procedural/rocks/woodland/river-stones"
-        ],
-        "chance": 0.06
-      },
-      {
-        "place": [
-          "procedural/undergrowth/temperate/mossy-log"
-        ],
-        "chance": 0.05
+      "place": [
+        "trees/rose-crowns/genericsak1",
+        "trees/rose-crowns/genericsak2",
+        "trees/rose-crowns/genericsak3",
+        "trees/rose-crowns/genericsak4",
+        "trees/rose-crowns/genericsak5"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -2,
+        "z": 0
       }
-    ]
-  }
+    },
+    {
+      "chance": 0.003,
+      "mode": "MIN_HEIGHT",
+      "translate": {
+        "y": -1
+      },
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "clutter/obelisk1",
+        "clutter/obelisk2",
+        "clutter/obelisk3",
+        "clutter/obelisk4",
+        "clutter/obelisk5",
+        "clutter/obelisk6",
+        "clutter/obelisk7"
+      ]
+    },
+    "snippet/object-placer/clutter/literalgarbage-c0-001",
+    "snippet/object-placer/clutter/pumpkins-paint-c0-008"
+  ]
 }

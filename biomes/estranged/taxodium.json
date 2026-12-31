@@ -20,14 +20,14 @@
   ],
   "generators": [
     {
-      "generator": "fen",
-      "max": 15,
-      "min": 5
+      "generator": "smooth-dunes",
+      "min": 9,
+      "max": 23
     },
     {
-      "generator": "rare-hills",
-      "max": 36,
-      "min": 0
+      "generator": "plain",
+      "min": 0,
+      "max": 5
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite-cobble",
@@ -292,7 +292,8 @@
       "spacing": 74,
       "separation": 31,
       "salt": 7322,
-      "allowWater": true
+      "allowWater": true,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-oddities",
@@ -303,7 +304,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 136,
       "separation": 58,
-      "salt": 7381
+      "salt": 7381,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sites",
@@ -320,7 +322,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -331,7 +334,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     }
   ]
 }

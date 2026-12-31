@@ -1,0 +1,264 @@
+{
+  "seed": 624853,
+  "variants": 12,
+  "joined": true,
+  "rootRole": "wood",
+  "canopyRole": "needles",
+  "rootExtension": 5,
+  "params": [
+    {
+      "name": "height",
+      "value": [
+        13,
+        22
+      ],
+      "whole": true
+    },
+    {
+      "name": "spread",
+      "value": [
+        0.86,
+        0.98
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:spruce_wood"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:yellow_poplar_leaves",
+      "rules": [
+        {
+          "block": "minecraft:orange_poplar_leaves",
+          "chance": 0.095,
+          "pattern": "PATCHES",
+          "scale": 2.2
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": {
+          "param": "height"
+        },
+        "radius": 0.5,
+        "lean": [
+          0,
+          3
+        ],
+        "sway": 0.26
+      },
+      "children": [
+        {
+          "at": 0.25,
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "spread",
+              "times": 4.11
+            },
+            "height": {
+              "param": "height",
+              "times": 0.14,
+              "plus": 0
+            },
+            "depth": 0.68,
+            "roughness": 0.14,
+            "jitter": 0.16,
+            "profile": [
+              [
+                0,
+                0.88
+              ],
+              [
+                0.17,
+                1
+              ],
+              [
+                0.45,
+                0.685
+              ],
+              [
+                0.77,
+                0.35
+              ],
+              [
+                1,
+                0.2
+              ]
+            ]
+          }
+        },
+        {
+          "at": 0.44,
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "spread",
+              "times": 3.65
+            },
+            "height": {
+              "param": "height",
+              "times": 0.14,
+              "plus": 0
+            },
+            "depth": 0.68,
+            "roughness": 0.14,
+            "jitter": 0.16,
+            "profile": [
+              [
+                0,
+                0.88
+              ],
+              [
+                0.17,
+                1
+              ],
+              [
+                0.45,
+                0.685
+              ],
+              [
+                0.77,
+                0.35
+              ],
+              [
+                1,
+                0.2
+              ]
+            ]
+          }
+        },
+        {
+          "at": 0.625,
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "spread",
+              "times": 3.07
+            },
+            "height": {
+              "param": "height",
+              "times": 0.14,
+              "plus": 0
+            },
+            "depth": 0.68,
+            "roughness": 0.14,
+            "jitter": 0.16,
+            "profile": [
+              [
+                0,
+                0.88
+              ],
+              [
+                0.17,
+                1
+              ],
+              [
+                0.45,
+                0.685
+              ],
+              [
+                0.77,
+                0.35
+              ],
+              [
+                1,
+                0.2
+              ]
+            ]
+          }
+        },
+        {
+          "at": 0.805,
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": {
+              "param": "spread",
+              "times": 2.45
+            },
+            "height": {
+              "param": "height",
+              "times": 0.14,
+              "plus": 0
+            },
+            "depth": 0.68,
+            "roughness": 0.14,
+            "jitter": 0.16,
+            "profile": [
+              [
+                0,
+                0.88
+              ],
+              [
+                0.17,
+                1
+              ],
+              [
+                0.45,
+                0.685
+              ],
+              [
+                0.77,
+                0.35
+              ],
+              [
+                1,
+                0.2
+              ]
+            ]
+          }
+        },
+        {
+          "at": 1,
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": 1.44,
+            "height": 2.05,
+            "depth": 2,
+            "roughness": 0.06,
+            "profile": [
+              [
+                0,
+                0.52
+              ],
+              [
+                0.29,
+                1
+              ],
+              [
+                0.5,
+                0.87
+              ],
+              [
+                1,
+                0.09
+              ]
+            ]
+          }
+        },
+        {
+          "at": 1,
+          "role": "needles",
+          "mode": "ADD",
+          "stem": {
+            "length": 3,
+            "radius": 0.5,
+            "pitch": 90
+          }
+        }
+      ]
+    }
+  ]
+}

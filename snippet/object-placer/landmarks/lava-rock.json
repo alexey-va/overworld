@@ -1,0 +1,54 @@
+{
+  "chance": 0.62,
+  "density": 3,
+  "mode": "CENTER_HEIGHT",
+  "rotation": {
+    "yAxis": {
+      "min": 0,
+      "max": 270,
+      "interval": 90,
+      "enabled": true
+    },
+    "enabled": true
+  },
+  "place": [
+    "clutter/stoneclutt1",
+    "clutter/stoneclutt2",
+    "clutter/stoneclutt3",
+    "clutter/stoneclutt4",
+    "clutter/stoneclutt5",
+    "clutter/stoneclutt6",
+    "clutter/stoneclutt7"
+  ],
+  "translate": {
+    "x": 0,
+    "z": 0,
+    "y": -1
+  },
+  "carvingSupport": "SURFACE_ONLY",
+  "edit": [
+    {
+      "find": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "replace": {
+        "palette": [
+          {
+            "block": "minecraft:blackstone"
+          },
+          {
+            "block": "minecraft:basalt"
+          },
+          {
+            "block": "minecraft:smooth_basalt"
+          }
+        ]
+      }
+    }
+  ]
+}

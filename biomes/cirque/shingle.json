@@ -1,0 +1,209 @@
+{
+  "name": "Cirque · Moraine",
+  "color": "#BFB1A3",
+  "rarity": 1,
+  "derivative": "minecraft:stony_shore",
+  "vanillaDerivative": "minecraft:stony_shore",
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:clay"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.68
+      },
+      "zoom": 0.75,
+      "slopeCondition": {
+        "maximumSlope": 2.1
+      }
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.91
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 7,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.6
+      },
+      "zoom": 0.75
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 24,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.4
+      },
+      "zoom": 0.75
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_cirque_shingle",
+      "temperature": 0.43,
+      "humidity": 0.57,
+      "downfallType": "rain",
+      "skyColor": "#89AFEB",
+      "fogColor": "#FFE0AE",
+      "waterColor": "#58DFCF",
+      "waterFogColor": "#2D9B99",
+      "grassColor": "#C79742",
+      "foliageColor": "#EDB639"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chance": 0.27,
+  "density": 2,
+  "mode": "CENTER_HEIGHT",
+  "rotation": {
+    "yAxis": {
+      "min": 0,
+      "max": 270,
+      "interval": 90,
+      "enabled": true
+    },
+    "enabled": true
+  },
+  "place": [
+    "clutter/spikestone1",
+    "clutter/spikestone2",
+    "clutter/spikestone3",
+    "clutter/spikestone4",
+    "clutter/spikestone5",
+    "clutter/spikestone6",
+    "clutter/spikestone7",
+    "clutter/spikestone8"
+  ],
+  "translate": {
+    "y": -2
+  },
+  "carvingSupport": "SURFACE_ONLY",
+  "edit": [
+    {
+      "find": [
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "replace": {
+        "palette": [
+          {
+            "block": "minecraft:basalt"
+          },
+          {
+            "block": "minecraft:smooth_basalt"
+          },
+          {
+            "block": "minecraft:basalt"
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "name": "Cloud Forest Crags",
+  "color": "#626B68",
+  "rarity": 10,
+  "derivative": "minecraft:bamboo_jungle",
+  "vanillaDerivative": "minecraft:bamboo_jungle",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 15,
+      "max": 35
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 15
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.86
+      },
+      "zoom": 2.13,
+      "slopeCondition": {
+        "maximumSlope": 6.74
+      }
+    },
+    {
+      "minHeight": 8,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:cobblestone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 15,
+      "maxHeight": 15,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:mossy_cobblestone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 12,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:cobblestone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:mossy_cobblestone"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:tuff"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:cobblestone"
+      },
+      {
+        "block": "minecraft:stone"
+      },
+      {
+        "block": "minecraft:andesite"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "chance": 0.26,
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "trees/mixed/amynormal1",
+        "trees/mixed/amynormal2",
+        "trees/mixed/amynormal3",
+        "trees/mixed/amynormal4",
+        "trees/mixed/amynormal5",
+        "trees/mixed/amynormal6",
+        "trees/mixed/amynormal8",
+        "trees/mixed/amynormal12"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "density": 1,
+      "carvingSupport": "SURFACE_ONLY",
+      "mode": "CENTER_STILT",
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block"
+      ],
+      "stiltSettings": {
+        "yMax": 2,
+        "overStilt": 1,
+        "yRand": 0,
+        "exclude": [
+          "minecraft:oak_leaves",
+          "minecraft:jungle_leaves"
+        ]
+      },
+      "slopeCondition": {
+        "maximumSlope": 2.8
+      }
+    },
+    {
+      "mode": "PAINT",
+      "place": [
+        "clutter/sbush2",
+        "clutter/sbush3",
+        "clutter/sbush2",
+        "clutter/sbush1"
+      ],
+      "chance": 0.7,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": -360,
+          "max": 360
+        }
+      },
+      "density": 2,
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:mossy_cobblestone",
+        "minecraft:tuff"
+      ],
+      "slopeCondition": {
+        "maximumSlope": 5.46
+      }
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.089,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 6.74
+      }
+    },
+    {
+      "chance": 0.054,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ],
+      "slopeCondition": {
+        "maximumSlope": 6.74
+      }
+    },
+    "snippet/decorator/shrubs/bush"
+  ]
+}

@@ -20,9 +20,9 @@
   ],
   "generators": [
     {
-      "min": 21,
-      "max": 220,
-      "generator": "ridges"
+      "min": 66,
+      "max": 126,
+      "generator": "mountain"
     }
   ],
   "wall": "snippet/biome-palette/wall/jungle-wood-leaves",
@@ -131,7 +131,7 @@
   "terrain3D": {
     "enabled": true,
     "seed": 30113,
-    "amplitude": 42,
+    "amplitude": 28,
     "horizontalScale": 144,
     "verticalScale": 44,
     "densityStyle": {

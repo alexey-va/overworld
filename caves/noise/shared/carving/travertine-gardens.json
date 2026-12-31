@@ -10,7 +10,7 @@
     "allowLava": false,
     "verticalRange": {
       "min": 0,
-      "max": 700
+      "max": 636
     },
     "allowSurfaceBreak": false,
     "surfaceClearance": 8

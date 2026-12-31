@@ -23,9 +23,14 @@
   ],
   "generators": [
     {
-      "generator": "ridges",
-      "max": 225,
-      "min": 16
+      "generator": "mountain",
+      "max": 180,
+      "min": 80
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 78
     }
   ],
   "biomeStyle": {
@@ -75,7 +80,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-hamlets",
@@ -86,7 +92,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -97,7 +104,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-ruined-towns",
@@ -108,7 +116,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 175,
       "separation": 75,
-      "salt": 7304
+      "salt": 7304,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-forts",
@@ -119,7 +128,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 198,
       "separation": 85,
-      "salt": 7305
+      "salt": 7305,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-walled-towns",
@@ -131,7 +141,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 238,
       "separation": 102,
-      "salt": 7308
+      "salt": 7308,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-desert-castles",
@@ -143,7 +154,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 99,
       "separation": 42,
-      "salt": 7312
+      "salt": 7312,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-crypts",
@@ -153,7 +165,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 153,
       "separation": 65,
-      "salt": 7306
+      "salt": 7306,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-dungeons",
@@ -164,7 +177,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 200,
       "separation": 86,
-      "salt": 7310
+      "salt": 7310,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-mines",
@@ -174,7 +188,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-outposts",
@@ -184,7 +199,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 151,
       "separation": 65,
-      "salt": 7331
+      "salt": 7331,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-pyramids",
@@ -194,7 +210,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 78,
       "separation": 34,
-      "salt": 7332
+      "salt": 7332,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-wells",
@@ -204,7 +221,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 64,
       "separation": 28,
-      "salt": 7323
+      "salt": 7323,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

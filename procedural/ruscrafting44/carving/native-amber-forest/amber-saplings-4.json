@@ -1,0 +1,158 @@
+{
+  "variants": 1,
+  "rootRole": "root",
+  "canopyRole": "furniture",
+  "rootExtension": 0,
+  "leafDecay": false,
+  "materials": [
+    {
+      "role": "root",
+      "block": "minecraft:polished_basalt[axis=y]"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:yellow_stained_glass"
+    },
+    {
+      "role": "woodb",
+      "block": "minecraft:polished_basalt[axis=x]"
+    },
+    {
+      "role": "woodc",
+      "block": "minecraft:polished_basalt[axis=y]"
+    },
+    {
+      "role": "woodd",
+      "block": "minecraft:polished_basalt[axis=z]"
+    }
+  ],
+  "parts": [
+    {
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "R",
+            "role": "root"
+          },
+          {
+            "symbol": "L",
+            "role": "furniture"
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:orange_stained_glass"
+            }
+          },
+          {
+            "symbol": "B",
+            "role": "woodb"
+          },
+          {
+            "symbol": "C",
+            "role": "woodc"
+          },
+          {
+            "symbol": "D",
+            "role": "woodd"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              "",
+              "R",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "C",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "C",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "C",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              " B",
+              "C",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "  L",
+              "  B",
+              "  A",
+              " C",
+              " D",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              " L",
+              "LC",
+              "ADL",
+              "D",
+              "A"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              " L",
+              "",
+              " D",
+              " D"
+            ]
+          }
+        ]
+      },
+      "joined": false,
+      "offset": {
+        "x": 1,
+        "z": 1
+      }
+    }
+  ]
+}

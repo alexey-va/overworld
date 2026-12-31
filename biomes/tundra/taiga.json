@@ -129,7 +129,7 @@
       ]
     }
   ],
-  "childShrinkFactor": 2.4,
+  "childShrinkFactor": 1.12,
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
   "children": [
     "tundra/russet-poplar-woods"
@@ -143,7 +143,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 151,
       "separation": 65,
-      "salt": 7331
+      "salt": 7331,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-oddities",
@@ -153,7 +154,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 136,
       "separation": 58,
-      "salt": 7381
+      "salt": 7381,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {
@@ -162,7 +164,7 @@
         "place": [
           "procedural/trees/tundra/skirted-fir"
         ],
-        "chance": 0.2,
+        "chance": 0.29,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -178,7 +180,7 @@
         "place": [
           "procedural/trees/tundra/weeping-birch"
         ],
-        "chance": 0.13,
+        "chance": 0.04,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -225,5 +227,9 @@
         "chance": 0.03
       }
     ]
+  },
+  "childStyle": {
+    "style": "CELLULAR_IRIS",
+    "zoom": 1.65
   }
 }

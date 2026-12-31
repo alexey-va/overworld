@@ -1,0 +1,104 @@
+{
+  "name": "Flower Banks",
+  "color": "#92A557",
+  "rarity": 7,
+  "derivative": "minecraft:plains",
+  "vanillaDerivative": "minecraft:plains",
+  "generators": [
+    {
+      "generator": "plain",
+      "min": 3,
+      "max": 9
+    },
+    {
+      "generator": "fields/poppies-hollows",
+      "min": 0,
+      "max": 2
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "objects": [
+    {
+      "chance": 0.125,
+      "place": [
+        "clutter/oakshrub1",
+        "clutter/oakshrub2",
+        "clutter/oakshrub3"
+      ],
+      "translate": {
+        "y": -1
+      }
+    },
+    "snippet/object-placer/clutter/sbush-paint-c0-6",
+    "snippet/object-placer/clutter/boulder-c0-135"
+  ],
+  "decorators": [
+    {
+      "chance": 0.035,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.15,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    "snippet/decorator/flowers/oxeye-tulip-lily-c0-003",
+    {
+      "chance": 0.35,
+      "palette": [
+        {
+          "block": "minecraft:dandelion"
+        },
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:rose_bush"
+        }
+      ]
+    },
+    "snippet/decorator/flowers/wildflowers",
+    "snippet/decorator/shrubs/bush"
+  ],
+  "wall": "snippet/biome-palette/wall/stone-andesite",
+  "effects": [
+    {
+      "interval": 250,
+      "chance": 5,
+      "particleEffect": "TOTEM_OF_UNDYING",
+      "particleOffset": 2,
+      "particleAltY": 0.2,
+      "particleCount": 5
+    }
+  ]
+}

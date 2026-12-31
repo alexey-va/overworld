@@ -20,14 +20,14 @@
   ],
   "generators": [
     {
-      "generator": "woodland",
-      "max": 31,
-      "min": 9
+      "generator": "smooth-dunes",
+      "min": 14,
+      "max": 36
     },
     {
-      "generator": "karst",
-      "max": 70,
-      "min": 0
+      "generator": "rare-hills",
+      "min": 0,
+      "max": 10
     }
   ],
   "wall": {
@@ -184,7 +184,7 @@
   "terrain3D": {
     "enabled": true,
     "seed": 30169,
-    "amplitude": 32,
+    "amplitude": 16,
     "horizontalScale": 112,
     "verticalScale": 48,
     "densityStyle": {

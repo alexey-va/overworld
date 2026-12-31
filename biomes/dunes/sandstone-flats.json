@@ -1,0 +1,50 @@
+{
+  "name": "Sandstone Flats",
+  "color": "#BD8550",
+  "rarity": 3,
+  "derivative": "minecraft:desert",
+  "vanillaDerivative": "minecraft:desert",
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "generators": [
+    {
+      "generator": "pasture-runnels",
+      "min": 16,
+      "max": 32
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 3,
+      "maxHeight": 5,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 9,
+      "maxHeight": 12,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        }
+      ]
+    }
+  ]
+}

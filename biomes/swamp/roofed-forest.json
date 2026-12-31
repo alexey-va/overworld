@@ -150,21 +150,6 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/swamp/thatch-oak"
-        ],
-        "chance": 0.78,
-        "density": 2,
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/trees/swamp/young-thatch-oak"
-        ],
-        "chance": 0.5,
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
           "procedural/trees/swamp/penny-bun"
         ],
         "chance": 0.09,
@@ -239,5 +224,96 @@
         }
       }
     ]
-  }
+  },
+  "objects": [
+    {
+      "place": [
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "procedural/trees/swamp/thatch-oak",
+        "trees/oak/troofed2",
+        "trees/oak/troofed3",
+        "trees/oak/troofed6",
+        "trees/oak/troofed7"
+      ],
+      "chance": 0.78,
+      "density": 2,
+      "mirror": "RANDOM"
+    },
+    {
+      "place": [
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "procedural/trees/swamp/young-thatch-oak",
+        "trees/oak/mroofed1",
+        "trees/oak/mroofed2",
+        "trees/oak/mroofed3",
+        "trees/oak/mroofed4",
+        "trees/oak/mroofed5",
+        "trees/oak/mroofed6",
+        "trees/oak/mroofed7",
+        "trees/oak/mroofed8",
+        "trees/oak/mroofed9",
+        "trees/oak/mroofed10",
+        "trees/oak/mroofed11",
+        "trees/oak/mroofed12"
+      ],
+      "chance": 0.5,
+      "mirror": "RANDOM"
+    }
+  ]
 }

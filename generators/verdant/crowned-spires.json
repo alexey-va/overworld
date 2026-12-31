@@ -1,0 +1,34 @@
+{
+  "surfaceDetail": 0.09,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_9",
+    "horizontalScale": 49
+  },
+  "seed": 68131,
+  "composite": [
+    {
+      "seed": 7291,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.35,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.36,
+          "multiplier": 7
+        }
+      },
+      "exponent": 1.55,
+      "parametric": true,
+      "bezier": true
+    }
+  ],
+  "cliffHeightMin": 23,
+  "cliffHeightMax": 31,
+  "cliffHeightGenerator": {
+    "seed": 3277,
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 2.55
+    }
+  }
+}

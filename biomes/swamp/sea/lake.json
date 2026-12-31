@@ -66,7 +66,7 @@
     "recipes": [
       {
         "place": [
-          "procedural/undergrowth/swamp/reed-bed"
+          "procedural/undergrowth/swamp/submerged-meadow"
         ],
         "chance": 0.55,
         "density": 1,
@@ -79,7 +79,8 @@
             "interval": 90
           }
         },
-        "underwater": true
+        "underwater": true,
+        "mode": "PAINT"
       },
       {
         "place": [

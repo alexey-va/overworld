@@ -19,9 +19,14 @@
   ],
   "generators": [
     {
-      "generator": "alpine",
-      "max": 350,
-      "min": 33
+      "generator": "mountain",
+      "max": 220,
+      "min": 170
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 70
     }
   ],
   "wall": {
@@ -278,12 +283,12 @@
   },
   "terrain3D": {
     "enabled": true,
-    "seed": 30133,
-    "amplitude": 40,
-    "horizontalScale": 160,
-    "verticalScale": 56,
+    "seed": 812413,
+    "amplitude": 36,
+    "horizontalScale": 116,
+    "verticalScale": 236,
     "densityStyle": {
-      "style": "SIMPLEX"
+      "expression": "alpine-crest"
     },
     "crackDepth": 4,
     "crackWidth": 2.25,
@@ -291,10 +296,10 @@
     "crackStyle": {
       "style": "SIMPLEX"
     },
-    "minimumSlope": 0.2,
+    "minimumSlope": 0,
     "slopeFade": 0.8,
-    "fluidClearance": 8,
-    "fluidFade": 24
+    "fluidClearance": 36,
+    "fluidFade": 46
   },
   "structures": [
     {
@@ -308,7 +313,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-hamlets",
@@ -318,7 +324,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -328,7 +335,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-ruined-towns",
@@ -338,7 +346,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 175,
       "separation": 75,
-      "salt": 7304
+      "salt": 7304,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-forts",
@@ -348,7 +357,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 198,
       "separation": 85,
-      "salt": 7305
+      "salt": 7305,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-walled-towns",
@@ -358,7 +368,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 238,
       "separation": 102,
-      "salt": 7308
+      "salt": 7308,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-castles",
@@ -368,7 +379,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 191,
       "separation": 82,
-      "salt": 7309
+      "salt": 7309,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sparse-ruins",
@@ -387,7 +399,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 22,
       "separation": 9,
-      "salt": 7411
+      "salt": 7411,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-outposts",
@@ -397,7 +410,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 151,
       "separation": 65,
-      "salt": 7331
+      "salt": 7331,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-snow-houses",
@@ -407,7 +421,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 113,
       "separation": 48,
-      "salt": 7321
+      "salt": 7321,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:tropical_fish",
+  "surface": "WATER",
+  "keepEntity": false,
+  "removable": true
+}

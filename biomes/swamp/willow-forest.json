@@ -39,7 +39,6 @@
     }
   ],
   "children": [
-    "swamp/denmyre",
     "swamp/marsh",
     "swamp/willow-forest-extended",
     "swamp/willow-forest-extended",
@@ -189,20 +188,6 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/swamp/curtain-willow"
-        ],
-        "chance": 0.65,
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/trees/swamp/young-curtain-willow"
-        ],
-        "chance": 0.45,
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
           "procedural/trees/swamp/sunken-willow"
         ],
         "chance": 0.08,
@@ -274,5 +259,43 @@
         }
       }
     ]
-  }
+  },
+  "objects": [
+    {
+      "place": [
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "trees/darkoak/generic1",
+        "trees/darkoak/generic5"
+      ],
+      "chance": 0.65,
+      "mirror": "RANDOM"
+    },
+    {
+      "place": [
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "trees/darkoak/generic2",
+        "trees/darkoak/generic3",
+        "trees/darkoak/generic7",
+        "trees/darkoak/generic11"
+      ],
+      "chance": 0.45,
+      "mirror": "RANDOM"
+    }
+  ]
 }

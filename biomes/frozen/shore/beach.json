@@ -185,7 +185,8 @@
       "spacing": 28,
       "separation": 12,
       "salt": 7325,
-      "allowWater": true
+      "allowWater": true,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-shipwrecks",
@@ -197,7 +198,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 28,
       "separation": 12,
-      "salt": 7341
+      "salt": 7341,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "objects": [

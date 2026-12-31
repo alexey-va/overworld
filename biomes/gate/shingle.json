@@ -1,0 +1,261 @@
+{
+  "name": "Stone Gates · Shingle",
+  "color": "#A5F105",
+  "rarity": 1,
+  "derivative": "minecraft:meadow",
+  "vanillaDerivative": "minecraft:meadow",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:gravel"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.44
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 9,
+      "maxHeight": 9,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:white_terracotta"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 12,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.66
+      },
+      "zoom": 0.67
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.016,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 3.07,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 5
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:pale_moss_carpet"
+        },
+        {
+          "block": "minecraft:moss_carpet"
+        }
+      ]
+    },
+    "snippet/decorator/pebbles/stone-c0-009"
+  ],
+  "objects": [
+    {
+      "chance": 0.38,
+      "density": 1,
+      "mode": "CENTER_HEIGHT",
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
+      },
+      "place": [
+        "clutter/stoneclutt1",
+        "clutter/stoneclutt2",
+        "clutter/stoneclutt3",
+        "clutter/stoneclutt4",
+        "clutter/stoneclutt5",
+        "clutter/stoneclutt6",
+        "clutter/stoneclutt7"
+      ],
+      "translate": {
+        "x": 0,
+        "z": 0,
+        "y": -1
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "slopeCondition": {
+        "maximumSlope": 1.19
+      },
+      "groundWhitelist": [
+        "minecraft:calcite",
+        "minecraft:andesite",
+        "minecraft:diorite",
+        "minecraft:gravel",
+        "minecraft:stone"
+      ],
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:cobblestone"
+            },
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:andesite"
+            },
+            {
+              "block": "minecraft:tuff"
+            },
+            {
+              "block": "minecraft:mossy_cobblestone"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:diorite"
+              },
+              {
+                "block": "minecraft:calcite"
+              },
+              {
+                "block": "minecraft:andesite"
+              },
+              {
+                "block": "minecraft:calcite"
+              },
+              {
+                "block": "minecraft:diorite"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

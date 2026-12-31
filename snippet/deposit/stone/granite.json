@@ -1,7 +1,7 @@
 {
   "minHeight": 19,
   "maxPerChunk": 8,
-  "maxHeight": 390,
+  "maxHeight": 326,
   "minPerChunk": 1,
   "minSize": 25,
   "maxSize": 25,

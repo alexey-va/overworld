@@ -1,0 +1,335 @@
+{
+  "name": "Crimson Lanterns",
+  "color": "#F4783D",
+  "rarity": 10,
+  "derivative": "minecraft:taiga",
+  "vanillaDerivative": "minecraft:dark_forest",
+  "generators": [
+    {
+      "generator": "fields/peacock-hollows",
+      "min": 6,
+      "max": 20
+    },
+    {
+      "generator": "fields/poppies-hollows",
+      "min": 0,
+      "max": 3
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    {
+      "minHeight": 17,
+      "maxHeight": 17,
+      "palette": [
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:granite"
+        },
+        {
+          "block": "minecraft:red_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.58
+      },
+      "zoom": 0.67
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.13,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:red_tulip"
+        },
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:red_tulip"
+        },
+        {
+          "block": "minecraft:poppy"
+        },
+        {
+          "block": "minecraft:rose_bush"
+        }
+      ],
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 610113
+      }
+    },
+    {
+      "chance": 0.009,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:oxeye_daisy"
+        },
+        {
+          "block": "minecraft:orange_tulip"
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        }
+      ]
+    },
+    "snippet/decorator/shrubs/sweet-berry-c0-001",
+    {
+      "chance": 0.085,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:fern"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:firefly_bush"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 6,
+        "fracture": {
+          "style": "STATIC",
+          "zoom": 0.2,
+          "multiplier": 10
+        },
+        "octaves": 3
+      },
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/shrubs/bush",
+    "snippet/decorator/grass/short-c0-6",
+    "snippet/decorator/grass/moss-fern-c0-1"
+  ],
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "block": "minecraft:granite"
+      },
+      {
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "block": "minecraft:netherrack"
+      },
+      {
+        "block": "minecraft:brown_terracotta"
+      },
+      {
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "block": "minecraft:granite"
+      },
+      {
+        "block": "minecraft:red_terracotta"
+      }
+    ]
+  },
+  "objects": [
+    {
+      "chance": 0.55,
+      "mode": "CENTER_STILT",
+      "rotation": {
+        "enabled": false
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:redstone_lamp"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:shroomlight"
+              }
+            ]
+          }
+        }
+      ],
+      "place": [
+        "trees/lantern-sakura/em4",
+        "trees/lantern-sakura/em5",
+        "trees/lantern-sakura/em6"
+      ],
+      "density": 1,
+      "groundWhitelist": [
+        "minecraft:grass_block"
+      ],
+      "separation": 18,
+      "slopeCondition": {
+        "maximumSlope": 1.5
+      }
+    },
+    {
+      "mode": "PAINT",
+      "place": [
+        "clutter/sbush1",
+        "clutter/sbush2",
+        "clutter/sbush3"
+      ],
+      "chance": 0.26,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": -360,
+          "max": 360
+        }
+      },
+      "density": 1,
+      "groundWhitelist": [
+        "minecraft:grass_block"
+      ]
+    },
+    "snippet/object-placer/clutter/boulder-c0-06",
+    {
+      "chance": 0.72,
+      "density": 1,
+      "mode": "CENTER_STILT",
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
+      },
+      "place": [
+        "trees/scarlet-maple/maple1",
+        "trees/scarlet-maple/maple2",
+        "trees/scarlet-maple/maple3"
+      ],
+      "groundWhitelist": [
+        "minecraft:grass_block"
+      ]
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "codex_crimson_upland",
+      "grassColor": "#bf4d24",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#bf2811",
+      "waterColor": "#C41A1A",
+      "waterFogColor": "#C41A1A",
+      "fogColor": "#8091C6"
+    }
+  ]
+}

@@ -22,7 +22,12 @@
     {
       "min": 23,
       "max": 225,
-      "generator": "spikes"
+      "generator": "frozen/glacier"
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 62
     }
   ],
   "wall": "snippet/biome-palette/ice/blue-packed-1-1-flat2-6",
@@ -38,13 +43,13 @@
     "densityStyle": {
       "style": "SIMPLEX"
     },
-    "crackDepth": 3,
+    "crackDepth": 1,
     "crackWidth": 2.25,
     "crackScale": 416,
     "crackStyle": {
       "style": "SIMPLEX"
     },
-    "minimumSlope": 0.2,
+    "minimumSlope": 0,
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24

@@ -1,0 +1,263 @@
+{
+  "name": "Pine Spurs",
+  "color": "#476954",
+  "rarity": 1,
+  "derivative": "minecraft:old_growth_spruce_taiga",
+  "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "generators": [
+    {
+      "generator": "high-pastures",
+      "min": 4,
+      "max": 137
+    },
+    {
+      "generator": "pasture-runnels",
+      "min": 1,
+      "max": 24
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:grass_block"
+        },
+        {
+          "block": "minecraft:coarse_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63,
+      "slopeCondition": {
+        "maximumSlope": 3.15
+      }
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63,
+      "slopeCondition": {
+        "maximumSlope": 1.8
+      }
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "zoom": 0.63
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "trees/spruce/pine1",
+        "trees/spruce/pine2",
+        "trees/spruce/pine3",
+        "trees/spruce/pine4",
+        "trees/spruce/pine5",
+        "trees/spruce/pine6",
+        "trees/spruce/pine7",
+        "trees/spruce/pine8",
+        "trees/spruce/pine9"
+      ],
+      "chance": 0.29,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": 0,
+          "max": 270
+        }
+      },
+      "mode": "CENTER_STILT",
+      "slopeCondition": {
+        "maximumSlope": 1.88
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "density": 1,
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:podzol"
+      ]
+    },
+    {
+      "place": [
+        "trees/spruce/vgeneric1",
+        "trees/spruce/vgeneric2",
+        "trees/spruce/vgeneric3",
+        "trees/spruce/vgeneric4",
+        "trees/spruce/vgeneric5",
+        "trees/spruce/vgeneric6",
+        "trees/spruce/vgeneric7",
+        "trees/spruce/vgeneric8",
+        "trees/spruce/vgeneric9",
+        "trees/spruce/vgeneric10",
+        "trees/spruce/vgeneric11",
+        "trees/spruce/vgeneric12",
+        "trees/spruce/vgeneric13",
+        "trees/spruce/vgeneric14",
+        "trees/spruce/vgeneric15",
+        "trees/spruce/vgeneric16",
+        "trees/spruce/vgeneric17",
+        "trees/spruce/vgeneric18",
+        "trees/spruce/vgeneric19",
+        "trees/spruce/vgeneric20",
+        "trees/spruce/vgeneric21",
+        "trees/spruce/vgeneric22",
+        "trees/spruce/vgeneric23",
+        "trees/spruce/vgeneric24",
+        "trees/spruce/vgeneric25",
+        "trees/spruce/vgeneric26",
+        "trees/spruce/vgeneric27",
+        "trees/spruce/vgeneric28",
+        "trees/spruce/vgeneric29",
+        "trees/spruce/vgeneric30",
+        "trees/spruce/vgeneric31",
+        "trees/spruce/vgeneric32"
+      ],
+      "edit": [
+        "snippet/object-block-replacer/leaves/dark-oak-fence-and-gate-to-spruce"
+      ],
+      "chance": 0.29,
+      "density": 1,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "interval": 90,
+          "min": -360,
+          "max": 360
+        }
+      },
+      "carvingSupport": "SURFACE_ONLY",
+      "mode": "CENTER_STILT",
+      "slopeCondition": {
+        "maximumSlope": 1.88
+      },
+      "groundWhitelist": [
+        "minecraft:grass_block",
+        "minecraft:moss_block",
+        "minecraft:podzol"
+      ]
+    },
+    "snippet/object-placer/clutter/spruceclutt-c0-35",
+    "snippet/object-placer/clutter/stump-paint-c0-075-spruce",
+    "snippet/object-placer/clutter/sbush-paint-c0-6",
+    "snippet/object-placer/clutter/boulder-c0-135"
+  ],
+  "decorators": [
+    "snippet/decorator/flowers/meadow-mix-c0-2-simplex-z0-2",
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.5,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    "snippet/decorator/shrubs/sweet-berry-young-c0-02",
+    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/shrubs/bush",
+    "snippet/decorator/grass/moss-fern-c0-1"
+  ]
+}

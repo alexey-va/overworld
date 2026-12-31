@@ -1,0 +1,208 @@
+{
+  "name": "Sunstone Ledges",
+  "color": "#BA7E21",
+  "rarity": 1,
+  "derivative": "minecraft:flower_forest",
+  "vanillaDerivative": "minecraft:flower_forest",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:smooth_sandstone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.78
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:yellow_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.78
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:yellow_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.78
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:orange_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.78
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:orange_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.78
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:yellow_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.78
+    },
+    {
+      "minHeight": 5,
+      "maxHeight": 5,
+      "palette": [
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        },
+        {
+          "block": "minecraft:orange_terracotta"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.78
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:smooth_red_sandstone"
+        },
+        {
+          "block": "minecraft:red_sandstone"
+        },
+        {
+          "block": "minecraft:smooth_red_sandstone"
+        },
+        {
+          "block": "minecraft:orange_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.78
+    },
+    {
+      "minHeight": 29,
+      "maxHeight": 29,
+      "palette": [
+        {
+          "block": "minecraft:smooth_red_sandstone"
+        },
+        {
+          "block": "minecraft:red_sandstone"
+        },
+        {
+          "block": "minecraft:smooth_red_sandstone"
+        },
+        {
+          "block": "minecraft:orange_terracotta"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.44
+      },
+      "zoom": 0.78
+    }
+  ]
+}

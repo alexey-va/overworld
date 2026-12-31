@@ -1,0 +1,167 @@
+{
+  "variants": 1,
+  "rootRole": "root",
+  "canopyRole": "furniture",
+  "rootExtension": 0,
+  "leafDecay": false,
+  "materials": [
+    {
+      "role": "root",
+      "block": "minecraft:birch_wood[axis=y]"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]"
+    },
+    {
+      "role": "woodb",
+      "block": "minecraft:birch_log[axis=y]"
+    },
+    {
+      "role": "woodc",
+      "block": "minecraft:birch_wood[axis=y]"
+    }
+  ],
+  "parts": [
+    {
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "R",
+            "role": "root"
+          },
+          {
+            "symbol": "L",
+            "role": "furniture"
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:azalea_leaves[distance=1,persistent=true,waterlogged=false]"
+            }
+          },
+          {
+            "symbol": "B",
+            "role": "woodb"
+          },
+          {
+            "symbol": "C",
+            "role": "woodc"
+          },
+          {
+            "symbol": "D",
+            "fixture": {
+              "block": "minecraft:flowering_azalea_leaves[distance=1,persistent=true,waterlogged=false]"
+            }
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              " R",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " B",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " B",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " B",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " C",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " LAA",
+              " LCL",
+              " LLL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "  L",
+              "LLAAL",
+              "ALBLL",
+              "LLLAL",
+              "  L"
+            ]
+          },
+          {
+            "rows": [
+              " LLL",
+              "LLLLL",
+              "LLCLL",
+              "LLLLL",
+              " LLL"
+            ]
+          },
+          {
+            "rows": [
+              " LLA",
+              "LLLLL",
+              "LLLLL",
+              "LLLLL",
+              " LAL"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " LLL",
+              "LLLLL",
+              " ALD",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " LLL",
+              " LLL",
+              " LLA",
+              ""
+            ]
+          }
+        ]
+      },
+      "joined": false,
+      "offset": {
+        "x": 1,
+        "z": 1
+      }
+    }
+  ]
+}

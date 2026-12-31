@@ -1,0 +1,32 @@
+{
+  "place": [
+    "trees/oak/generic1",
+    "trees/oak/generic2",
+    "trees/oak/generic3",
+    "trees/oak/generic4",
+    "trees/oak/generic5",
+    "trees/oak/generic6",
+    "trees/oak/shoakgeneric1",
+    "trees/oak/shoakgeneric3",
+    "trees/oak/shoakgeneric6"
+  ],
+  "chance": 0.74,
+  "rotation": {
+    "enabled": true,
+    "yAxis": {
+      "enabled": true,
+      "interval": 90,
+      "min": 0,
+      "max": 360
+    }
+  },
+  "density": 2,
+  "carvingSupport": "SURFACE_ONLY",
+  "mode": "CENTER_STILT",
+  "translate": {
+    "y": -1
+  },
+  "slopeCondition": {
+    "maximumSlope": 1.32
+  }
+}

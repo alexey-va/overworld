@@ -1,0 +1,16 @@
+{
+  "surfaceDetail": 0.87,
+  "seed": 62431,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_9",
+    "horizontalScale": 24
+  },
+  "composite": [
+    {
+      "seed": 8194,
+      "style": {
+        "expression": "thermal-bowls"
+      }
+    }
+  ]
+}

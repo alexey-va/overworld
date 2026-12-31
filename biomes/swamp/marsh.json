@@ -198,5 +198,6 @@
         }
       }
     ]
-  }
+  },
+  "childShrinkFactor": 1.2
 }

@@ -1,0 +1,90 @@
+{
+  "name": "Black Braids · Black Silt",
+  "color": "#393942",
+  "rarity": 1,
+  "derivative": "minecraft:stony_shore",
+  "vanillaDerivative": "minecraft:stony_shore",
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 0,
+      "max": 1
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "customDerivitives": [
+    {
+      "id": "rc_braids_black_silt",
+      "temperature": 0.32,
+      "humidity": 0.71,
+      "downfallType": "rain",
+      "skyColor": "#7997B3",
+      "fogColor": "#B9CEDB",
+      "waterColor": "#9CD7DF",
+      "waterFogColor": "#547E92",
+      "grassColor": "#A1C629",
+      "foliageColor": "#8DB936"
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.34
+      },
+      "palette": [
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.67
+      },
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        }
+      ]
+    },
+    {
+      "minHeight": 42,
+      "maxHeight": 42,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.28
+      },
+      "palette": [
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        }
+      ]
+    }
+  ]
+}

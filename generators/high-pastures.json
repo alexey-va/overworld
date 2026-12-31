@@ -1,0 +1,40 @@
+{
+  "surfaceDetail": 0.74,
+  "interpolator": {
+    "function": "BILINEAR_STARCAST_9",
+    "horizontalScale": 38
+  },
+  "seed": 87721,
+  "composite": [
+    {
+      "seed": 2317,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.12,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.71,
+          "multiplier": 6
+        }
+      }
+    },
+    {
+      "seed": 2781,
+      "opacity": 0.084,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9889999999999999
+      }
+    }
+  ],
+  "cliffHeightMin": 12.8,
+  "cliffHeightMax": 14.5,
+  "cliffHeightGenerator": {
+    "seed": 581,
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 4.7
+    }
+  },
+  "exponent": 1.045
+}

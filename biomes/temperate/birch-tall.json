@@ -20,14 +20,9 @@
   ],
   "generators": [
     {
-      "min": 7,
-      "max": 29,
-      "generator": "woodland"
-    },
-    {
-      "generator": "rare-hills",
-      "min": 0,
-      "max": 30
+      "generator": "smooth-dunes",
+      "min": 11,
+      "max": 27
     }
   ],
   "biomeStyle": {
@@ -217,25 +212,29 @@
     },
     "zoom": 7
   },
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30103,
+    "amplitude": 10,
+    "horizontalScale": 256,
+    "verticalScale": 30,
+    "densityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 1.67
+    },
+    "crackDepth": 0,
+    "crackWidth": 2,
+    "crackScale": 416,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.18,
+    "slopeFade": 0.32,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
   "proceduralObjects": {
     "recipes": [
-      {
-        "place": [
-          "procedural/trees/temperate/clump-birch"
-        ],
-        "chance": 0.55,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
       {
         "place": [
           "procedural/trees/temperate/young-clump-birch"
@@ -287,5 +286,79 @@
         "chance": 0.12
       }
     ]
-  }
+  },
+  "objects": [
+    {
+      "place": [
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "procedural/trees/temperate/clump-birch",
+        "trees/birch/largeponderosa2",
+        "trees/birch/largeponderosa3",
+        "trees/birch/largeponderosa4",
+        "trees/birch/largeponderosa5",
+        "trees/birch/largeponderosa6",
+        "trees/birch/largeponderosa7",
+        "trees/birch/largeponderosa8",
+        "trees/birch/largeponderosa9",
+        "trees/birch/largeponderosa10",
+        "trees/birch/largeponderosa11",
+        "trees/birch/largeponderosa12",
+        "trees/birch/largeponderosa13",
+        "trees/birch/largeponderosa14",
+        "trees/birch/largeponderosa15",
+        "trees/birch/largeponderosa16",
+        "trees/birch/largeponderosa17",
+        "trees/birch/largeponderosa18",
+        "trees/birch/largeponderosa19",
+        "trees/birch/largeponderosa20"
+      ],
+      "chance": 0.55,
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      }
+    }
+  ]
 }

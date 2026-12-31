@@ -1,0 +1,217 @@
+{
+  "variants": 1,
+  "rootRole": "root",
+  "canopyRole": "furniture",
+  "rootExtension": 0,
+  "leafDecay": false,
+  "materials": [
+    {
+      "role": "root",
+      "block": "minecraft:birch_wood[axis=y]"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:birch_leaves[distance=1,persistent=true,waterlogged=false]"
+    },
+    {
+      "role": "woodb",
+      "block": "minecraft:birch_log[axis=y]"
+    },
+    {
+      "role": "woodc",
+      "block": "minecraft:birch_wood[axis=y]"
+    }
+  ],
+  "parts": [
+    {
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "R",
+            "role": "root"
+          },
+          {
+            "symbol": "L",
+            "role": "furniture"
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:azalea_leaves[distance=1,persistent=true,waterlogged=false]"
+            }
+          },
+          {
+            "symbol": "B",
+            "role": "woodb"
+          },
+          {
+            "symbol": "C",
+            "role": "woodc"
+          },
+          {
+            "symbol": "D",
+            "fixture": {
+              "block": "minecraft:flowering_azalea_leaves[distance=1,persistent=true,waterlogged=false]"
+            }
+          },
+          {
+            "symbol": "E",
+            "fixture": {
+              "block": "minecraft:shroomlight"
+            }
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              "",
+              "  R",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "  B",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "  B",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "  B",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "  C",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "   C",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "",
+              "   B",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "",
+              "  LAL",
+              "  LBL",
+              "  LLL",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " LLLLL",
+              " LLLLL",
+              "LLLBLLL",
+              " LLLLL",
+              " LLLLL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "   L",
+              " LLLLL",
+              "LLLLLAL",
+              "LLLCLLL",
+              "LLAALLD",
+              " LLLLL",
+              "   L"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " LDLEL",
+              "LLLLLLL",
+              "LLLALLL",
+              "LLLLLLL",
+              " LLLLL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              " LLLLL",
+              " LLELL",
+              "LLLLDLL",
+              " LLLLL",
+              " LLLLL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "   L",
+              " LLLLL",
+              " LLLLA",
+              " LLLLL",
+              "   L",
+              ""
+            ]
+          }
+        ]
+      },
+      "joined": false,
+      "offset": {
+        "x": 1,
+        "z": 1
+      }
+    }
+  ]
+}

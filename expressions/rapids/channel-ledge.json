@@ -1,0 +1,17 @@
+{
+  "functions": [
+    {
+      "name": "waterrole",
+      "engineStreamValue": "WATER_ROLE"
+    },
+    {
+      "name": "waterhead",
+      "engineStreamValue": "WATER_HEAD"
+    },
+    {
+      "name": "riverbed",
+      "engineStreamValue": "HEIGHT"
+    }
+  ],
+  "expression": "if(abs(waterrole(x,y)-1)<0.5,if(waterhead(x,y)-riverbed(x,y)<3.5,if(if(abs(waterrole(x+4,y+0)-8.5)<1,1,if(abs(waterrole(x+4,y+0)-1)<0.5,abs(waterhead(x+4,y+0)-waterhead(x,y)),0)) + if(abs(waterrole(x+3,y+3)-8.5)<1,1,if(abs(waterrole(x+3,y+3)-1)<0.5,abs(waterhead(x+3,y+3)-waterhead(x,y)),0)) + if(abs(waterrole(x+0,y+4)-8.5)<1,1,if(abs(waterrole(x+0,y+4)-1)<0.5,abs(waterhead(x+0,y+4)-waterhead(x,y)),0)) + if(abs(waterrole(x-3,y+3)-8.5)<1,1,if(abs(waterrole(x-3,y+3)-1)<0.5,abs(waterhead(x-3,y+3)-waterhead(x,y)),0)) + if(abs(waterrole(x-4,y+0)-8.5)<1,1,if(abs(waterrole(x-4,y+0)-1)<0.5,abs(waterhead(x-4,y+0)-waterhead(x,y)),0)) + if(abs(waterrole(x-3,y-3)-8.5)<1,1,if(abs(waterrole(x-3,y-3)-1)<0.5,abs(waterhead(x-3,y-3)-waterhead(x,y)),0)) + if(abs(waterrole(x+0,y-4)-8.5)<1,1,if(abs(waterrole(x+0,y-4)-1)<0.5,abs(waterhead(x+0,y-4)-waterhead(x,y)),0)) + if(abs(waterrole(x+3,y-3)-8.5)<1,1,if(abs(waterrole(x+3,y-3)-1)<0.5,abs(waterhead(x+3,y-3)-waterhead(x,y)),0))>0.5,waterhead(x,y),8),8),8)"
+}

@@ -1,0 +1,29 @@
+{
+  "functions": [
+    {
+      "name": "shelf",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 1.7,
+        "seed": 336101
+      }
+    },
+    {
+      "name": "joint",
+      "styleValue": {
+        "style": "CELLULAR",
+        "zoom": 0.059,
+        "seed": 336107
+      }
+    },
+    {
+      "name": "wear",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.74,
+        "seed": 336121
+      }
+    }
+  ],
+  "expression": "min(1,max(0,0.78*shelf(0.87*x-0.16*y,0.66*y+0.33*x)+0.145*joint(x,y)+0.075*wear(x,y)))"
+}

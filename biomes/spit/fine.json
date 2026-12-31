@@ -1,0 +1,88 @@
+{
+  "name": "Spit · Fine",
+  "color": "#EBD8A7",
+  "rarity": 1,
+  "derivative": "minecraft:beach",
+  "vanillaDerivative": "minecraft:beach",
+  "customDerivitives": [
+    {
+      "id": "rc_spit_fine",
+      "temperature": 0.89,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#8BBFE4",
+      "fogColor": "#CCDFEB",
+      "waterColor": "#399AAF",
+      "waterFogColor": "#367F83",
+      "grassColor": "#B8C268",
+      "foliageColor": "#779E45"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 3,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:sand"
+        }
+      ]
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 6,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:smooth_sandstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.83
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  }
+}

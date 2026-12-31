@@ -1,0 +1,115 @@
+{
+  "variants": 1,
+  "rootRole": "root",
+  "canopyRole": "furniture",
+  "rootExtension": 0,
+  "leafDecay": false,
+  "materials": [
+    {
+      "role": "root",
+      "block": "minecraft:oak_wood[axis=y]"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:azalea_leaves[distance=1,persistent=true,waterlogged=false]"
+    },
+    {
+      "role": "wooda",
+      "block": "minecraft:oak_log[axis=y]"
+    },
+    {
+      "role": "woodb",
+      "block": "minecraft:oak_wood[axis=y]"
+    }
+  ],
+  "parts": [
+    {
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "R",
+            "role": "root"
+          },
+          {
+            "symbol": "L",
+            "role": "furniture"
+          },
+          {
+            "symbol": "A",
+            "role": "wooda"
+          },
+          {
+            "symbol": "B",
+            "role": "woodb"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              "",
+              "   R",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "  LLL",
+              " LLALL",
+              "  LLL",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              " LLLLL",
+              " LLLLL",
+              "LLLALLL",
+              " LLLLL",
+              " LLLLL"
+            ]
+          },
+          {
+            "rows": [
+              " LLLLL",
+              " LLLLL",
+              "LLLBLLL",
+              " LLLLL",
+              " LLLLL"
+            ]
+          },
+          {
+            "rows": [
+              "  LLL",
+              " LLLLL",
+              " LLLLL",
+              " LLLLL",
+              "  LLL"
+            ]
+          },
+          {
+            "rows": [
+              "   L",
+              " LLLLL",
+              " LLLLL",
+              " LLLLL",
+              "   L"
+            ]
+          },
+          {
+            "rows": [
+              "",
+              "  LLL",
+              "  LLL",
+              "  LLL",
+              ""
+            ]
+          }
+        ]
+      },
+      "joined": false
+    }
+  ]
+}

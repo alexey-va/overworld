@@ -6,28 +6,118 @@
     "rainfall": 1.21
   },
   "landBiomes": [
-    "tundra/taiga",
+    "tundra/mountains",
+    "tundra/mountains",
+    "tundra/mountains",
+    "tundra/mountains",
+    "tundra/redwood-forest",
+    "tundra/redwood-forest",
+    "tundra/redwood-forest",
     "tundra/redwood-forest",
     "tundra/sequia-redwoods",
+    "tundra/sequia-redwoods",
+    "tundra/sequia-redwoods",
+    "tundra/sequia-redwoods",
+    "tundra/forest",
+    "tundra/forest",
+    "tundra/forest",
     "tundra/forest",
     "tundra/mountains",
     "tundra/mountains",
+    "tundra/mountains",
+    "tundra/mountains",
+    "tundra/taiga",
+    "tundra/taiga",
+    "tundra/taiga",
+    "tundra/taiga",
+    "tundra/mountains-extended-cliffs",
+    "tundra/mountains-extended-cliffs",
+    "tundra/mountains-extended-cliffs",
     "tundra/mountains-extended-cliffs",
     "mountain/hills",
+    "mountain/hills",
+    "mountain/hills",
+    "mountain/hills",
+    "mountain/forest-extended",
+    "mountain/forest-extended",
+    "mountain/forest-extended",
     "mountain/forest-extended",
     "tundra/frosted-peaks",
+    "tundra/frosted-peaks",
+    "tundra/frosted-peaks",
+    "tundra/frosted-peaks",
+    "mountain/forest",
+    "mountain/forest",
+    "mountain/forest",
     "mountain/forest",
     "mountain/pale-oak-highlands",
-    "mountain/plains",
+    "mountain/pale-oak-highlands",
+    "mountain/pale-oak-highlands",
+    "mountain/pale-oak-highlands",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/sequia-redwoods",
+    "tundra/sequia-redwoods",
+    "tundra/sequia-redwoods",
+    "tundra/sequia-redwoods",
+    "mountain/cliffs",
+    "mountain/cliffs",
+    "mountain/cliffs",
     "mountain/cliffs",
     "tundra/autumn",
+    "tundra/autumn",
+    "tundra/autumn",
+    "tundra/autumn",
+    "mountain/mountain",
+    "mountain/mountain",
+    "mountain/mountain",
     "mountain/mountain",
     "tundra/ether",
+    "tundra/ether",
+    "tundra/ether",
+    "tundra/ether",
+    "tundra/magic-forest",
+    "tundra/magic-forest",
+    "tundra/magic-forest",
     "tundra/magic-forest",
     "tundra/bonsai-forest",
+    "tundra/bonsai-forest",
+    "tundra/bonsai-forest",
+    "tundra/bonsai-forest",
     "tundra/ether-extended",
-    "tundra/spruce-denmyre",
-    "mountain/calcite-base"
+    "tundra/ether-extended",
+    "tundra/ether-extended",
+    "tundra/ether-extended",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "tundra/autumn-grove",
+    "mountain/calcite-base",
+    "mountain/calcite-base",
+    "mountain/calcite-base",
+    "mountain/calcite-base",
+    "tundra/redwood-forest",
+    "tundra/redwood-forest",
+    "mountain/pale-oak-highlands",
+    "mountain/pale-oak-highlands",
+    "mountain/pale-oak-highlands",
+    "mountain/pale-oak-highlands"
   ],
   "seaBiomes": [
     "tundra/sea/lake",
@@ -46,16 +136,29 @@
     {
       "biome": "carving/rocky-cavebiome",
       "weight": 300
+    },
+    {
+      "biome": "carving/vault-ice",
+      "weight": 380
+    },
+    {
+      "biome": "carving/vault-titans",
+      "weight": 380
+    },
+    {
+      "biome": "carving/naica",
+      "weight": 380
     }
   ],
   "shoreBiomes": [
-    "tundra/shore/beach",
-    "tundra/shore/beach-stone"
+    "tundra/shore/chalk-headland",
+    "coast/shore/tundra-beach",
+    "coast/shore/tundra-beach-stone"
   ],
   "seaBiomeZoom": 4,
   "landBiomeZoom": 4.5,
-  "shoreHeightMin": 2.2,
-  "shoreHeightMax": 5.2,
+  "shoreHeightMin": 1.25,
+  "shoreHeightMax": 3.17,
   "shoreHeightZoom": 1.14,
   "loot": {
     "mode": "FALLBACK",
@@ -82,7 +185,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -94,7 +198,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-hamlets",
@@ -105,7 +210,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -116,7 +222,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-ruined-towns",
@@ -127,7 +234,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 175,
       "separation": 75,
-      "salt": 7304
+      "salt": 7304,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-forts",
@@ -138,7 +246,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 198,
       "separation": 85,
-      "salt": 7305
+      "salt": 7305,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-walled-towns",
@@ -148,7 +257,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 238,
       "separation": 102,
-      "salt": 7308
+      "salt": 7308,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-castles",
@@ -160,7 +270,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 191,
       "separation": 82,
-      "salt": 7309
+      "salt": 7309,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-crypts",
@@ -171,7 +282,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 153,
       "separation": 65,
-      "salt": 7306
+      "salt": 7306,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-dungeons",
@@ -182,7 +294,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 200,
       "separation": 86,
-      "salt": 7310
+      "salt": 7310,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sparse-ruins",
@@ -206,7 +319,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 22,
       "separation": 9,
-      "salt": 7411
+      "salt": 7411,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-black-towers",
@@ -217,7 +331,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 119,
       "separation": 51,
-      "salt": 7364
+      "salt": 7364,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-outposts",
@@ -228,7 +343,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 151,
       "separation": 65,
-      "salt": 7331
+      "salt": 7331,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-proving-halls",
@@ -238,7 +354,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 98,
       "separation": 42,
-      "salt": 7351
+      "salt": 7351,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-lost-mines",
@@ -248,7 +365,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 66,
       "separation": 28,
-      "salt": 7352
+      "salt": 7352,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-buried-keeps",
@@ -258,7 +376,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 192,
       "separation": 83,
-      "salt": 7353
+      "salt": 7353,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-silent-cities",
@@ -267,12 +386,13 @@
         "generated/silent-city/silent-city"
       ],
       "anchor": "HEIGHT_BAND",
-      "minHeight": -222,
-      "maxHeight": -200,
+      "minHeight": -158,
+      "maxHeight": -136,
       "distribution": "RANDOM_SPREAD",
       "spacing": 47,
       "separation": 20,
-      "salt": 7354
+      "salt": 7354,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sunless-mines",
@@ -285,7 +405,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 39,
       "separation": 17,
-      "salt": 7355
+      "salt": 7355,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-gates",
@@ -295,7 +416,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 81,
       "separation": 35,
-      "salt": 7324
+      "salt": 7324,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-buried-streets",
@@ -305,7 +427,17 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 158,
       "separation": 68,
-      "salt": 7326
+      "salt": 7326,
+      "spreadChance": 0.3333333333333333
     }
-  ]
+  ],
+  "objects": [
+    "snippet/object-placer/rapids/lava",
+    "snippet/object-placer/river-arches/x",
+    "snippet/object-placer/river-arches/z",
+    "snippet/object-placer/river-arches/d",
+    "snippet/object-placer/river-arches/a"
+  ],
+  "shoreMinimumWidth": 5.0,
+  "shoreBiomeZoom": 3.5
 }

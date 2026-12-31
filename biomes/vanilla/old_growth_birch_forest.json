@@ -217,66 +217,94 @@
     }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
-  "proceduralObjects": {
-    "recipes": [
-      {
-        "place": [
-          "procedural/trees/vanilla/old-growth-birch"
-        ],
-        "chance": 0.55,
-        "density": 2,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
+  "objects": [
+    "snippet/object-placer/clutter/bincluster-paint-c0-0025",
+    "snippet/object-placer/clutter/camp-paint-c0-00375",
+    {
+      "chance": 0.5,
+      "density": 1,
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:acacia_planks"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:stripped_birch_wood"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:acacia_leaves"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:birch_leaves"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:acacia_fence"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:birch_fence"
+              }
+            ]
+          }
+        },
+        {
+          "find": [
+            {
+              "block": "minecraft:acacia_wood"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:birch_wood"
+              }
+            ]
           }
         }
+      ],
+      "rotation": {
+        "yAxis": {
+          "min": 0,
+          "max": 270,
+          "interval": 90,
+          "enabled": true
+        },
+        "enabled": true
       },
-      {
-        "place": [
-          "procedural/trees/vanilla/broken-old-birch"
-        ],
-        "chance": 0.25,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/undergrowth/temperate/birch-stool"
-        ],
-        "chance": 0.25
-      },
-      {
-        "place": [
-          "procedural/undergrowth/temperate/mossy-log"
-        ],
-        "chance": 0.15
-      },
-      {
-        "place": [
-          "procedural/rocks/woodland/outcrop"
-        ],
-        "chance": 0.05
-      },
-      {
-        "place": [
-          "procedural/ground/forest-floor"
-        ],
-        "chance": 0.2,
-        "mode": "PAINT"
+      "place": [
+        "trees/acacia/denmyre1",
+        "trees/acacia/denmyre2",
+        "trees/acacia/denmyre3",
+        "trees/acacia/denmyre4",
+        "trees/acacia/denmyre5",
+        "trees/acacia/denmyre6",
+        "trees/acacia/denmyre7"
+      ],
+      "translate": {
+        "x": 0,
+        "y": -1,
+        "z": 0
       }
-    ]
-  }
+    },
+    "snippet/object-placer/clutter/oakdenclutt-c0-3-d2-birch-leaves"
+  ]
 }

@@ -25,6 +25,22 @@
     {
       "biome": "carving/polarity-grotto",
       "weight": 123
+    },
+    {
+      "biome": "carving/naica",
+      "weight": 115
+    },
+    {
+      "biome": "carving/prism-reef",
+      "weight": 115
+    },
+    {
+      "biome": "carving/vault-organ",
+      "weight": 115
+    },
+    {
+      "biome": "carving/vault-jellies",
+      "weight": 115
     }
   ],
   "shoreBiomes": [
@@ -41,7 +57,7 @@
   "landBiomeZoom": 3.5,
   "shoreBiomeZoom": 0.15,
   "shoreHeightMin": 1,
-  "shoreHeightMax": 5.2,
+  "shoreHeightMax": 3.17,
   "shoreHeightZoom": 1.14,
   "deposits": [
     "snippet/deposit/ore/coal-magnetics",
@@ -73,7 +89,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 200,
       "separation": 86,
-      "salt": 7310
+      "salt": 7310,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-proving-halls",
@@ -83,7 +100,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 98,
       "separation": 42,
-      "salt": 7351
+      "salt": 7351,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-lost-mines",
@@ -93,7 +111,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 66,
       "separation": 28,
-      "salt": 7352
+      "salt": 7352,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-buried-keeps",
@@ -103,7 +122,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 192,
       "separation": 83,
-      "salt": 7353
+      "salt": 7353,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-silent-cities",
@@ -112,12 +132,13 @@
         "generated/silent-city/silent-city"
       ],
       "anchor": "HEIGHT_BAND",
-      "minHeight": -222,
-      "maxHeight": -200,
+      "minHeight": -158,
+      "maxHeight": -136,
       "distribution": "RANDOM_SPREAD",
       "spacing": 47,
       "separation": 20,
-      "salt": 7354
+      "salt": 7354,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sunless-mines",
@@ -130,7 +151,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 39,
       "separation": 17,
-      "salt": 7355
+      "salt": 7355,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-gates",
@@ -140,7 +162,15 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 81,
       "separation": 35,
-      "salt": 7324
+      "salt": 7324,
+      "spreadChance": 0.3333333333333333
     }
+  ],
+  "objects": [
+    "snippet/object-placer/rapids/lava",
+    "snippet/object-placer/river-arches/x",
+    "snippet/object-placer/river-arches/z",
+    "snippet/object-placer/river-arches/d",
+    "snippet/object-placer/river-arches/a"
   ]
 }

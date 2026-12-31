@@ -20,14 +20,14 @@
   ],
   "generators": [
     {
-      "generator": "prairie",
-      "max": 30,
-      "min": 8
+      "generator": "smooth-dunes",
+      "min": 10,
+      "max": 26
     },
     {
       "generator": "rare-hills",
-      "max": 44,
-      "min": 0
+      "min": 0,
+      "max": 6
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite-cobble",
@@ -207,5 +207,24 @@
     },
     "snippet/decorator/shrubs/bush"
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30103,
+    "amplitude": 10,
+    "horizontalScale": 160,
+    "verticalScale": 40,
+    "densityStyle": {
+      "style": "SIMPLEX"
+    },
+    "crackDepth": 0,
+    "crackWidth": 2,
+    "crackScale": 416,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.28,
+    "slopeFade": 0.4,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  }
 }

@@ -3,16 +3,16 @@
     "enabled": true,
     "verticalRange": {
       "min": 6,
-      "max": 680
+      "max": 616
     },
     "baseDensityStyle": {
       "style": "SIMPLEX",
+      "zoom": 1.3694,
       "fracture": {
         "style": "IRIS",
         "zoom": 0.6,
         "multiplier": 25
-      },
-      "zoom": 1.3694
+      }
     },
     "detailDensityStyle": {
       "style": "FRACTAL_RM_SIMPLEX",
@@ -26,14 +26,14 @@
     "detailWeight": 0.14,
     "warpStrength": 0.34,
     "densityThreshold": {
-      "min": -0.12,
-      "max": -0.025,
+      "min": -0.06,
+      "max": -0.0125,
       "style": {
         "style": "SIMPLEX",
         "zoom": 0.72
       }
     },
-    "thresholdBias": 0.361,
+    "thresholdBias": 0.105,
     "sampleStep": 2,
     "surfaceClearance": 12,
     "allowSurfaceBreak": false,
@@ -56,12 +56,26 @@
         "threshold": 0.02,
         "verticalRange": {
           "min": 28,
-          "max": 650
+          "max": 586
+        },
+        "invert": false
+      },
+      {
+        "style": {
+          "expression": "cave-crossings"
+        },
+        "weight": 1.12,
+        "threshold": 0,
+        "verticalRange": {
+          "min": 22,
+          "max": 192
         },
         "invert": false
       }
     ],
     "verticalEdgeFade": 28,
-    "verticalEdgeFadeStrength": 0.18
+    "verticalEdgeFadeStrength": 0.09,
+    "minCarveCells": 22,
+    "recoveryThresholdBoost": 0.035
   }
 }

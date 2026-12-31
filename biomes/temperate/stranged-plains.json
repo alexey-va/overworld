@@ -104,78 +104,37 @@
   },
   "decorators": [
     {
-      "chance": 0.301,
+      "chance": 0.36,
       "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.6
-      },
-      "patchFill": 0.35,
-      "forceBlock": {
-        "block": "minecraft:farmland",
-        "data": {
-          "moisture": 7
-        }
+        "style": "NOWHERE",
+        "zoom": 0.2
       },
       "palette": [
         {
-          "block": "minecraft:wheat",
-          "data": {
-            "age": 7
-          }
+          "block": "minecraft:short_grass"
         }
-      ]
+      ],
+      "forcePlace": false
     },
     {
-      "chance": 0.347,
+      "chance": 0.4,
       "style": {
-        "style": "SIMPLEX",
-        "zoom": 1.2
+        "style": "NOWHERE",
+        "zoom": 0.4
       },
-      "patchFill": 0.35,
       "palette": [
         {
           "block": "minecraft:short_grass",
           "weight": 4
         },
         {
-          "block": "minecraft:tall_grass"
-        }
-      ]
-    },
-    {
-      "chance": 0.224,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.8
-      },
-      "patchFill": 0.2,
-      "whitelist": [
-        {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:tall_grass",
+          "weight": 1
         }
       ],
-      "palette": [
-        {
-          "block": "minecraft:poppy"
-        },
-        {
-          "block": "minecraft:cornflower"
-        }
-      ]
+      "forcePlace": false
     },
-    {
-      "chance": 0.0015,
-      "whitelist": [
-        {
-          "block": "minecraft:grass_block"
-        }
-      ],
-      "palette": [
-        {
-          "block": "minecraft:pumpkin"
-        }
-      ]
-    }
+    "snippet/decorator/shrubs/bush"
   ],
   "childStyle": {
     "style": "NOWHERE",

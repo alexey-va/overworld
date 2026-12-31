@@ -76,22 +76,6 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/temperate/flowering-dogwood"
-        ],
-        "chance": 0.9,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
           "procedural/trees/temperate/honey-linden"
         ],
         "chance": 0.7,
@@ -137,5 +121,40 @@
         }
       }
     ]
-  }
+  },
+  "objects": [
+    {
+      "place": [
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "procedural/trees/temperate/flowering-dogwood",
+        "trees/oak/shoakgeneric1",
+        "trees/oak/shoakgeneric3",
+        "trees/oak/shoakgeneric5",
+        "trees/oak/shoakgeneric9",
+        "trees/birch/antioch6",
+        "trees/birch/antioch8"
+      ],
+      "chance": 0.9,
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      }
+    }
+  ]
 }

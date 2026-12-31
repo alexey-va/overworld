@@ -44,9 +44,14 @@
   ],
   "generators": [
     {
-      "generator": "upland",
-      "max": 60,
-      "min": 32
+      "generator": "smooth-dunes",
+      "min": 27,
+      "max": 41
+    },
+    {
+      "generator": "mountain",
+      "min": 1,
+      "max": 5
     }
   ],
   "wall": "snippet/biome-palette/wall/stone-andesite-gravel-cyan-terracotta",
@@ -168,7 +173,7 @@
   "terrain3D": {
     "enabled": true,
     "seed": 30107,
-    "amplitude": 26,
+    "amplitude": 12,
     "horizontalScale": 160,
     "verticalScale": 48,
     "densityStyle": {

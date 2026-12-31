@@ -112,7 +112,7 @@
     "fracture": {
       "style": "SIMPLEX",
       "zoom": 1.75,
-      "multiplier": 250
+      "multiplier": 95
     },
     "zoom": 7
   },
@@ -130,7 +130,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -142,7 +143,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-hamlets",
@@ -153,7 +155,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -165,7 +168,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {
@@ -205,5 +209,6 @@
         "mode": "PAINT"
       }
     ]
-  }
+  },
+  "childShrinkFactor": 1.12
 }

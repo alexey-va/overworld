@@ -1,0 +1,47 @@
+{
+  "place": [
+    "rocks/rapids/basalt1",
+    "rocks/rapids/basalt2",
+    "rocks/rapids/basalt3"
+  ],
+  "mode": "CENTER_HEIGHT",
+  "chance": 1,
+  "densityStyle": {
+    "min": 0,
+    "max": 8,
+    "style": {
+      "style": "FLAT",
+      "expression": "rapids/channel-chunk",
+      "zoom": 1,
+      "seed": 461901
+    }
+  },
+  "heightmap": {
+    "seed": 461903,
+    "style": {
+      "style": "FLAT",
+      "expression": "rapids/channel-ledge",
+      "zoom": 1,
+      "seed": 461901
+    }
+  },
+  "clamp": {
+    "minimumHeight": 16
+  },
+  "onwater": true,
+  "groundWhitelist": [
+    "minecraft:lava"
+  ],
+  "translate": {
+    "y": -3
+  },
+  "rotation": {
+    "enabled": true,
+    "yAxis": {
+      "enabled": true,
+      "min": 0,
+      "max": 270,
+      "interval": 90
+    }
+  }
+}

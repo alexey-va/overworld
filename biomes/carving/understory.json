@@ -1,0 +1,544 @@
+{
+  "name": "Подземная роща",
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "caveMinDepthBelowSurface": 18,
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1.67,
+      "fracture": {
+        "style": "IRIS",
+        "zoom": 0.6,
+        "multiplier": 25
+      }
+    },
+    "zoom": 5.2,
+    "palette": [
+      {
+        "block": "minecraft:stone",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:mossy_cobblestone",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:moss_block",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:rooted_dirt",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.67,
+        "fracture": {
+          "style": "IRIS",
+          "zoom": 0.6,
+          "multiplier": 25
+        }
+      },
+      "zoom": 4.5,
+      "palette": [
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 11
+        },
+        {
+          "block": "minecraft:podzol",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.67,
+        "fracture": {
+          "style": "IRIS",
+          "zoom": 0.6,
+          "multiplier": 25
+        }
+      },
+      "zoom": 5.8,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:dirt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.67,
+        "fracture": {
+          "style": "IRIS",
+          "zoom": 0.6,
+          "multiplier": 25
+        }
+      },
+      "zoom": 4.8,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:muddy_mangrove_roots",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.46,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.1,
+        "seed": 61401
+      },
+      "palette": [
+        {
+          "block": "minecraft:moss_carpet",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 3
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:moss_block"
+      }
+    },
+    {
+      "partOf": "NONE",
+      "chance": 0.087,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 61402
+      },
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:red_mushroom",
+          "weight": 2
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:podzol"
+      }
+    },
+    {
+      "partOf": "NONE",
+      "chance": 0.057,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 61403
+      },
+      "palette": [
+        {
+          "block": "minecraft:flowering_azalea",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:azalea",
+          "weight": 3
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:moss_block"
+      }
+    },
+    {
+      "partOf": "NONE",
+      "chance": 0.072,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 61404
+      },
+      "palette": [
+        {
+          "block": "minecraft:orange_tulip",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:pink_tulip",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:oxeye_daisy",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "weight": 3,
+          "data": {
+            "flower_amount": 3,
+            "facing": "south"
+          }
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:moss_block"
+      }
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.115,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 61405
+      },
+      "palette": [
+        {
+          "block": "minecraft:cave_vines_plant",
+          "weight": 6,
+          "data": {
+            "berries": false
+          }
+        },
+        {
+          "block": "minecraft:cave_vines_plant",
+          "weight": 1,
+          "data": {
+            "berries": true
+          }
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:cave_vines",
+          "weight": 1,
+          "data": {
+            "berries": true,
+            "age": 25
+          }
+        }
+      ],
+      "topThreshold": 1,
+      "heightVariance": {
+        "style": "STATIC"
+      },
+      "scaleStack": true,
+      "stackMin": 11,
+      "stackMax": 41,
+      "absoluteMaxStack": 7
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.17,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 61406
+      },
+      "palette": [
+        {
+          "block": "minecraft:hanging_roots",
+          "weight": 1,
+          "data": {
+            "waterlogged": false
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.018,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 61407
+      },
+      "palette": [
+        {
+          "block": "minecraft:spore_blossom",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.27,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.5,
+        "seed": 61408
+      },
+      "palette": [
+        {
+          "block": "minecraft:azalea_leaves",
+          "weight": 5,
+          "data": {
+            "persistent": true
+          }
+        },
+        {
+          "block": "minecraft:flowering_azalea_leaves",
+          "weight": 1,
+          "data": {
+            "persistent": true
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.047,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1,
+        "seed": 61409
+      },
+      "palette": [
+        {
+          "block": "minecraft:mangrove_roots",
+          "weight": 1,
+          "data": {
+            "waterlogged": false
+          }
+        }
+      ],
+      "stackMin": 1,
+      "stackMax": 2,
+      "absoluteMaxStack": 2,
+      "topPalette": [
+        {
+          "block": "minecraft:hanging_roots",
+          "weight": 1,
+          "data": {
+            "waterlogged": false
+          }
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "carving/understory/arch",
+        "carving/understory/knot",
+        "carving/understory/fork"
+      ],
+      "chance": 0.94,
+      "density": 3,
+      "carvingSupport": "CARVING_ONLY",
+      "mode": "CEILING_HANG",
+      "caveAnchorMode": "CEILING",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 360,
+          "interval": 90
+        }
+      },
+      "stiltSettings": {
+        "organicMaxScan": 5,
+        "organicJitter": 0,
+        "organicScratch": 0
+      }
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "ruscrafting44/carving/understory/understory-fly-agaric-0",
+          "ruscrafting44/carving/understory/understory-fly-agaric-1",
+          "ruscrafting44/carving/understory/understory-fly-agaric-2",
+          "ruscrafting44/carving/understory/understory-fly-agaric-3",
+          "ruscrafting44/carving/understory/understory-fly-agaric-4",
+          "ruscrafting44/carving/understory/understory-fly-agaric-5",
+          "ruscrafting44/carving/understory/understory-fly-agaric-6",
+          "ruscrafting44/carving/understory/understory-fly-agaric-7",
+          "ruscrafting44/carving/understory/understory-fly-agaric-8",
+          "ruscrafting44/carving/understory/understory-fly-agaric-9",
+          "ruscrafting44/carving/understory/understory-fly-agaric-10",
+          "ruscrafting44/carving/understory/understory-fly-agaric-11"
+        ],
+        "chance": 0.83,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/understory/understory-chanterelle-0",
+          "ruscrafting44/carving/understory/understory-chanterelle-1",
+          "ruscrafting44/carving/understory/understory-chanterelle-2",
+          "ruscrafting44/carving/understory/understory-chanterelle-3",
+          "ruscrafting44/carving/understory/understory-chanterelle-4",
+          "ruscrafting44/carving/understory/understory-chanterelle-5",
+          "ruscrafting44/carving/understory/understory-chanterelle-6",
+          "ruscrafting44/carving/understory/understory-chanterelle-7",
+          "ruscrafting44/carving/understory/understory-chanterelle-8",
+          "ruscrafting44/carving/understory/understory-chanterelle-9",
+          "ruscrafting44/carving/understory/understory-chanterelle-10",
+          "ruscrafting44/carving/understory/understory-chanterelle-11"
+        ],
+        "chance": 0.81,
+        "density": 2,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/understory/understory-rose-parasol-0",
+          "ruscrafting44/carving/understory/understory-rose-parasol-1",
+          "ruscrafting44/carving/understory/understory-rose-parasol-2",
+          "ruscrafting44/carving/understory/understory-rose-parasol-3",
+          "ruscrafting44/carving/understory/understory-rose-parasol-4",
+          "ruscrafting44/carving/understory/understory-rose-parasol-5",
+          "ruscrafting44/carving/understory/understory-rose-parasol-6",
+          "ruscrafting44/carving/understory/understory-rose-parasol-7",
+          "ruscrafting44/carving/understory/understory-rose-parasol-8",
+          "ruscrafting44/carving/understory/understory-rose-parasol-9",
+          "ruscrafting44/carving/understory/understory-rose-parasol-10",
+          "ruscrafting44/carving/understory/understory-rose-parasol-11"
+        ],
+        "chance": 0.58,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "ruscrafting44/carving/understory/understory-hazel-0",
+          "ruscrafting44/carving/understory/understory-hazel-1",
+          "ruscrafting44/carving/understory/understory-hazel-2",
+          "ruscrafting44/carving/understory/understory-hazel-3",
+          "ruscrafting44/carving/understory/understory-hazel-4",
+          "ruscrafting44/carving/understory/understory-hazel-5",
+          "ruscrafting44/carving/understory/understory-hazel-6",
+          "ruscrafting44/carving/understory/understory-hazel-7",
+          "ruscrafting44/carving/understory/understory-hazel-8",
+          "ruscrafting44/carving/understory/understory-hazel-9",
+          "ruscrafting44/carving/understory/understory-hazel-10",
+          "ruscrafting44/carving/understory/understory-hazel-11"
+        ],
+        "chance": 0.56,
+        "density": 2,
+        "carvingSupport": "CARVING_ONLY",
+        "mode": "ORGANIC_STILT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
+  "caves": [
+    "noise/biomes/carving/understory"
+  ]
+}

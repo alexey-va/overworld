@@ -1,0 +1,194 @@
+{
+  "name": "Tepui · Red Headwall",
+  "color": "#AC6146",
+  "rarity": 1,
+  "derivative": "minecraft:windswept_hills",
+  "vanillaDerivative": "minecraft:windswept_hills",
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 9,
+      "palette": [
+        {
+          "block": "minecraft:andesite",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.48
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 9,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 3.75
+      },
+      "zoom": 1.62
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 24,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.06
+      },
+      "zoom": 1.12
+    },
+    {
+      "minHeight": 10,
+      "maxHeight": 17,
+      "palette": [
+        {
+          "block": "minecraft:andesite",
+          "weight": 26
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 20
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:stone",
+          "weight": 15
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 32
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.48
+      },
+      "zoom": 1.12
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_tepui_headwall",
+      "temperature": 0.88,
+      "humidity": 0.94,
+      "downfallType": "rain",
+      "skyColor": "#8BBFE2",
+      "fogColor": "#D3E5DF",
+      "waterColor": "#279D9D",
+      "waterFogColor": "#15565C",
+      "grassColor": "#50904D",
+      "foliageColor": "#21694A"
+    }
+  ]
+}

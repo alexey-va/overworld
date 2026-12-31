@@ -1,0 +1,29 @@
+{
+  "variables": [
+    {
+      "name": "bed",
+      "engineStreamValue": "HEIGHT"
+    },
+    {
+      "name": "head",
+      "engineStreamValue": "WATER_HEAD"
+    },
+    {
+      "name": "grain",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.117,
+        "seed": 515061
+      }
+    },
+    {
+      "name": "patch",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "zoom": 0.51,
+        "seed": 346341
+      }
+    }
+  ],
+  "expression": "(if(bed-head<-7.5+grain,0,if(bed-head<-4+grain,1,if(bed-head<-2.4+grain,2,if(bed-head<-.5,if(grain<.56,3,4),if(bed-head<.93+.9*patch,if(grain>.68,6,5),if(bed-head<1.78+.95*patch,if(grain>.5,6,7),if(bed-head<2.25+1.3*patch,if(grain>.54,8,7),if(bed-head<3.15+1.77*patch,if(grain<.32,10,if(grain>.75,12,9)),if(bed-head<4.65+2.9*patch,if(grain<.28,11,if(grain<.76,3,12)),if(grain<.23,14,if(grain>.77,15,13))))))))))))/15"
+}

@@ -1,0 +1,9 @@
+{
+  "functions": [
+    {
+      "name": "waterrole",
+      "engineStreamValue": "WATER_ROLE"
+    }
+  ],
+  "expression": "if(waterrole(x+8,y+8) + waterrole(x+2,y+2) + waterrole(x+13,y+2) + waterrole(x+2,y+13) + waterrole(x+13,y+13) > 0, 1, 0)"
+}

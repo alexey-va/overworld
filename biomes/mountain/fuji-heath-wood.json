@@ -1,0 +1,120 @@
+{
+  "name": "Fuji Pines",
+  "color": "#385645",
+  "rarity": 1,
+  "derivative": "minecraft:old_growth_spruce_taiga",
+  "vanillaDerivative": "minecraft:old_growth_spruce_taiga",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    "snippet/biome-palette/grass/top-1-1-flat3-3",
+    "snippet/biome-palette/gravel/cyan-terracotta-2-4-steep4",
+    "snippet/biome-palette/stone/cobble-2-4-steep4",
+    "snippet/biome-palette/grass/top-1-1-flat4",
+    "snippet/biome-palette/soil/dirt-3-3-flat3"
+  ],
+  "objects": [
+    "snippet/object-placer/landmarks/spruce-stand",
+    "snippet/object-placer/landmarks/pine-grove",
+    "snippet/object-placer/landmarks/shrub-patch",
+    "snippet/object-placer/clutter/boulder-c0-135",
+    "snippet/object-placer/clutter/spruceclutt-c0-35",
+    "snippet/object-placer/clutter/stump-paint-c0-075-spruce"
+  ],
+  "decorators": [
+    "snippet/decorator/flowers/meadow-mix-c0-2-simplex-z0-2",
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:tall_grass"
+        }
+      ]
+    },
+    {
+      "chance": 0.5,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        }
+      ]
+    },
+    "snippet/decorator/shrubs/sweet-berry-young-c0-02",
+    "snippet/decorator/plants/leaf-litter",
+    "snippet/decorator/shrubs/bush",
+    "snippet/decorator/grass/moss-fern-c0-1"
+  ],
+  "wall": "snippet/biome-palette/wall/stone-andesite-gravel-cyan-terracotta",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.37,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "clamp": {
+          "minimumHeight": 247,
+          "maximumHeight": 334
+        },
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block"
+        ],
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1.9
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.26,
+        "density": 1,
+        "carvingSupport": "SURFACE_ONLY",
+        "clamp": {
+          "minimumHeight": 247,
+          "maximumHeight": 349
+        },
+        "groundWhitelist": [
+          "minecraft:grass_block",
+          "minecraft:moss_block"
+        ],
+        "slopeCondition": {
+          "minimumSlope": 0.2,
+          "maximumSlope": 2.6
+        },
+        "mirror": "RANDOM",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
+}

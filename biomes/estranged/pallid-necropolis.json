@@ -17,9 +17,19 @@
   ],
   "generators": [
     {
-      "generator": "sinkholes",
-      "max": 40,
-      "min": 2
+      "generator": "smooth-dunes",
+      "min": 12,
+      "max": 30
+    },
+    {
+      "generator": "vascular-cracked-cliffs",
+      "min": 2,
+      "max": 10
+    },
+    {
+      "generator": "spikes",
+      "min": 0,
+      "max": 12
     }
   ],
   "wall": {
@@ -271,7 +281,7 @@
   "terrain3D": {
     "enabled": true,
     "seed": 30169,
-    "amplitude": 26,
+    "amplitude": 14,
     "horizontalScale": 160,
     "verticalScale": 44,
     "densityStyle": {

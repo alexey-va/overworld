@@ -1,0 +1,126 @@
+{
+  "name": "Ink Isles Lagoon 08",
+  "color": "#E1B028",
+  "rarity": 1,
+  "derivative": "minecraft:jungle",
+  "vanillaDerivative": "minecraft:jungle",
+  "generators": [
+    {
+      "min": 20,
+      "max": 21,
+      "generator": "flat"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "layers": [
+    {
+      "minHeight": 8,
+      "maxHeight": 8,
+      "palette": [
+        {
+          "block": "minecraft:water",
+          "data": {
+            "level": 0
+          }
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "zoom": 0.81
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:clay"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.33
+      },
+      "zoom": 0.81
+    },
+    {
+      "minHeight": 14,
+      "maxHeight": 14,
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:deepslate",
+          "data": {
+            "axis": "y"
+          }
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ],
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "zoom": 0.81
+    }
+  ],
+  "customDerivitives": [
+    {
+      "id": "rc_ink_lagoon",
+      "temperature": 0.75,
+      "humidity": 0.71,
+      "downfallType": "rain",
+      "grassColor": "#97BA9D",
+      "foliageColor": "#386447",
+      "waterColor": "#496DA5",
+      "waterFogColor": "#36577E",
+      "skyColor": "#97AFE4",
+      "fogColor": "#D0DBEF",
+      "tags": [
+        "minecraft:allows_tropical_fish_spawns_at_any_height"
+      ],
+      "spawns": [
+        {
+          "type": "minecraft:tropical_fish",
+          "minCount": 8,
+          "maxCount": 8,
+          "weight": 25,
+          "group": "WATER_AMBIENT"
+        }
+      ]
+    }
+  ],
+  "entitySpawners": [
+    "codex/water/squid"
+  ]
+}

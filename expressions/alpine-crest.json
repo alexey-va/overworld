@@ -1,0 +1,29 @@
+{
+  "functions": [
+    {
+      "name": "divide",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "seed": 63521,
+        "zoom": 2.1
+      }
+    },
+    {
+      "name": "spur",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "seed": 91847,
+        "zoom": 1.12
+      }
+    },
+    {
+      "name": "talus",
+      "styleValue": {
+        "style": "SIMPLEX",
+        "seed": 75919,
+        "zoom": 0.53
+      }
+    }
+  ],
+  "expression": "min(1,max(0,0.96-1.10*abs(2*divide(x+0.23*z,0.74*z-0.15*x)-1)-0.44*abs(2*spur(0.82*x-0.37*z,z+0.13*x)-1)+0.24*(talus(x,z)-0.5)))"
+}

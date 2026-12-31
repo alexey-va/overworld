@@ -9,6 +9,11 @@
       "min": 23,
       "max": 200,
       "generator": "spikes"
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 68
     }
   ],
   "wall": "snippet/biome-palette/wall/andesite-stone-cobble",
@@ -110,7 +115,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

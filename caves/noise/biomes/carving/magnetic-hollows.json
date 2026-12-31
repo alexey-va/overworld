@@ -3,7 +3,7 @@
     "enabled": true,
     "verticalRange": {
       "min": 6,
-      "max": 660
+      "max": 596
     },
     "baseDensityStyle": {
       "style": "SIMPLEX_VASCULAR",
@@ -11,8 +11,8 @@
     },
     "detailDensityStyle": {
       "style": "VASCULAR",
-      "exponent": 1.54,
-      "zoom": 1.14
+      "zoom": 1.14,
+      "exponent": 1.54
     },
     "warpStyle": {
       "style": "SIMPLEX",
@@ -22,14 +22,14 @@
     "detailWeight": 0.08,
     "warpStrength": 0.22,
     "densityThreshold": {
-      "min": -0.17,
-      "max": -0.09,
+      "min": -0.085,
+      "max": -0.045,
       "style": {
         "style": "SIMPLEX",
         "zoom": 0.76
       }
     },
-    "thresholdBias": 0.217,
+    "thresholdBias": 0.13,
     "sampleStep": 2,
     "surfaceClearance": 12,
     "allowSurfaceBreak": false,
@@ -52,25 +52,37 @@
         "threshold": 0.03,
         "verticalRange": {
           "min": 18,
-          "max": 620
+          "max": 556
         },
         "invert": false
       },
       {
         "style": {
-          "style": "CLOVER",
+          "style": "SIMPLEX",
           "zoom": 1.58
         },
         "weight": 0.035,
         "threshold": 0.2,
         "verticalRange": {
           "min": 40,
-          "max": 560
+          "max": 496
+        },
+        "invert": false
+      },
+      {
+        "style": {
+          "expression": "cave-crossings"
+        },
+        "weight": 1.105,
+        "threshold": 0,
+        "verticalRange": {
+          "min": 22,
+          "max": 192
         },
         "invert": false
       }
     ],
     "verticalEdgeFade": 36,
-    "verticalEdgeFadeStrength": 0.24
+    "verticalEdgeFadeStrength": 0.12
   }
 }

@@ -161,20 +161,6 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/swamp/curtain-willow"
-        ],
-        "chance": 0.35,
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
-          "procedural/trees/swamp/young-curtain-willow"
-        ],
-        "chance": 0.5,
-        "mirror": "RANDOM"
-      },
-      {
-        "place": [
           "procedural/trees/swamp/sunken-willow"
         ],
         "chance": 0.12,
@@ -229,5 +215,43 @@
         }
       }
     ]
-  }
+  },
+  "objects": [
+    {
+      "place": [
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "procedural/trees/swamp/curtain-willow",
+        "trees/darkoak/generic1",
+        "trees/darkoak/generic5"
+      ],
+      "chance": 0.35,
+      "mirror": "RANDOM"
+    },
+    {
+      "place": [
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "procedural/trees/swamp/young-curtain-willow",
+        "trees/darkoak/generic2",
+        "trees/darkoak/generic3",
+        "trees/darkoak/generic7",
+        "trees/darkoak/generic11"
+      ],
+      "chance": 0.5,
+      "mirror": "RANDOM"
+    }
+  ]
 }

@@ -1,0 +1,18 @@
+{
+  "functions": [
+    {
+      "name": "field",
+      "styleValue": {
+        "style": "CELLULAR",
+        "seed": 7828,
+        "zoom": 0.33,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.23,
+          "multiplier": 3
+        }
+      }
+    }
+  ],
+  "expression": "if(abs(field(x+1.10,y)-field(x-1.10,y)) + abs(field(x,y+1.10)-field(x,y-1.10)) + abs(field(x+0.78,y+0.78)-field(x-0.78,y-0.78)) + abs(field(x+0.78,y-0.78)-field(x-0.78,y+0.78)) > 0, 1, if(abs(field(x+2.16,y)-field(x-2.16,y)) + abs(field(x,y+2.16)-field(x,y-2.16)) + abs(field(x+1.53,y+1.53)-field(x-1.53,y-1.53)) + abs(field(x+1.53,y-1.53)-field(x-1.53,y+1.53)) > 0, 0.5, 0))"
+}

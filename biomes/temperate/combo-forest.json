@@ -19,7 +19,6 @@
     }
   ],
   "children": [
-    "temperate/oak-denmyre",
     "temperate/combo-forest-extended"
   ],
   "generators": [
@@ -65,7 +64,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -77,7 +77,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-hamlets",
@@ -88,7 +89,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 123,
       "separation": 53,
-      "salt": 7302
+      "salt": 7302,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-towns",
@@ -100,7 +102,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 340,
       "separation": 146,
-      "salt": 7303
+      "salt": 7303,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {
@@ -110,22 +113,6 @@
           "procedural/trees/temperate/entwined-oak-and-birch"
         ],
         "chance": 0.5,
-        "carvingSupport": "SURFACE_ONLY",
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/trees/temperate/grey-beech"
-        ],
-        "chance": 0.4,
         "carvingSupport": "SURFACE_ONLY",
         "rotation": {
           "enabled": true,
@@ -179,5 +166,40 @@
         "mode": "PAINT"
       }
     ]
-  }
+  },
+  "objects": [
+    {
+      "place": [
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "procedural/trees/temperate/grey-beech",
+        "trees/oak/toak1",
+        "trees/oak/toak4",
+        "trees/oak/shoakgeneric4",
+        "trees/oak/shoakgeneric7",
+        "trees/birch/antioch8",
+        "trees/birch/antioch13"
+      ],
+      "chance": 0.4,
+      "carvingSupport": "SURFACE_ONLY",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      }
+    }
+  ]
 }

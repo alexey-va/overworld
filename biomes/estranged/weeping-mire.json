@@ -1,7 +1,7 @@
 {
   "name": "Weeping Mire",
   "color": "#6E7A3C",
-  "rarity": 5,
+  "rarity": 10,
   "derivative": "minecraft:swamp",
   "vanillaDerivative": "minecraft:swamp",
   "customDerivitives": [
@@ -20,9 +20,9 @@
   ],
   "generators": [
     {
-      "generator": "marsh",
-      "max": 9,
-      "min": 2
+      "generator": "smooth-dunes",
+      "min": 2,
+      "max": 6
     }
   ],
   "wall": {
@@ -233,7 +233,8 @@
       "spacing": 74,
       "separation": 31,
       "salt": 7322,
-      "allowWater": true
+      "allowWater": true,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-oddities",
@@ -244,7 +245,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 136,
       "separation": 58,
-      "salt": 7381
+      "salt": 7381,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-sites",
@@ -261,7 +263,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 50,
       "separation": 21,
-      "salt": 7301
+      "salt": 7301,
+      "spreadChance": 0.3333333333333333
     },
     {
       "placementId": "generated-homes",
@@ -272,7 +275,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 97,
       "separation": 42,
-      "salt": 7342
+      "salt": 7342,
+      "spreadChance": 0.3333333333333333
     }
   ]
 }

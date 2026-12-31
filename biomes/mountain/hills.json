@@ -23,17 +23,17 @@
   ],
   "generators": [
     {
-      "generator": "woodland",
-      "max": 38,
-      "min": 16
+      "generator": "mountain/alpine-spine",
+      "min": 8,
+      "max": 14
     },
     {
-      "generator": "old-hills",
+      "generator": "mountain/pine-ravines",
       "min": 0,
-      "max": 54
+      "max": 76
     }
   ],
-  "wall": "snippet/biome-palette/wall/stone-andesite-gravel-cyan-terracotta",
+  "wall": "snippet/biome-palette/wall/stone-andesite",
   "layers": [
     "snippet/biome-palette/grass/top-1-1-flat3-3",
     "snippet/biome-palette/gravel/cyan-terracotta-2-4-steep4",
@@ -110,7 +110,27 @@
     "style": "IRIS",
     "zoom": 8.2
   },
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
+  "terrain3D": {
+    "enabled": true,
+    "seed": 30103,
+    "amplitude": 4,
+    "horizontalScale": 236,
+    "verticalScale": 64,
+    "densityStyle": {
+      "style": "SIMPLEX",
+      "zoom": 1.67
+    },
+    "crackDepth": 0,
+    "crackWidth": 2,
+    "crackScale": 416,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0,
+    "slopeFade": 0.42,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  },
   "structures": [
     {
       "placementId": "generated-mines",
@@ -121,7 +141,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ]
 }

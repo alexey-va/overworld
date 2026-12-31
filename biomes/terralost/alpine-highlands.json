@@ -36,14 +36,19 @@
   ],
   "generators": [
     {
-      "min": 29,
-      "max": 53,
-      "generator": "jungle"
+      "min": 48,
+      "max": 60,
+      "generator": "mountain"
     },
     {
+      "min": 6,
+      "max": 14,
+      "generator": "rare-hills"
+    },
+    {
+      "generator": "terraces/stone-shelves",
       "min": 0,
-      "max": 220,
-      "generator": "ranges"
+      "max": 51
     }
   ],
   "wall": {
@@ -187,7 +192,7 @@
   "terrain3D": {
     "enabled": true,
     "seed": 30109,
-    "amplitude": 38,
+    "amplitude": 30,
     "horizontalScale": 144,
     "verticalScale": 52,
     "densityStyle": {
@@ -213,7 +218,8 @@
       "distribution": "RANDOM_SPREAD",
       "spacing": 95,
       "separation": 41,
-      "salt": 7307
+      "salt": 7307,
+      "spreadChance": 0.3333333333333333
     }
   ],
   "proceduralObjects": {

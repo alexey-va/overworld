@@ -3,15 +3,15 @@
     "enabled": true,
     "verticalRange": {
       "min": 6,
-      "max": 720
+      "max": 656
     },
     "baseDensityStyle": {
       "style": "SIMPLEX",
-      "zoom": 1.12
+      "zoom": 1.169
     },
     "detailDensityStyle": {
       "style": "SIMPLEX",
-      "zoom": 0.88
+      "zoom": 0.9185
     },
     "warpStyle": {
       "style": "FRACTAL_WATER",
@@ -21,24 +21,24 @@
     "detailWeight": 0.08,
     "warpStrength": 0.2,
     "densityThreshold": {
-      "min": -0.11,
-      "max": -0.03,
+      "min": -0.055,
+      "max": -0.015,
       "style": {
         "style": "SIMPLEX",
         "zoom": 0.66
       }
     },
-    "thresholdBias": 0.297,
+    "thresholdBias": 0.095,
     "sampleStep": 2,
-    "surfaceClearance": 5,
+    "surfaceClearance": 12,
     "allowSurfaceBreak": true,
     "surfaceBreakStyle": {
       "style": "SIMPLEX",
       "zoom": 0.82
     },
-    "surfaceBreakNoiseThreshold": 0.58,
-    "surfaceBreakDepth": 20,
-    "surfaceBreakThresholdBoost": 0.1,
+    "surfaceBreakNoiseThreshold": 0.65,
+    "surfaceBreakDepth": 6,
+    "surfaceBreakThresholdBoost": 0.02,
     "objectMinDepthBelowSurface": 12,
     "defaultObjectAnchor": "FLOOR",
     "defaultObjectPlaceMode": "ORGANIC_STILT",
@@ -58,7 +58,7 @@
         "threshold": 0.02,
         "verticalRange": {
           "min": 20,
-          "max": 720
+          "max": 656
         },
         "invert": false
       },
@@ -71,12 +71,26 @@
         "threshold": 0.07,
         "verticalRange": {
           "min": 6,
-          "max": 200
+          "max": 136
         },
         "invert": true
+      },
+      {
+        "style": {
+          "expression": "cave-crossings"
+        },
+        "weight": 1.18,
+        "threshold": 0,
+        "verticalRange": {
+          "min": 22,
+          "max": 192
+        },
+        "invert": false
       }
     ],
     "verticalEdgeFade": 24,
-    "verticalEdgeFadeStrength": 0.17
+    "verticalEdgeFadeStrength": 0.085,
+    "minCarveCells": 16,
+    "recoveryThresholdBoost": 0.035
   }
 }

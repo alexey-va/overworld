@@ -22,14 +22,16 @@
       "foliageColor": "#BE9D4F"
     }
   ],
-  "children": [
-    "savanna/acacia-denmyre"
-  ],
   "generators": [
     {
-      "min": 10,
-      "max": 100,
-      "generator": "mesa"
+      "min": 55,
+      "max": 85,
+      "generator": "plain-cliffs"
+    },
+    {
+      "generator": "terraces/stone-shelves",
+      "min": 0,
+      "max": 62
     }
   ],
   "biomeStyle": {

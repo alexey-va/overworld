@@ -1,0 +1,62 @@
+{
+  "name": "Emerald Cove · Limestone",
+  "color": "#C7C6C1",
+  "rarity": 1,
+  "derivative": "minecraft:jungle",
+  "vanillaDerivative": "minecraft:jungle",
+  "customDerivitives": [
+    {
+      "id": "rc_emerald_cove_limestone",
+      "temperature": 0.93,
+      "humidity": 0.87,
+      "downfallType": "rain",
+      "skyColor": "#81BDED",
+      "fogColor": "#C6E4E6",
+      "waterColor": "#39C7BD",
+      "waterFogColor": "#116962",
+      "grassColor": "#69AE43",
+      "foliageColor": "#428D34"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 20,
+      "max": 21
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "layers": [
+    {
+      "minHeight": 22,
+      "maxHeight": 22,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "palette": [
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:calcite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:calcite"
+        }
+      ]
+    }
+  ]
+}

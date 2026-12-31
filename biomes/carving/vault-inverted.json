@@ -1,0 +1,170 @@
+{
+  "name": "Перевёрнутый лес",
+  "rarity": 1,
+  "derivative": "minecraft:lush_caves",
+  "vanillaDerivative": "minecraft:lush_caves",
+  "caveMinDepthBelowSurface": 16,
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 1.67,
+      "fracture": {
+        "style": "IRIS",
+        "zoom": 0.6,
+        "multiplier": 25
+      }
+    },
+    "zoom": 5.3,
+    "palette": [
+      {
+        "block": "minecraft:tuff",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:moss_block",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:rooted_dirt",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:mossy_cobblestone",
+        "weight": 3
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.67,
+        "fracture": {
+          "style": "IRIS",
+          "zoom": 0.6,
+          "multiplier": 25
+        }
+      },
+      "zoom": 4.5,
+      "palette": [
+        {
+          "block": "minecraft:moss_block",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.67,
+        "fracture": {
+          "style": "IRIS",
+          "zoom": 0.6,
+          "multiplier": 25
+        }
+      },
+      "zoom": 5,
+      "palette": [
+        {
+          "block": "minecraft:moss_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:mossy_cobblestone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "rocks/vault/inverted/hanging-oak",
+        "rocks/vault/inverted/root-crown",
+        "rocks/vault/inverted/night-tree"
+      ],
+      "chance": 0.95,
+      "density": 2,
+      "carvingSupport": "CARVING_ONLY",
+      "caveAnchorMode": "CEILING",
+      "mode": "CEILING_HANG",
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "stiltSettings": {
+        "organicMaxScan": 3,
+        "organicJitter": 0,
+        "organicScratch": 0
+      }
+    }
+  ],
+  "decorators": [
+    {
+      "partOf": "NONE",
+      "chance": 0.033,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "weight": 1,
+          "data": {
+            "down": true
+          }
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.05,
+      "style": {
+        "style": "STATIC",
+        "zoom": 1
+      },
+      "stackMin": 1,
+      "stackMax": 1,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "weight": 1,
+          "data": {
+            "up": true
+          }
+        }
+      ]
+    }
+  ],
+  "caves": [
+    "noise/biomes/carving/vault-inverted"
+  ]
+}

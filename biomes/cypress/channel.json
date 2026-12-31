@@ -1,0 +1,86 @@
+{
+  "name": "Cypress · Backwater",
+  "color": "#5E623D",
+  "rarity": 1,
+  "derivative": "minecraft:river",
+  "vanillaDerivative": "minecraft:river",
+  "customDerivitives": [
+    {
+      "id": "rc_cypress_channel",
+      "grassColor": "#959D55",
+      "foliageColor": "#7D8B47",
+      "temperature": 0.83,
+      "humidity": 0.94,
+      "downfallType": "rain",
+      "skyColor": "#94ABA1",
+      "fogColor": "#B8BCA4",
+      "waterColor": "#5E623D",
+      "waterFogColor": "#383620"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "generators": [
+    {
+      "generator": "fen",
+      "min": 1,
+      "max": 6
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.69
+      },
+      "palette": [
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:clay"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.52
+      },
+      "palette": [
+        {
+          "block": "minecraft:dirt"
+        },
+        {
+          "block": "minecraft:rooted_dirt"
+        },
+        {
+          "block": "minecraft:mud"
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    "snippet/biome-palette/soil/dirt-coarse-1-3",
+    "snippet/biome-palette/stone/andesite-blend-6-18"
+  ],
+  "entitySpawners": [
+    "codex/water/tropical-fish"
+  ]
+}

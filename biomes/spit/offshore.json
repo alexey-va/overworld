@@ -1,0 +1,113 @@
+{
+  "name": "Spit · Offshore",
+  "color": "#255377",
+  "rarity": 1,
+  "derivative": "minecraft:warm_ocean",
+  "vanillaDerivative": "minecraft:warm_ocean",
+  "customDerivitives": [
+    {
+      "id": "rc_spit_offshore",
+      "temperature": 0.89,
+      "humidity": 0.7,
+      "downfallType": "rain",
+      "skyColor": "#8BBFE4",
+      "fogColor": "#CCDFEB",
+      "waterColor": "#326C9D",
+      "waterFogColor": "#367F83",
+      "grassColor": "#B8C268",
+      "foliageColor": "#779E45"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "generators": [
+    {
+      "generator": "flat",
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.61
+      },
+      "palette": [
+        {
+          "block": "minecraft:gravel"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:sand"
+        },
+        {
+          "block": "minecraft:clay"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:sand"
+        }
+      ]
+    },
+    {
+      "minHeight": 4,
+      "maxHeight": 6,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        },
+        {
+          "block": "minecraft:smooth_sandstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 12,
+      "maxHeight": 24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.83
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ],
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "entitySpawners": [
+    "codex/water/tropical-fish"
+  ]
+}

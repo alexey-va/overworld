@@ -3,8 +3,8 @@
   "noise": {
     "enabled": true,
     "verticalRange": {
-      "min": 282,
-      "max": 700
+      "min": 218,
+      "max": 636
     },
     "baseDensityStyle": {
       "style": "IRIS",
@@ -60,7 +60,7 @@
         "threshold": 0.02,
         "verticalRange": {
           "min": 18,
-          "max": 680
+          "max": 616
         },
         "invert": false
       },
@@ -73,7 +73,7 @@
         "threshold": 0.08,
         "verticalRange": {
           "min": 6,
-          "max": 220
+          "max": 156
         },
         "invert": true
       }
