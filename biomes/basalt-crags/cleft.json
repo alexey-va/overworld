@@ -1,0 +1,83 @@
+{
+  "name": "Basalt crags · Cleft",
+  "color": "#34313B",
+  "rarity": 1,
+  "derivative": "minecraft:meadow",
+  "vanillaDerivative": "minecraft:meadow",
+  "customDerivitives": [
+    {
+      "id": "rc_basalt_crags_cleft",
+      "temperature": 0.56,
+      "humidity": 0.47,
+      "downfallType": "rain",
+      "skyColor": "#9CB8D8",
+      "fogColor": "#E7E1D9",
+      "waterColor": "#508E89",
+      "waterFogColor": "#234E4B",
+      "grassColor": "#95B958",
+      "foliageColor": "#747835"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 6,
+      "maxHeight": 11,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.7
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 26,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.8
+      },
+      "palette": [
+        {
+          "block": "minecraft:deepslate"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:deepslate"
+        }
+      ]
+    }
+  ]
+}

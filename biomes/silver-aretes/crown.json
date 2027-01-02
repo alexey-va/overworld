@@ -1,0 +1,86 @@
+{
+  "name": "Silver arêtes · Crown",
+  "color": "#CBD3D6",
+  "rarity": 1,
+  "derivative": "minecraft:meadow",
+  "vanillaDerivative": "minecraft:meadow",
+  "customDerivitives": [
+    {
+      "id": "rc_silver_aretes_crown",
+      "temperature": 0.28,
+      "humidity": 0.58,
+      "downfallType": "rain",
+      "skyColor": "#98BAD7",
+      "fogColor": "#DAE7ED",
+      "waterColor": "#458DA7",
+      "waterFogColor": "#1B5063",
+      "grassColor": "#95B958",
+      "foliageColor": "#477755"
+    }
+  ],
+  "terrain3D": {
+    "enabled": false
+  },
+  "hydrologyPolicy": {
+    "streams": "BLOCK",
+    "ponds": "BLOCK"
+  },
+  "generators": [
+    {
+      "generator": "mountain/alpine-spine",
+      "min": 6,
+      "max": 18
+    },
+    {
+      "generator": "mountain/pine-ravines",
+      "min": 0,
+      "max": 4
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 6,
+      "maxHeight": 11,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.7
+      },
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ]
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 26,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 2.8
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:stone"
+        },
+        {
+          "block": "minecraft:andesite"
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 Codex is a world generation pack for the [RusCrafting fork of Iris](https://github.com/alexey-va/Iris).
 It adds landscapes such as the White Ridges, the Valley of Stone Arches, karst basins,
 flooded taiga and a whale skeleton in a wildflower meadow. The pack contains 25 regions
-and 129 variants across 69 landmark rules.
+and 135 variants across 71 landmark rules.
 
 [Download the pack](https://github.com/alexey-va/overworld/archive/refs/heads/master.zip)
 · [Dimension settings](dimensions/codex.json)
@@ -15,7 +15,7 @@ and 129 variants across 69 landmark rules.
    working copy instead, run `git clone --depth 1 https://github.com/alexey-va/overworld.git codex`.
 2. Build [Iris Studio](https://github.com/alexey-va/iris-studio) with the RusCrafting
    engine. Its custom terrain and hydrology rules require the matching engine.
-   Set `IRIS_HOME` to the [tested Iris checkout](https://github.com/alexey-va/Iris/commit/3123f80c6607c9873f2e260bfdc4c5a2cdfce649)
+   Set `IRIS_HOME` to the [tested Iris checkout](https://github.com/alexey-va/Iris/commit/71db32168916f23774827e3e818abd8495ff039f)
    when building Studio. Generate the engine and schema from that same checkout.
 3. Open the `codex` folder containing `dimensions/codex.json` in Studio.
    Select the `codex` dimension. Seed `1337` is a useful starting point.
@@ -26,16 +26,21 @@ Overlaying a previous version can leave retired caves and objects in the pack.
 
 ## Places to preview
 
-On seed `1337`, visit these X and Z coordinates in the Codex dimension.
+These locations were sampled in the regular pack on seed `1337`, using Iris
+`5.0.0-native37`. The continental preview uses a separate drainage plan and
+has different locations.
 
 | Landscape | X | Z | What to look for |
 |---|---:|---:|---|
-| Basalt delta | −6904 | 285 | Follow the channel west into the sea. The banks open at different points. |
-| White terraces | 3888 | 8000 | Short limestone faces between grassy benches. |
-| Grey terraces | 9152 | −7168 | Stone and andesite along the meadow edges. |
+| White Ridges | −2768 | −7920 | A high limestone crest with branching spurs. |
+| Folded peaks | 2096 | −3872 | Narrow ribs and creases between the peaks. |
+| Silver arêtes | 2336 | −12176 | A meadow below the grey rock faces. |
+| Basalt crags | 1248 | −2720 | Deep cuts between dark ridges. |
+| Alpine spur | −1152 | −1040 | A smaller silver ridge with a spruce slope. |
+| Stone terraces | 5728 | −4176 | Grassy ledges between stone outcrops. |
 
-The generator chooses the rock palette for each terrace site. Other seeds move
-the sites and reshape the coast.
+The seed determines the rock palette at each terrace site. It also shapes
+the mountain ranges and the smaller outcrops around them.
 
 ## Base and compatibility
 

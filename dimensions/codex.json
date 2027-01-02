@@ -2491,7 +2491,8 @@
             "structureExclusionRadius": 135
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
       "id": "cascade",
@@ -2728,7 +2729,9 @@
             "structureExclusionRadius": 169
           }
         }
-      ]
+      ],
+      "matchTerrain": true,
+      "fallbackAttempts": 16
     },
     {
       "id": "fuji",
@@ -2794,7 +2797,8 @@
             "meltwaterReach": 222
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
       "id": "caldera",
@@ -2860,7 +2864,8 @@
             "maxLavaFlows": 5
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
       "id": "rainwell",
@@ -2931,7 +2936,8 @@
             ]
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
       "id": "rift",
@@ -2988,7 +2994,8 @@
             "inheritRegionObjects": false
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
       "id": "gate",
@@ -3227,7 +3234,8 @@
             ]
           }
         }
-      ]
+      ],
+      "fallbackAttempts": 18
     },
     {
       "id": "verdant",
@@ -3304,7 +3312,8 @@
             "pillarCount": 56
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
       "id": "ridge",
@@ -3426,10 +3435,11 @@
             ]
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-harvest",
+      "id": "harvest",
       "spacing": 174,
       "radius": 238,
       "attempts": 29,
@@ -3675,7 +3685,7 @@
       ]
     },
     {
-      "id": "codex-pamukkale",
+      "id": "pamukkale",
       "spacing": 143,
       "radius": 262,
       "attempts": 24,
@@ -3956,7 +3966,7 @@
       ]
     },
     {
-      "id": "codex-cursed",
+      "id": "cursed",
       "spacing": 142,
       "radius": 290,
       "attempts": 13,
@@ -4075,10 +4085,11 @@
           "minDryFraction": 0.84,
           "maxHeightRange": 141
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-crimson",
+      "id": "crimson",
       "spacing": 165,
       "radius": 423,
       "attempts": 20,
@@ -4214,19 +4225,14 @@
         {
           "radius": 326,
           "grid": 7,
-          "minDryFraction": 0.98,
+          "minDryFraction": 0.84,
           "maxHeightRange": 141
-        },
-        {
-          "radius": 398,
-          "grid": 9,
-          "rimOnly": true,
-          "minDryFraction": 0.875
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-ink",
+      "id": "ink",
       "spacing": 159,
       "radius": 261,
       "attempts": 12,
@@ -4430,7 +4436,7 @@
       ]
     },
     {
-      "id": "codex-valley",
+      "id": "valley",
       "spacing": 157,
       "radius": 456,
       "attempts": 20,
@@ -4592,19 +4598,14 @@
         {
           "radius": 351,
           "grid": 7,
-          "minDryFraction": 0.98,
+          "minDryFraction": 0.84,
           "maxHeightRange": 141
-        },
-        {
-          "radius": 429,
-          "grid": 9,
-          "rimOnly": true,
-          "minDryFraction": 0.875
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-lanternriver",
+      "id": "lanternriver",
       "spacing": 221,
       "radius": 360,
       "attempts": 17,
@@ -4744,19 +4745,14 @@
         {
           "radius": 277,
           "grid": 7,
-          "minDryFraction": 0.98,
+          "minDryFraction": 0.84,
           "maxHeightRange": 141
-        },
-        {
-          "radius": 338,
-          "grid": 9,
-          "rimOnly": true,
-          "minDryFraction": 0.875
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-harvest-contour",
+      "id": "harvest-contour",
       "spacing": 153,
       "radius": 168,
       "attempts": 29,
@@ -4870,7 +4866,7 @@
       ]
     },
     {
-      "id": "codex-fjord",
+      "id": "fjord",
       "spacing": 181,
       "radius": 432,
       "attempts": 32,
@@ -5021,7 +5017,7 @@
       ]
     },
     {
-      "id": "codex-outer-chain",
+      "id": "outer-chain",
       "spacing": 127,
       "radius": 664,
       "attempts": 23,
@@ -5182,7 +5178,7 @@
       ]
     },
     {
-      "id": "codex-dover",
+      "id": "dover",
       "spacing": 185,
       "radius": 264,
       "attempts": 22,
@@ -5346,7 +5342,7 @@
       ]
     },
     {
-      "id": "codex-shoals",
+      "id": "shoals",
       "spacing": 63,
       "radius": 256,
       "attempts": 11,
@@ -5927,7 +5923,7 @@
       ]
     },
     {
-      "id": "codex-northern-isles",
+      "id": "northern-isles",
       "spacing": 76,
       "radius": 344,
       "attempts": 17,
@@ -6212,7 +6208,7 @@
       ]
     },
     {
-      "id": "codex-wooded-isles",
+      "id": "wooded-isles",
       "spacing": 77,
       "radius": 416,
       "attempts": 14,
@@ -7314,7 +7310,8 @@
           }
         }
       ],
-      "priority": 0
+      "priority": 0,
+      "matchTerrain": true
     },
     {
       "id": "oasis-great",
@@ -7552,7 +7549,8 @@
           }
         }
       ],
-      "priority": 0
+      "priority": 0,
+      "matchTerrain": true
     },
     {
       "id": "chalk-inlet",
@@ -8322,7 +8320,8 @@
             "mouthRadius": 11
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
       "id": "dolomites",
@@ -8572,10 +8571,11 @@
             ]
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-stone-terraces",
+      "id": "stone-terraces",
       "spacing": 180,
       "radius": 227,
       "probability": 0.86,
@@ -8687,7 +8687,7 @@
       ]
     },
     {
-      "id": "codex-headlands",
+      "id": "headlands",
       "spacing": 105,
       "radius": 184,
       "attempts": 25,
@@ -9203,7 +9203,8 @@
           }
         }
       ],
-      "priority": 0
+      "priority": 0,
+      "matchTerrain": true
     },
     {
       "id": "oasis-plain",
@@ -9369,10 +9370,11 @@
           }
         }
       ],
-      "priority": 0
+      "priority": 0,
+      "matchTerrain": true
     },
     {
-      "id": "codex-fossil-basin",
+      "id": "fossil-basin",
       "priority": 1,
       "fillGaps": true,
       "spacing": 113,
@@ -9450,10 +9452,11 @@
             "valleyShape": "MEADOW"
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-vanishing-river",
+      "id": "vanishing-river",
       "priority": 5,
       "fillGaps": true,
       "spacing": 92,
@@ -9650,7 +9653,7 @@
       ]
     },
     {
-      "id": "codex-underground-sea",
+      "id": "underground-sea",
       "priority": 0,
       "fillGaps": true,
       "spacing": 105,
@@ -9688,7 +9691,7 @@
       ]
     },
     {
-      "id": "codex-lost-world",
+      "id": "lost-world",
       "priority": 3,
       "fillGaps": true,
       "spacing": 94,
@@ -9770,7 +9773,7 @@
       ]
     },
     {
-      "id": "codex-hanging-lakes",
+      "id": "hanging-lakes",
       "priority": 3,
       "fillGaps": true,
       "spacing": 123,
@@ -9852,7 +9855,7 @@
       ]
     },
     {
-      "id": "codex-fractured-plateau",
+      "id": "fractured-plateau",
       "priority": 5,
       "fillGaps": true,
       "spacing": 116,
@@ -9931,10 +9934,11 @@
             ]
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-glacier-heart",
+      "id": "glacier-heart",
       "priority": 0,
       "fillGaps": true,
       "spacing": 187,
@@ -10083,7 +10087,7 @@
       ]
     },
     {
-      "id": "codex-frozen-wave",
+      "id": "frozen-wave",
       "priority": 2,
       "fillGaps": true,
       "spacing": 162,
@@ -10145,7 +10149,7 @@
       ]
     },
     {
-      "id": "codex-ice-cathedral",
+      "id": "ice-cathedral",
       "priority": 1,
       "fillGaps": true,
       "spacing": 156,
@@ -10209,7 +10213,7 @@
       ]
     },
     {
-      "id": "codex-blue-hole",
+      "id": "blue-hole",
       "priority": 0,
       "fillGaps": true,
       "spacing": 222,
@@ -10265,7 +10269,7 @@
       ]
     },
     {
-      "id": "codex-sunken-continent",
+      "id": "sunken-continent",
       "priority": 0,
       "fillGaps": true,
       "spacing": 222,
@@ -10325,7 +10329,7 @@
       ]
     },
     {
-      "id": "codex-dragon-bay",
+      "id": "dragon-bay",
       "priority": 0,
       "fillGaps": true,
       "spacing": 222,
@@ -10377,7 +10381,7 @@
       ]
     },
     {
-      "id": "codex-coral-atoll",
+      "id": "coral-atoll",
       "priority": 0,
       "fillGaps": true,
       "spacing": 222,
@@ -10429,7 +10433,7 @@
       ]
     },
     {
-      "id": "codex-rock-wave",
+      "id": "rock-wave",
       "priority": 0,
       "fillGaps": true,
       "spacing": 123,
@@ -10491,7 +10495,7 @@
       ]
     },
     {
-      "id": "codex-rainbow-range",
+      "id": "rainbow-range",
       "priority": 2,
       "fillGaps": true,
       "spacing": 113,
@@ -10549,7 +10553,7 @@
       ]
     },
     {
-      "id": "codex-impact-crater",
+      "id": "impact-crater",
       "priority": 0,
       "fillGaps": true,
       "spacing": 123,
@@ -10619,7 +10623,7 @@
       ]
     },
     {
-      "id": "codex-hoodoo-desert",
+      "id": "hoodoo-desert",
       "priority": 2,
       "fillGaps": true,
       "spacing": 118,
@@ -10681,7 +10685,7 @@
       ]
     },
     {
-      "id": "codex-petrified-forest",
+      "id": "petrified-forest",
       "priority": 0,
       "fillGaps": true,
       "spacing": 123,
@@ -10739,7 +10743,7 @@
       ]
     },
     {
-      "id": "codex-giant-city",
+      "id": "giant-city",
       "priority": 0,
       "fillGaps": true,
       "spacing": 113,
@@ -10805,7 +10809,7 @@
       ]
     },
     {
-      "id": "codex-emerald-maze",
+      "id": "emerald-maze",
       "priority": 0,
       "fillGaps": true,
       "spacing": 124,
@@ -10867,7 +10871,7 @@
       ]
     },
     {
-      "id": "codex-hot-springs",
+      "id": "hot-springs",
       "priority": 0,
       "fillGaps": true,
       "spacing": 187,
@@ -11048,7 +11052,7 @@
       ]
     },
     {
-      "id": "codex-mist-bowls",
+      "id": "mist-bowls",
       "priority": 3,
       "fillGaps": true,
       "spacing": 123,
@@ -11718,10 +11722,11 @@
           }
         }
       ],
-      "fillGaps": true
+      "fillGaps": true,
+      "fallbackAttempts": 9
     },
     {
-      "id": "codex-flooded-taiga",
+      "id": "flooded-taiga",
       "priority": -5,
       "fillGaps": true,
       "spacing": 61,
@@ -11779,10 +11784,11 @@
             ]
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-twin-spit",
+      "id": "twin-spit",
       "priority": -10,
       "fillGaps": true,
       "radius": 284,
@@ -11875,7 +11881,7 @@
       ]
     },
     {
-      "id": "codex-emerald-cove",
+      "id": "emerald-cove",
       "priority": -10,
       "fillGaps": true,
       "radius": 260,
@@ -11962,7 +11968,7 @@
       ]
     },
     {
-      "id": "codex-atlantic-windows",
+      "id": "atlantic-windows",
       "priority": -10,
       "fillGaps": true,
       "radius": 232,
@@ -12049,7 +12055,7 @@
       ]
     },
     {
-      "id": "codex-tidal-gardens",
+      "id": "tidal-gardens",
       "priority": -10,
       "fillGaps": true,
       "radius": 182,
@@ -12138,7 +12144,7 @@
       ]
     },
     {
-      "id": "codex-golden-delta",
+      "id": "golden-delta",
       "priority": -10,
       "fillGaps": true,
       "radius": 288,
@@ -12242,10 +12248,10 @@
       ]
     },
     {
-      "id": "codex-cypress-backwater",
+      "id": "cypress-backwater",
       "priority": -10,
       "fillGaps": true,
-      "radius": 220,
+      "radius": 272,
       "spacing": 126,
       "probability": 0.58,
       "attempts": 28,
@@ -12277,11 +12283,11 @@
           "weight": 1,
           "landform": {
             "kind": "CYPRESS_BACKWATER",
-            "radius": 220,
+            "radius": 272,
             "height": 12,
             "floorY": 50,
             "irregularity": 0.87,
-            "structureExclusionRadius": 188,
+            "structureExclusionRadius": 232,
             "inheritRegionObjects": false,
             "bands": [
               {
@@ -12299,10 +12305,11 @@
             ]
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-black-braids",
+      "id": "black-braids",
       "priority": -10,
       "fillGaps": true,
       "radius": 308,
@@ -12405,7 +12412,7 @@
       ]
     },
     {
-      "id": "codex-alpine-cirque",
+      "id": "alpine-cirque",
       "priority": -10,
       "fillGaps": true,
       "radius": 312,
@@ -12505,10 +12512,11 @@
             ]
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-table-range",
+      "id": "table-range",
       "priority": -10,
       "fillGaps": true,
       "radius": 320,
@@ -12601,10 +12609,12 @@
             ]
           }
         }
-      ]
+      ],
+      "matchTerrain": true,
+      "fallbackAttempts": 10
     },
     {
-      "id": "codex-granite-savanna",
+      "id": "granite-savanna",
       "priority": -10,
       "fillGaps": true,
       "radius": 212,
@@ -12669,10 +12679,11 @@
             ]
           }
         }
-      ]
+      ],
+      "matchTerrain": true
     },
     {
-      "id": "codex-beech-cathedral",
+      "id": "beech-cathedral",
       "priority": -10,
       "fillGaps": true,
       "radius": 224,
@@ -12729,7 +12740,7 @@
       ]
     },
     {
-      "id": "codex-white-ridges",
+      "id": "white-ridges",
       "priority": -11,
       "fillGaps": true,
       "radius": 448,
@@ -12823,7 +12834,416 @@
           }
         }
       ],
-      "fitVacancies": true
+      "fitVacancies": true,
+      "matchTerrain": true
+    },
+    {
+      "id": "folded-ranges",
+      "priority": -12,
+      "fillGaps": true,
+      "fitVacancies": true,
+      "radius": 336,
+      "spacing": 66,
+      "probability": 0.94,
+      "attempts": 44,
+      "probes": [
+        {
+          "x": 0,
+          "z": 0,
+          "minY": 91,
+          "maxY": 166
+        },
+        {
+          "x": 0,
+          "z": -101,
+          "minY": 97,
+          "minSlope": 0.045
+        },
+        {
+          "x": 0,
+          "z": 144,
+          "minY": 74,
+          "maxY": 132
+        }
+      ],
+      "areas": [
+        {
+          "radius": 202,
+          "grid": 5,
+          "minDryFraction": 1,
+          "minY": 53,
+          "maxHeightRange": 123
+        }
+      ],
+      "hostRegions": [
+        "tundra",
+        "causeway",
+        "forests",
+        "temperate",
+        "amber",
+        "chalk",
+        "estranged"
+      ],
+      "variants": [
+        {
+          "weight": 4,
+          "landform": {
+            "kind": "WHITE_RIDGES",
+            "ridgeShape": "FOLDED",
+            "radius": 336,
+            "floorY": 94,
+            "height": 146,
+            "irregularity": 0.77,
+            "structureExclusionRadius": 304,
+            "inheritRegionObjects": false,
+            "bands": [
+              {
+                "until": 0.12,
+                "biome": "folded-ranges/crown"
+              },
+              {
+                "until": 0.26,
+                "biome": "folded-ranges/rib"
+              },
+              {
+                "until": 0.38,
+                "biome": "folded-ranges/cleft"
+              },
+              {
+                "until": 0.5,
+                "biome": "folded-ranges/scree"
+              },
+              {
+                "until": 0.62,
+                "biome": "folded-ranges/heath"
+              },
+              {
+                "until": 0.68,
+                "biome": "folded-ranges/hollow"
+              },
+              {
+                "until": 0.76,
+                "biome": "folded-ranges/meadow"
+              },
+              {
+                "until": 0.88,
+                "biome": "folded-ranges/spruce"
+              },
+              {
+                "until": 1.0,
+                "biome": "folded-ranges/larch"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 4,
+          "landform": {
+            "kind": "WHITE_RIDGES",
+            "ridgeShape": "ARETE",
+            "radius": 336,
+            "floorY": 94,
+            "height": 158,
+            "irregularity": 0.68,
+            "structureExclusionRadius": 304,
+            "inheritRegionObjects": false,
+            "bands": [
+              {
+                "until": 0.12,
+                "biome": "silver-aretes/crown"
+              },
+              {
+                "until": 0.26,
+                "biome": "silver-aretes/rib"
+              },
+              {
+                "until": 0.38,
+                "biome": "silver-aretes/cleft"
+              },
+              {
+                "until": 0.5,
+                "biome": "silver-aretes/scree"
+              },
+              {
+                "until": 0.62,
+                "biome": "silver-aretes/heath"
+              },
+              {
+                "until": 0.68,
+                "biome": "silver-aretes/hollow"
+              },
+              {
+                "until": 0.76,
+                "biome": "silver-aretes/meadow"
+              },
+              {
+                "until": 0.88,
+                "biome": "silver-aretes/spruce"
+              },
+              {
+                "until": 1.0,
+                "biome": "silver-aretes/larch"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "landform": {
+            "kind": "WHITE_RIDGES",
+            "ridgeShape": "BASALT",
+            "radius": 336,
+            "floorY": 94,
+            "height": 128,
+            "irregularity": 0.78,
+            "structureExclusionRadius": 304,
+            "inheritRegionObjects": false,
+            "bands": [
+              {
+                "until": 0.12,
+                "biome": "basalt-crags/crown"
+              },
+              {
+                "until": 0.26,
+                "biome": "basalt-crags/rib"
+              },
+              {
+                "until": 0.38,
+                "biome": "basalt-crags/cleft"
+              },
+              {
+                "until": 0.5,
+                "biome": "basalt-crags/scree"
+              },
+              {
+                "until": 0.62,
+                "biome": "basalt-crags/heath"
+              },
+              {
+                "until": 0.68,
+                "biome": "basalt-crags/hollow"
+              },
+              {
+                "until": 0.76,
+                "biome": "basalt-crags/meadow"
+              },
+              {
+                "until": 0.88,
+                "biome": "basalt-crags/spruce"
+              },
+              {
+                "until": 1.0,
+                "biome": "basalt-crags/larch"
+              }
+            ]
+          }
+        }
+      ],
+      "matchTerrain": true
+    },
+    {
+      "id": "alpine-spurs",
+      "priority": -13,
+      "fillGaps": true,
+      "fitVacancies": true,
+      "radius": 208,
+      "spacing": 43,
+      "probability": 0.94,
+      "attempts": 30,
+      "probes": [
+        {
+          "x": 0,
+          "z": 0,
+          "minY": 79,
+          "maxY": 154
+        },
+        {
+          "x": 0,
+          "z": -62,
+          "minY": 85,
+          "minSlope": 0.045
+        },
+        {
+          "x": 0,
+          "z": 89,
+          "minY": 62,
+          "maxY": 120
+        }
+      ],
+      "areas": [
+        {
+          "radius": 125,
+          "grid": 5,
+          "minDryFraction": 1,
+          "minY": 53,
+          "maxHeightRange": 123
+        }
+      ],
+      "hostRegions": [
+        "tundra",
+        "causeway",
+        "forests",
+        "temperate",
+        "amber",
+        "chalk",
+        "estranged"
+      ],
+      "variants": [
+        {
+          "weight": 4,
+          "landform": {
+            "kind": "WHITE_RIDGES",
+            "ridgeShape": "FOLDED",
+            "radius": 208,
+            "floorY": 82,
+            "height": 96,
+            "irregularity": 0.77,
+            "structureExclusionRadius": 176,
+            "inheritRegionObjects": false,
+            "bands": [
+              {
+                "until": 0.12,
+                "biome": "folded-ranges/crown"
+              },
+              {
+                "until": 0.26,
+                "biome": "folded-ranges/rib"
+              },
+              {
+                "until": 0.38,
+                "biome": "folded-ranges/cleft"
+              },
+              {
+                "until": 0.5,
+                "biome": "folded-ranges/scree"
+              },
+              {
+                "until": 0.62,
+                "biome": "folded-ranges/heath"
+              },
+              {
+                "until": 0.68,
+                "biome": "folded-ranges/hollow"
+              },
+              {
+                "until": 0.76,
+                "biome": "folded-ranges/meadow"
+              },
+              {
+                "until": 0.88,
+                "biome": "folded-ranges/spruce"
+              },
+              {
+                "until": 1.0,
+                "biome": "folded-ranges/larch"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 4,
+          "landform": {
+            "kind": "WHITE_RIDGES",
+            "ridgeShape": "ARETE",
+            "radius": 208,
+            "floorY": 82,
+            "height": 104,
+            "irregularity": 0.68,
+            "structureExclusionRadius": 176,
+            "inheritRegionObjects": false,
+            "bands": [
+              {
+                "until": 0.12,
+                "biome": "silver-aretes/crown"
+              },
+              {
+                "until": 0.26,
+                "biome": "silver-aretes/rib"
+              },
+              {
+                "until": 0.38,
+                "biome": "silver-aretes/cleft"
+              },
+              {
+                "until": 0.5,
+                "biome": "silver-aretes/scree"
+              },
+              {
+                "until": 0.62,
+                "biome": "silver-aretes/heath"
+              },
+              {
+                "until": 0.68,
+                "biome": "silver-aretes/hollow"
+              },
+              {
+                "until": 0.76,
+                "biome": "silver-aretes/meadow"
+              },
+              {
+                "until": 0.88,
+                "biome": "silver-aretes/spruce"
+              },
+              {
+                "until": 1.0,
+                "biome": "silver-aretes/larch"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "landform": {
+            "kind": "WHITE_RIDGES",
+            "ridgeShape": "BASALT",
+            "radius": 208,
+            "floorY": 82,
+            "height": 84,
+            "irregularity": 0.78,
+            "structureExclusionRadius": 176,
+            "inheritRegionObjects": false,
+            "bands": [
+              {
+                "until": 0.12,
+                "biome": "basalt-crags/crown"
+              },
+              {
+                "until": 0.26,
+                "biome": "basalt-crags/rib"
+              },
+              {
+                "until": 0.38,
+                "biome": "basalt-crags/cleft"
+              },
+              {
+                "until": 0.5,
+                "biome": "basalt-crags/scree"
+              },
+              {
+                "until": 0.62,
+                "biome": "basalt-crags/heath"
+              },
+              {
+                "until": 0.68,
+                "biome": "basalt-crags/hollow"
+              },
+              {
+                "until": 0.76,
+                "biome": "basalt-crags/meadow"
+              },
+              {
+                "until": 0.88,
+                "biome": "basalt-crags/spruce"
+              },
+              {
+                "until": 1.0,
+                "biome": "basalt-crags/larch"
+              }
+            ]
+          }
+        }
+      ],
+      "matchTerrain": true
     }
   ],
   "biomePatchFilters": [
