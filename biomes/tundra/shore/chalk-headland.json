@@ -946,7 +946,7 @@
   "terrain3D": {
     "enabled": true,
     "seed": 35167,
-    "amplitude": 23,
+    "amplitude": 4,
     "horizontalScale": 176,
     "verticalScale": 96,
     "densityStyle": {
@@ -959,7 +959,7 @@
       "style": "SIMPLEX"
     },
     "minimumSlope": 0.72,
-    "slopeFade": 1.48,
+    "slopeFade": 0.56,
     "fluidClearance": 0,
     "fluidFade": 1.8
   }

@@ -222,6 +222,60 @@
       "waterFogColor": "#C21018",
       "grassColor": "#D31620",
       "fogColor": "#C41A1A"
+    },
+    {
+      "id": "rc_crimson_bank_mix_1",
+      "waterColor": "#D63027",
+      "foliageColor": "#AB2A2C",
+      "waterFogColor": "#A62820",
+      "grassColor": "#C22B29",
+      "fogColor": "#C33839",
+      "skyColor": "#7EAADD"
+    },
+    {
+      "id": "rc_crimson_bank_mix_2",
+      "waterColor": "#BE4936",
+      "foliageColor": "#993C32",
+      "waterFogColor": "#8B3728",
+      "grassColor": "#B14032",
+      "fogColor": "#C25657",
+      "skyColor": "#83ADD9"
+    },
+    {
+      "id": "rc_crimson_bank_mix_3",
+      "waterColor": "#A4624B",
+      "foliageColor": "#864E39",
+      "waterFogColor": "#704435",
+      "grassColor": "#A0553A",
+      "fogColor": "#C07476",
+      "skyColor": "#88B0D6"
+    },
+    {
+      "id": "rc_crimson_bank_mix_4",
+      "waterColor": "#887966",
+      "foliageColor": "#745F40",
+      "waterFogColor": "#554C41",
+      "grassColor": "#8E6A43",
+      "fogColor": "#BF9195",
+      "skyColor": "#8EB2D2"
+    },
+    {
+      "id": "rc_crimson_bank_mix_5",
+      "waterColor": "#6A887D",
+      "foliageColor": "#627146",
+      "waterFogColor": "#394D4B",
+      "grassColor": "#7D7F4C",
+      "fogColor": "#BEAFB3",
+      "skyColor": "#93B4CE"
+    },
+    {
+      "id": "rc_crimson_bank_mix_6",
+      "waterColor": "#538F8E",
+      "foliageColor": "#50824D",
+      "waterFogColor": "#224B4D",
+      "grassColor": "#6C9455",
+      "fogColor": "#BDCDD2",
+      "skyColor": "#98B7CA"
     }
   ]
 }

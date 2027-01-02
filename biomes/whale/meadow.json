@@ -1,6 +1,6 @@
 {
   "name": "Whale Meadow",
-  "color": "#D79003",
+  "color": "#A7AA62",
   "rarity": 1,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
@@ -175,6 +175,13 @@
         },
         {
           "block": "minecraft:dandelion"
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
         }
       ],
       "headroom": {
@@ -207,7 +214,7 @@
   ],
   "customDerivitives": [
     {
-      "id": "mountain_mplain_extended",
+      "id": "rc_whale_meadow",
       "temperature": 0.8,
       "humidity": 0.4,
       "downfallType": "rain",

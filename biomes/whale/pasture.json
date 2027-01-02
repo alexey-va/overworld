@@ -1,6 +1,6 @@
 {
-  "name": "Whale Meadow Hills",
-  "color": "#D79003",
+  "name": "Whale Pasture",
+  "color": "#9AA664",
   "rarity": 1,
   "derivative": "minecraft:plains",
   "vanillaDerivative": "minecraft:plains",
@@ -175,6 +175,13 @@
         },
         {
           "block": "minecraft:dandelion"
+        },
+        {
+          "block": "minecraft:wildflowers",
+          "data": {
+            "flower_amount": 4,
+            "facing": "north"
+          }
         }
       ],
       "headroom": {
@@ -207,16 +214,16 @@
   ],
   "customDerivitives": [
     {
-      "id": "temperate_roughplains",
+      "id": "rc_whale_pasture",
       "temperature": 0.8,
       "humidity": 0.4,
       "downfallType": "rain",
-      "skyColor": "#92B2CF",
-      "fogColor": "#BCD0D9",
-      "waterColor": "#558292",
-      "waterFogColor": "#233E48",
+      "skyColor": "#93BED9",
+      "fogColor": "#C1D9E4",
+      "waterColor": "#4E8B96",
+      "waterFogColor": "#1C444A",
       "grassColor": "#9AA664",
-      "foliageColor": "#7D8F50"
+      "foliageColor": "#839248"
     }
   ],
   "proceduralObjects": {

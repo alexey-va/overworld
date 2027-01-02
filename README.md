@@ -15,7 +15,7 @@ and 135 variants across 71 landmark rules.
    working copy instead, run `git clone --depth 1 https://github.com/alexey-va/overworld.git codex`.
 2. Build [Iris Studio](https://github.com/alexey-va/iris-studio) with the RusCrafting
    engine. Its custom terrain and hydrology rules require the matching engine.
-   Set `IRIS_HOME` to the [tested Iris checkout](https://github.com/alexey-va/Iris/commit/71db32168916f23774827e3e818abd8495ff039f)
+   Set `IRIS_HOME` to the [matching Iris checkout](https://github.com/alexey-va/Iris/commit/e6a31cc67404ba5b5558a06d7cf066d709ee38c2)
    when building Studio. Generate the engine and schema from that same checkout.
 3. Open the `codex` folder containing `dimensions/codex.json` in Studio.
    Select the `codex` dimension. Seed `1337` is a useful starting point.
@@ -27,20 +27,21 @@ Overlaying a previous version can leave retired caves and objects in the pack.
 ## Places to preview
 
 These locations were sampled in the regular pack on seed `1337`, using Iris
-`5.0.0-native37`. The continental preview uses a separate drainage plan and
+`5.0.0-native38`. The continental preview uses a separate drainage plan and
 has different locations.
 
 | Landscape | X | Z | What to look for |
 |---|---:|---:|---|
-| White Ridges | −2768 | −7920 | A high limestone crest with branching spurs. |
+| White Ridges | −7792 | −4032 | A high limestone crest with branching spurs. |
 | Folded peaks | 2096 | −3872 | Narrow ribs and creases between the peaks. |
-| Silver arêtes | 2336 | −12176 | A meadow below the grey rock faces. |
+| Silver arêtes | −8688 | 11872 | A meadow below the grey rock faces. |
 | Basalt crags | 1248 | −2720 | Deep cuts between dark ridges. |
 | Alpine spur | −1152 | −1040 | A smaller silver ridge with a spruce slope. |
-| Stone terraces | 5728 | −4176 | Grassy ledges between stone outcrops. |
+| Folded spur | −1856 | 2608 | A short, deeply creased ridge. |
 
 The seed determines the rock palette at each terrace site. It also shapes
-the mountain ranges and the smaller outcrops around them.
+the mountain ranges and the smaller outcrops around them. Whale meadows now
+vary in grass color and flowering plants from one skeleton to the next.
 
 ## Base and compatibility
 

@@ -212,6 +212,78 @@
       "waterColor": "#C41A1A",
       "waterFogColor": "#C41A1A",
       "fogColor": "#8091C6"
+    },
+    {
+      "grassColor": "#B18B2C",
+      "id": "rc_crimson_meadow_mix_1",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#D17113",
+      "waterColor": "#D63027",
+      "waterFogColor": "#A62820",
+      "fogColor": "#8A9BC8",
+      "skyColor": "#7EAADD"
+    },
+    {
+      "grassColor": "#A38D34",
+      "id": "rc_crimson_meadow_mix_2",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#B7751E",
+      "waterColor": "#BE4936",
+      "waterFogColor": "#8B3728",
+      "fogColor": "#94A5CA",
+      "skyColor": "#83ADD9"
+    },
+    {
+      "grassColor": "#968E3C",
+      "id": "rc_crimson_meadow_mix_3",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#9E782A",
+      "waterColor": "#A4624B",
+      "waterFogColor": "#704435",
+      "fogColor": "#9EAFCC",
+      "skyColor": "#88B0D6"
+    },
+    {
+      "grassColor": "#889045",
+      "id": "rc_crimson_meadow_mix_4",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#847B36",
+      "waterColor": "#887966",
+      "waterFogColor": "#554C41",
+      "fogColor": "#A9B9CE",
+      "skyColor": "#8EB2D2"
+    },
+    {
+      "grassColor": "#7A924D",
+      "id": "rc_crimson_meadow_mix_5",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#6A7F41",
+      "waterColor": "#6A887D",
+      "waterFogColor": "#394D4B",
+      "fogColor": "#B3C3D0",
+      "skyColor": "#93B4CE"
+    },
+    {
+      "grassColor": "#6C9455",
+      "id": "rc_crimson_meadow_mix_6",
+      "humidity": 0.3,
+      "downfallType": "rain",
+      "temperature": 0.6,
+      "foliageColor": "#50824D",
+      "waterColor": "#538F8E",
+      "waterFogColor": "#224B4D",
+      "fogColor": "#BDCDD2",
+      "skyColor": "#98B7CA"
     }
   ]
 }

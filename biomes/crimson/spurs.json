@@ -142,14 +142,14 @@
   },
   "customDerivitives": [
     {
-      "id": "codex_crimson_upland",
+      "id": "rc_ridge_conifers",
       "grassColor": "#bf4d24",
       "humidity": 0.3,
       "downfallType": "rain",
       "temperature": 0.6,
       "foliageColor": "#bf2811",
-      "waterColor": "#C41A1A",
-      "waterFogColor": "#C41A1A",
+      "waterColor": "#598190",
+      "waterFogColor": "#233F48",
       "fogColor": "#8091C6"
     }
   ],

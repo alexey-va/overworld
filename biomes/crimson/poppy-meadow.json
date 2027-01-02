@@ -208,13 +208,13 @@
   "customDerivitives": [
     {
       "grassColor": "#BF8924",
-      "id": "codex_crimson_meadow",
+      "id": "rc_estranged_poppies",
       "humidity": 0.3,
       "downfallType": "rain",
       "temperature": 0.6,
       "foliageColor": "#eb6e07",
-      "waterColor": "#C41A1A",
-      "waterFogColor": "#C41A1A",
+      "waterColor": "#599198",
+      "waterFogColor": "#20474C",
       "fogColor": "#8091C6"
     }
   ]
